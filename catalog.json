@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "14-builds-par-branche": [
+      {
+        "branch": "14-builds-par-branche",
+        "channel": "14-builds-par-branche",
+        "content_version": 2,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-14-builds-par-branche-2/manifest.json",
+        "released_at": "2026-12-12T23:07:05+00:00",
+        "tag": "jsn-14-builds-par-branche-2",
+        "version_name": "0.0.0-14-builds-par-branche-3"
+      }
+    ]
+  },
+  "schema": 1
+}
