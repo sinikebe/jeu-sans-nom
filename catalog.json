@@ -35,6 +35,16 @@
       {
         "branch": "main",
         "channel": "main",
+        "content_version": 38,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/manifest.json",
+        "released_at": "2026-12-13T18:43:10+00:00",
+        "tag": "jsn-main-38",
+        "version_name": "0.2.0",
+        "web_sha256": "80d7371fd40c494ab2c727086b31a09f97c4e395cb2754921e1a4af2afbd9965"
+      },
+      {
+        "branch": "main",
+        "channel": "main",
         "content_version": 34,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-34/manifest.json",
         "released_at": "2026-12-13T18:19:01+00:00",
