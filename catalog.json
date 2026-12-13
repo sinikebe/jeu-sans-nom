@@ -1,34 +1,5 @@
 {
   "branches": {
-    "36-launcher-215": [
-      {
-        "branch": "36-launcher-215",
-        "channel": "36-launcher-215",
-        "content_version": 27,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-36-launcher-215-27/manifest.json",
-        "released_at": "2026-12-13T17:50:04+00:00",
-        "tag": "jsn-36-launcher-215-27",
-        "version_name": "0.0.1-36-launcher-215-2"
-      },
-      {
-        "branch": "36-launcher-215",
-        "channel": "36-launcher-215",
-        "content_version": 26,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-36-launcher-215-26/manifest.json",
-        "released_at": "2026-12-13T17:44:59+00:00",
-        "tag": "jsn-36-launcher-215-26",
-        "version_name": "0.0.1-36-launcher-215-1"
-      },
-      {
-        "branch": "36-launcher-215",
-        "channel": "36-launcher-215",
-        "content_version": 25,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-36-launcher-215-25/manifest.json",
-        "released_at": "2026-12-13T17:39:30+00:00",
-        "tag": "jsn-36-launcher-215-25",
-        "version_name": "0.0.1-36-launcher-215-0"
-      }
-    ],
     "claude/project-thread-o7ezs9": [
       {
         "branch": "claude/project-thread-o7ezs9",
