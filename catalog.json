@@ -1,26 +1,5 @@
 {
   "branches": {
-    "40-web-pages": [
-      {
-        "branch": "40-web-pages",
-        "channel": "40-web-pages",
-        "content_version": 31,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-40-web-pages-31/manifest.json",
-        "released_at": "2026-12-13T18:03:42+00:00",
-        "tag": "jsn-40-web-pages-31",
-        "version_name": "0.0.2-40-web-pages-1",
-        "web_sha256": "861c4fbf113e3fd7ea2b9de553131ff601a2148bc995634e1d6fbc49a21c4b4f"
-      },
-      {
-        "branch": "40-web-pages",
-        "channel": "40-web-pages",
-        "content_version": 30,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-40-web-pages-30/manifest.json",
-        "released_at": "2026-12-13T18:02:32+00:00",
-        "tag": "jsn-40-web-pages-30",
-        "version_name": "0.0.2-40-web-pages-0"
-      }
-    ],
     "claude/project-thread-o7ezs9": [
       {
         "branch": "claude/project-thread-o7ezs9",
