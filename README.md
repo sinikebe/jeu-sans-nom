@@ -2,6 +2,8 @@
 
 **En travaux.** Ces versions permettent de tester le lanceur. **Jouer** ouvre une scène vide. Utilisez **Échap** ou **Retour au menu** pour revenir au lanceur.
 
+[**Jouer dans le navigateur**](https://sinikebe.github.io/jeu-sans-nom/) · Choisissez une branche et une version en haut de la page.
+
 ## Télécharger une version de test
 
 <!-- versions:debut -->
@@ -26,6 +28,8 @@
 
 - **Windows x64** — Lancez `JeuSansNom.exe`.
 - **Linux x64** — Exécutez `chmod +x jeu-sans-nom.x86_64` puis `./jeu-sans-nom.x86_64`.
-- **Android** — Installez l’APK de test. Un changement de branche ou un retour à une ancienne version peut nécessiter une désinstallation, qui efface les données locales.
+- **Android** — Installez l’APK de test. Une installation signée avec une autre clé peut nécessiter une désinstallation, qui efface les données locales.
+
+Dans le lanceur installé, **Branches et versions** permet de suivre une branche ou de revenir à un build compatible. Redémarrez le jeu après le téléchargement.
 
 ![Une lanterne éclaire un pont de pierre en chantier.](images/en-travaux.webp)
