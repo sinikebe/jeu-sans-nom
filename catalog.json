@@ -1,27 +1,5 @@
 {
   "branches": {
-    "44-cloture-issues": [
-      {
-        "branch": "44-cloture-issues",
-        "channel": "44-cloture-issues",
-        "content_version": 40,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-44-cloture-issues-40/manifest.json",
-        "released_at": "2026-12-13T22:36:10+00:00",
-        "tag": "jsn-44-cloture-issues-40",
-        "version_name": "0.2.0-44-cloture-issues-1",
-        "web_sha256": "ba8407614befbf35c7694ffe83a434e299cf797239bc7db29dd7fa470cf922fa"
-      },
-      {
-        "branch": "44-cloture-issues",
-        "channel": "44-cloture-issues",
-        "content_version": 39,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-44-cloture-issues-39/manifest.json",
-        "released_at": "2026-12-13T22:35:06+00:00",
-        "tag": "jsn-44-cloture-issues-39",
-        "version_name": "0.2.0-44-cloture-issues-0",
-        "web_sha256": "9cdfe098e70094de9e5a37f32485d3a0c039d9e911733d912cf91298b45e1206"
-      }
-    ],
     "51-catalogue-launcher": [
       {
         "branch": "51-catalogue-launcher",
