@@ -9,14 +9,6 @@
 | Branche | Dernier build | Date (UTC) | Téléchargements |
 | --- | --- | --- | --- |
 | `12-lanceur-godot` | [nº 10](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-12-lanceur-godot-10) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-12-lanceur-godot-10/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-12-lanceur-godot-10/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-12-lanceur-godot-10/jeu-sans-nom.apk) |
-| `14-builds-par-branche` | [nº 9](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-14-builds-par-branche-9) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-14-builds-par-branche-9/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-14-builds-par-branche-9/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-14-builds-par-branche-9/jeu-sans-nom.apk) |
-
-<details>
-<summary>Versions précédentes par branche</summary>
-
-- `14-builds-par-branche` — [nº 5](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-14-builds-par-branche-5) · [nº 4](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-14-builds-par-branche-4) · [nº 3](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-14-builds-par-branche-3) · [nº 2](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-14-builds-par-branche-2)
-
-</details>
 
 <!-- versions:fin -->
 
