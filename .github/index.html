@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jeu sans nom</title>
+  <link rel="icon" href="icon.png">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; height: 100vh; height: 100dvh; display: flex; flex-direction: column; background: #051721; color: #fff2cb; font: 15px system-ui, sans-serif }
+    header { display: flex; align-items: center; gap: 12px; padding: 8px 16px; border-bottom: 1px solid #335961; background: #08232f }
+    img { width: 32px; height: 32px; image-rendering: pixelated }
+    strong { font-size: 17px; white-space: nowrap }
+    label { color: #aed3cb; margin-left: auto }
+    select, button { height: 36px; border-radius: 4px; background: #092c3c; color: #fff2cb; border: 1px solid #548f95; font: inherit; cursor: pointer }
+    select { padding: 0 8px; max-width: min(45vw, 46em); min-width: 0; text-overflow: ellipsis }
+    button { width: 40px; padding: 6px; flex: none }
+    :focus-visible { outline: 2px solid #ffc45e; outline-offset: 2px }
+    button:hover, select:hover { border-color: #ffc45e }
+    iframe { flex: 1; min-height: 0; width: 100%; border: 0 }
+    p { text-align: center; margin: auto; padding: 16px }
+    a { color: #ffc45e }
+    @media (max-width: 760px), (max-height: 480px) {
+      strong, label { display: none }
+      header { gap: 8px; padding: 4px 8px }
+      select { flex: 1; max-width: none }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img alt="" src="icon.png">
+    <strong>Jeu sans nom</strong>
+    <label for="build">Branche et version</label>
+    <select id="build" aria-label="Branche et version"><!-- builds --></select>
+    <button id="full" title="Plein écran" aria-label="Plein écran">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22" aria-hidden="true">
+        <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+      </svg>
+    </button>
+  </header>
+  <p id="missing" hidden>Ce build n’est plus disponible. <a href="./">Ouvrir la dernière version</a></p>
+  <iframe title="Jeu sans nom" allow="autoplay; fullscreen" hidden></iframe>
+  <script>
+    const menu = document.getElementById('build');
+    const game = document.querySelector('iframe');
+    const full = document.getElementById('full');
+    const requested = new URLSearchParams(location.search).get('build');
+    menu.value = requested || menu.options[0].value;
+    if (menu.value) {
+      game.src = './' + menu.value + '/';
+      game.hidden = false;
+      full.hidden = !document.fullscreenEnabled;
+    } else {
+      document.getElementById('missing').hidden = false;
+      full.hidden = true;
+    }
+    menu.onchange = () => { location.search = '?build=' + encodeURIComponent(menu.value); };
+    full.onclick = () => game.requestFullscreen();
+  </script>
+</body>
+</html>
