@@ -4,6 +4,16 @@
       {
         "branch": "51-catalogue-launcher",
         "channel": "51-catalogue-launcher",
+        "content_version": 43,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-51-catalogue-launcher-43/manifest.json",
+        "released_at": "2026-12-13T23:20:00+00:00",
+        "tag": "jsn-51-catalogue-launcher-43",
+        "version_name": "0.2.0-51-catalogue-launcher-1",
+        "web_sha256": "3a6caa4e2f6d355b3c7e546a4d3a64614a5d2576d35d4e33dcf7f6c923b5701a"
+      },
+      {
+        "branch": "51-catalogue-launcher",
+        "channel": "51-catalogue-launcher",
         "content_version": 42,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-51-catalogue-launcher-42/manifest.json",
         "released_at": "2026-12-13T23:18:19+00:00",
