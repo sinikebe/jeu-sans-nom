@@ -4,6 +4,15 @@
       {
         "branch": "25-sync-launcher",
         "channel": "25-sync-launcher",
+        "content_version": 20,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-25-sync-launcher-20/manifest.json",
+        "released_at": "2026-12-13T01:23:40+00:00",
+        "tag": "jsn-25-sync-launcher-20",
+        "version_name": "0.0.1-25-sync-launcher-1"
+      },
+      {
+        "branch": "25-sync-launcher",
+        "channel": "25-sync-launcher",
         "content_version": 19,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-25-sync-launcher-19/manifest.json",
         "released_at": "2026-12-13T01:16:55+00:00",
