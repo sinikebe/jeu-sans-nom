@@ -4,6 +4,16 @@
       {
         "branch": "55-lanceur-fr",
         "channel": "55-lanceur-fr",
+        "content_version": 48,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-55-lanceur-fr-48/manifest.json",
+        "released_at": "2026-12-13T23:36:45+00:00",
+        "tag": "jsn-55-lanceur-fr-48",
+        "version_name": "0.2.1-55-lanceur-fr-1",
+        "web_sha256": "11d5a925c11979507af800730f8b94dede62d62a05608d236299ba8bef819f42"
+      },
+      {
+        "branch": "55-lanceur-fr",
+        "channel": "55-lanceur-fr",
         "content_version": 47,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-55-lanceur-fr-47/manifest.json",
         "released_at": "2026-12-13T23:35:56+00:00",
