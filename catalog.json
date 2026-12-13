@@ -1,16 +1,4 @@
 {
-  "branches": {
-    "12-lanceur-godot": [
-      {
-        "branch": "12-lanceur-godot",
-        "channel": "12-lanceur-godot",
-        "content_version": 10,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-12-lanceur-godot-10/manifest.json",
-        "released_at": "2026-12-13T00:53:44+00:00",
-        "tag": "jsn-12-lanceur-godot-10",
-        "version_name": "0.0.0-12-lanceur-godot-2"
-      }
-    ]
-  },
+  "branches": {},
   "schema": 1
 }

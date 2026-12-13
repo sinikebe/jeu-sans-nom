@@ -6,9 +6,7 @@
 
 <!-- versions:debut -->
 
-| Branche | Dernier build | Date (UTC) | Téléchargements |
-| --- | --- | --- | --- |
-| `12-lanceur-godot` | [nº 10](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-12-lanceur-godot-10) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-12-lanceur-godot-10/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-12-lanceur-godot-10/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-12-lanceur-godot-10/jeu-sans-nom.apk) |
+Aucune version de test disponible pour le moment.
 
 <!-- versions:fin -->
 
