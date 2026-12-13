@@ -12,14 +12,12 @@
 | --- | --- | --- | --- |
 | `main` | [nº 38](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-38) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-38) |
 | `dev` | [nº 46](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-46) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-46/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-46/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-46/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-46) |
-| `55-lanceur-fr` | [nº 48](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-55-lanceur-fr-48) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-55-lanceur-fr-48/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-55-lanceur-fr-48/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-55-lanceur-fr-48/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-55-lanceur-fr-48) |
 
 <details>
 <summary>Versions précédentes par branche</summary>
 
 - `main` — [nº 34](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-34) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-34)
 - `dev` — [nº 44](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-44) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-44) · [nº 41](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-41) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-41) · [nº 37](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-37) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-37) · [nº 33](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-33) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-33)
-- `55-lanceur-fr` — [nº 47](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-55-lanceur-fr-47) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-55-lanceur-fr-47)
 
 </details>
 
