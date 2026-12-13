@@ -8,8 +8,15 @@
 
 | Branche | Dernier build | Date (UTC) | Téléchargements |
 | --- | --- | --- | --- |
-| `dev` | [nº 29](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-29) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-29/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-29/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-29/jeu-sans-nom.apk) |
+| `dev` | [nº 33](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-33) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-33/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-33/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-33/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-33) |
 | `claude/project-thread-o7ezs9` | [nº 32](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-f-77b7552b7ad45157faca034a-32) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-77b7552b7ad45157faca034a-32/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-77b7552b7ad45157faca034a-32/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-77b7552b7ad45157faca034a-32/jeu-sans-nom.apk) |
+
+<details>
+<summary>Versions précédentes par branche</summary>
+
+- `dev` — [nº 29](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-29)
+
+</details>
 
 <!-- versions:fin -->
 

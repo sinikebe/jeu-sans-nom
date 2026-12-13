@@ -15,6 +15,16 @@
       {
         "branch": "dev",
         "channel": "dev",
+        "content_version": 33,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-33/manifest.json",
+        "released_at": "2026-12-13T18:09:23+00:00",
+        "tag": "jsn-dev-33",
+        "version_name": "0.0.3",
+        "web_sha256": "fe84b16aa9c3ac8693afb3fea73a764492448c798970f0c9a02027e1fd99b8a7"
+      },
+      {
+        "branch": "dev",
+        "channel": "dev",
         "content_version": 29,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-29/manifest.json",
         "released_at": "2026-12-13T18:01:42+00:00",
