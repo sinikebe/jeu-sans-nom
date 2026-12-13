@@ -29,6 +29,17 @@
         "version_name": "0.0.1-36-launcher-215-0"
       }
     ],
+    "claude/project-thread-o7ezs9": [
+      {
+        "branch": "claude/project-thread-o7ezs9",
+        "channel": "f-77b7552b7ad45157faca034a",
+        "content_version": 28,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-77b7552b7ad45157faca034a-28/manifest.json",
+        "released_at": "2026-12-13T18:00:04+00:00",
+        "tag": "jsn-f-77b7552b7ad45157faca034a-28",
+        "version_name": "0.0.1-claude-project-thread-o7ezs9-1"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
