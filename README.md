@@ -6,7 +6,9 @@
 
 <!-- versions:debut -->
 
-Aucune version de test disponible pour le moment.
+| Branche | Dernier build | Date (UTC) | Téléchargements |
+| --- | --- | --- | --- |
+| `dev` | [nº 11](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-11) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-11/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-11/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-11/jeu-sans-nom.apk) |
 
 <!-- versions:fin -->
 
