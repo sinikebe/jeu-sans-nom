@@ -4,6 +4,15 @@
       {
         "branch": "23-lien-releases",
         "channel": "23-lien-releases",
+        "content_version": 17,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-17/manifest.json",
+        "released_at": "2026-12-13T01:11:48+00:00",
+        "tag": "jsn-23-lien-releases-17",
+        "version_name": "0.0.1-23-lien-releases-1"
+      },
+      {
+        "branch": "23-lien-releases",
+        "channel": "23-lien-releases",
         "content_version": 16,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-16/manifest.json",
         "released_at": "2026-12-13T01:09:45+00:00",

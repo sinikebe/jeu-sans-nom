@@ -9,12 +9,13 @@
 | Branche | Dernier build | Date (UTC) | Téléchargements |
 | --- | --- | --- | --- |
 | `dev` | [nº 15](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-15) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-15/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-15/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-15/jeu-sans-nom.apk) |
-| `23-lien-releases` | [nº 16](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-23-lien-releases-16) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-16/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-16/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-16/jeu-sans-nom.apk) |
+| `23-lien-releases` | [nº 17](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-23-lien-releases-17) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-17/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-17/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-23-lien-releases-17/jeu-sans-nom.apk) |
 
 <details>
 <summary>Versions précédentes par branche</summary>
 
 - `dev` — [nº 12](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-12) · [nº 11](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-11)
+- `23-lien-releases` — [nº 16](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-23-lien-releases-16)
 
 </details>
 
