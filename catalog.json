@@ -1,25 +1,5 @@
 {
   "branches": {
-    "16-suivi-docs": [
-      {
-        "branch": "16-suivi-docs",
-        "channel": "16-suivi-docs",
-        "content_version": 23,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-16-suivi-docs-23/manifest.json",
-        "released_at": "2026-12-13T09:45:32+00:00",
-        "tag": "jsn-16-suivi-docs-23",
-        "version_name": "0.0.1-16-suivi-docs-1"
-      },
-      {
-        "branch": "16-suivi-docs",
-        "channel": "16-suivi-docs",
-        "content_version": 22,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-16-suivi-docs-22/manifest.json",
-        "released_at": "2026-12-13T09:41:41+00:00",
-        "tag": "jsn-16-suivi-docs-22",
-        "version_name": "0.0.1-16-suivi-docs-0"
-      }
-    ],
     "dev": [
       {
         "branch": "dev",
