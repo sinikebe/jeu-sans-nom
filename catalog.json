@@ -1,5 +1,16 @@
 {
   "branches": {
+    "21-version-build": [
+      {
+        "branch": "21-version-build",
+        "channel": "21-version-build",
+        "content_version": 13,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-21-version-build-13/manifest.json",
+        "released_at": "2026-12-13T01:02:43+00:00",
+        "tag": "jsn-21-version-build-13",
+        "version_name": "0.0.1-21-version-build-0"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
