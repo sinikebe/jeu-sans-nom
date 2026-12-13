@@ -46,26 +46,6 @@
         "tag": "jsn-14-builds-par-branche-2",
         "version_name": "0.0.0-14-builds-par-branche-3"
       }
-    ],
-    "18-runner-auto-heberge": [
-      {
-        "branch": "18-runner-auto-heberge",
-        "channel": "18-runner-auto-heberge",
-        "content_version": 8,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-18-runner-auto-heberge-8/manifest.json",
-        "released_at": "2026-12-13T00:48:24+00:00",
-        "tag": "jsn-18-runner-auto-heberge-8",
-        "version_name": "0.0.0-18-runner-auto-heberge-5"
-      },
-      {
-        "branch": "18-runner-auto-heberge",
-        "channel": "18-runner-auto-heberge",
-        "content_version": 7,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-18-runner-auto-heberge-7/manifest.json",
-        "released_at": "2026-12-13T00:44:55+00:00",
-        "tag": "jsn-18-runner-auto-heberge-7",
-        "version_name": "0.0.0-18-runner-auto-heberge-4"
-      }
     ]
   },
   "schema": 1
