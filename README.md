@@ -9,6 +9,7 @@
 | Branche | Dernier build | Date (UTC) | Téléchargements |
 | --- | --- | --- | --- |
 | `14-builds-par-branche` | [nº 5](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-14-builds-par-branche-5) | 2026-12-12 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-14-builds-par-branche-5/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-14-builds-par-branche-5/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-14-builds-par-branche-5/jeu-sans-nom.apk) |
+| `18-runner-auto-heberge` | [nº 7](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-18-runner-auto-heberge-7) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-18-runner-auto-heberge-7/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-18-runner-auto-heberge-7/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-18-runner-auto-heberge-7/jeu-sans-nom.apk) |
 
 <details>
 <summary>Versions précédentes par branche</summary>
