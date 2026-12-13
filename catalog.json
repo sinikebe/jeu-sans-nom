@@ -1,5 +1,17 @@
 {
   "branches": {
+    "55-lanceur-fr": [
+      {
+        "branch": "55-lanceur-fr",
+        "channel": "55-lanceur-fr",
+        "content_version": 47,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-55-lanceur-fr-47/manifest.json",
+        "released_at": "2026-12-13T23:35:56+00:00",
+        "tag": "jsn-55-lanceur-fr-47",
+        "version_name": "0.2.1-55-lanceur-fr-0",
+        "web_sha256": "0d1d831f5b03155bec14944f564af5e30a6f6707f84d6a604324abce824823c3"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
