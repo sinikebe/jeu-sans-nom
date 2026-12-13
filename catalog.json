@@ -22,6 +22,18 @@
         "web_sha256": "9cdfe098e70094de9e5a37f32485d3a0c039d9e911733d912cf91298b45e1206"
       }
     ],
+    "51-catalogue-launcher": [
+      {
+        "branch": "51-catalogue-launcher",
+        "channel": "51-catalogue-launcher",
+        "content_version": 42,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-51-catalogue-launcher-42/manifest.json",
+        "released_at": "2026-12-13T23:18:19+00:00",
+        "tag": "jsn-51-catalogue-launcher-42",
+        "version_name": "0.2.0-51-catalogue-launcher-0",
+        "web_sha256": "bba7f9049e6a1e6b32e21860f091d7d8b9aa6998610778908e59f6610bca5969"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
