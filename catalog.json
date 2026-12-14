@@ -1,37 +1,5 @@
 {
   "branches": {
-    "47-client-health": [
-      {
-        "branch": "47-client-health",
-        "channel": "47-client-health",
-        "content_version": 65,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-47-client-health-65/manifest.json",
-        "released_at": "2026-12-14T01:51:51+00:00",
-        "tag": "jsn-47-client-health-65",
-        "version_name": "0.2.3-47-client-health-2",
-        "web_sha256": "910c276690eedea4ddc078ea5d91b670cbcce2817d4eb86fd4a8fdec06a508b5"
-      },
-      {
-        "branch": "47-client-health",
-        "channel": "47-client-health",
-        "content_version": 56,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-47-client-health-56/manifest.json",
-        "released_at": "2026-12-14T00:58:40+00:00",
-        "tag": "jsn-47-client-health-56",
-        "version_name": "0.2.3-47-client-health-1",
-        "web_sha256": "b1c5363b556e3bd80b74420aad4f3f7ab8d3b65c6416122d1d205234acdeff40"
-      },
-      {
-        "branch": "47-client-health",
-        "channel": "47-client-health",
-        "content_version": 55,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-47-client-health-55/manifest.json",
-        "released_at": "2026-12-14T00:47:35+00:00",
-        "tag": "jsn-47-client-health-55",
-        "version_name": "0.2.3-47-client-health-0",
-        "web_sha256": "e5988e3b836e6d89be0c4cfcc92622a06c0e586b7fa4dfe1223d419a8c4efa6a"
-      }
-    ],
     "claude/project-thread-3orohi": [
       {
         "branch": "claude/project-thread-3orohi",
