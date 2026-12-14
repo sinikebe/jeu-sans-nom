@@ -4,6 +4,16 @@
       {
         "branch": "47-client-health",
         "channel": "47-client-health",
+        "content_version": 56,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-47-client-health-56/manifest.json",
+        "released_at": "2026-12-14T00:58:40+00:00",
+        "tag": "jsn-47-client-health-56",
+        "version_name": "0.2.3-47-client-health-1",
+        "web_sha256": "b1c5363b556e3bd80b74420aad4f3f7ab8d3b65c6416122d1d205234acdeff40"
+      },
+      {
+        "branch": "47-client-health",
+        "channel": "47-client-health",
         "content_version": 55,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-47-client-health-55/manifest.json",
         "released_at": "2026-12-14T00:47:35+00:00",
