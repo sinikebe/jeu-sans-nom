@@ -1,5 +1,17 @@
 {
   "branches": {
+    "58-choix-specs-cases-a-cocher": [
+      {
+        "branch": "58-choix-specs-cases-a-cocher",
+        "channel": "58-choix-specs-cases-a-cocher",
+        "content_version": 50,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-58-choix-specs-cases-a-cocher-50/manifest.json",
+        "released_at": "2026-12-14T00:02:28+00:00",
+        "tag": "jsn-58-choix-specs-cases-a-cocher-50",
+        "version_name": "0.2.2-58-choix-specs-cases-a-cocher-1",
+        "web_sha256": "46e6ed58c599f55227627c97c50f7e114ae9ebbdda753fd0b28faa7faa9e5010"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
