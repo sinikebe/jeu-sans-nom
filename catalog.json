@@ -4,6 +4,16 @@
       {
         "branch": "claude/project-thread-3orohi",
         "channel": "f-67f803f516c30ed71adf07b5",
+        "content_version": 70,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-67f803f516c30ed71adf07b5-70/manifest.json",
+        "released_at": "2026-12-14T10:19:06+00:00",
+        "tag": "jsn-f-67f803f516c30ed71adf07b5-70",
+        "version_name": "0.2.4-claude-project-thread-3orohi-7",
+        "web_sha256": "77caacf15e803b3c4d97f6ce23e3a4524e4311aad36809f0dbd364638fe07cd5"
+      },
+      {
+        "branch": "claude/project-thread-3orohi",
+        "channel": "f-67f803f516c30ed71adf07b5",
         "content_version": 69,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-67f803f516c30ed71adf07b5-69/manifest.json",
         "released_at": "2026-12-14T10:02:34+00:00",
