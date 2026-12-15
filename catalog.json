@@ -1,17 +1,5 @@
 {
   "branches": {
-    "67-statut-serveur-204": [
-      {
-        "branch": "67-statut-serveur-204",
-        "channel": "67-statut-serveur-204",
-        "content_version": 99,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-67-statut-serveur-204-99/manifest.json",
-        "released_at": "2026-12-15T14:38:53+00:00",
-        "tag": "jsn-67-statut-serveur-204-99",
-        "version_name": "0.3.1-67-statut-serveur-204-1",
-        "web_sha256": "08740aed5624c98d2c24ec6061affe93fca4eb888a766e2b31ddf2562632ce55"
-      }
-    ],
     "70-entrainement-vigie": [
       {
         "branch": "70-entrainement-vigie",
