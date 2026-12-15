@@ -33,12 +33,12 @@
       "cycle": 102,
       "previous": [],
       "target": {
-        "build": 102,
+        "build": 115,
         "code_sha256": "9a0923aa0c2b10b98197883eddfcf06c1a2560494ce2d242831d283f6279c3ea",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-70-entrainement-vigie-102/serveur.tar.gz",
-        "released_at": "2026-12-15T15:23:44+00:00",
-        "sha256": "27b11f8610a74b24117b73d2e01ac7110981e96d3cb12744b981f0425bea5e5c",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-70-entrainement-vigie-115/serveur.tar.gz",
+        "released_at": "2026-12-15T17:00:50+00:00",
+        "sha256": "71d3befc41166a74a62545e9a1732c13ce3e9c059d1e4d452f4b032bfb333cdf",
         "size": 77606
       }
     },
