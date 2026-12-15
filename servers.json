@@ -53,13 +53,7 @@
       }
     }
   },
-  "pending": {
-    "82-figer-version-code-android": {
-      "branch": "82-figer-version-code-android",
-      "cycle": 122,
-      "last": 122
-    }
-  },
+  "pending": {},
   "retired": {
     "48-retrait-instances": [
       103
@@ -76,6 +70,9 @@
     "76-infos-techniques-lanceur": [
       107
     ],
+    "82-figer-version-code-android": [
+      122
+    ],
     "f-67f803f516c30ed71adf07b5": [
       57
     ]
@@ -86,6 +83,7 @@
     "68-nettoyage-serveur-tests": 96,
     "72-regles-rendu-echap-anglais": 106,
     "76-infos-techniques-lanceur": 108,
+    "82-figer-version-code-android": 122,
     "f-67f803f516c30ed71adf07b5": 92
   },
   "schema": 1,
