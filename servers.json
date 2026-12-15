@@ -1,19 +1,5 @@
 {
   "channels": {
-    "68-nettoyage-serveur-tests": {
-      "branch": "68-nettoyage-serveur-tests",
-      "cycle": 96,
-      "previous": [],
-      "target": {
-        "build": 96,
-        "code_sha256": "9a0923aa0c2b10b98197883eddfcf06c1a2560494ce2d242831d283f6279c3ea",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-68-nettoyage-serveur-tests-96/serveur.tar.gz",
-        "released_at": "2026-12-15T14:13:14+00:00",
-        "sha256": "1836d2697c3c3b6eb5450072e63757a45eb5e664f8936ad9aaacfd67db825109",
-        "size": 77607
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 46,
@@ -43,7 +29,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "68-nettoyage-serveur-tests": {
+      "branch": "68-nettoyage-serveur-tests",
+      "cycle": 96,
+      "last": 96
+    }
+  },
   "retired": {
     "f-67f803f516c30ed71adf07b5": [
       57
