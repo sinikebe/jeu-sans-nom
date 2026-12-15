@@ -95,13 +95,7 @@
       }
     }
   },
-  "pending": {
-    "70-entrainement-vigie": {
-      "branch": "70-entrainement-vigie",
-      "cycle": 102,
-      "last": 144
-    }
-  },
+  "pending": {},
   "retired": {
     "16-skill-images-du-jeu": [
       128
@@ -114,6 +108,9 @@
     ],
     "68-nettoyage-serveur-tests": [
       96
+    ],
+    "70-entrainement-vigie": [
+      102
     ],
     "72-regles-rendu-echap-anglais": [
       104
@@ -134,6 +131,7 @@
     "64-exclure-dossiers-agents": 132,
     "67-statut-serveur-204": 99,
     "68-nettoyage-serveur-tests": 96,
+    "70-entrainement-vigie": 144,
     "72-regles-rendu-echap-anglais": 106,
     "76-infos-techniques-lanceur": 108,
     "80-lanceur-issue-depot-externe": 119,
