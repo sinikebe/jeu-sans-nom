@@ -22,6 +22,18 @@
         "web_sha256": "a0bac0c4df465e55f9d30626686adbf2875e83f42ef4046282a9e90015a84845"
       }
     ],
+    "82-figer-version-code-android": [
+      {
+        "branch": "82-figer-version-code-android",
+        "channel": "82-figer-version-code-android",
+        "content_version": 122,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-82-figer-version-code-android-122/manifest.json",
+        "released_at": "2026-12-15T19:16:23+00:00",
+        "tag": "jsn-82-figer-version-code-android-122",
+        "version_name": "0.3.5-82-figer-version-code-android-3",
+        "web_sha256": "f4d092859a97e67cfafb295bf695f3fc679e959e04f4f31dd29add55aa47e3f4"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
