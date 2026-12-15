@@ -5,13 +5,13 @@
       "cycle": 57,
       "previous": [],
       "target": {
-        "build": 91,
-        "code_sha256": "7e70451679f8e108ad18fa47fa73837363eee4a3881edae45f3a9f812e23e56d",
+        "build": 92,
+        "code_sha256": "8ad78eec575220a5bde0dee336e24eb148507a905f2647f23f074582b3383a89",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-67f803f516c30ed71adf07b5-91/serveur.tar.gz",
-        "released_at": "2026-12-15T01:39:52+00:00",
-        "sha256": "de5ec1a7d4acea2d7721f85fbcd7e3824fbbf916753e3e966dfd2a26d86d4b32",
-        "size": 76959
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-67f803f516c30ed71adf07b5-92/serveur.tar.gz",
+        "released_at": "2026-12-15T02:01:46+00:00",
+        "sha256": "e03aa559800d64324c6a8de2bc6e1efb673d7f0eb3c3d548f41b1a838c41a797",
+        "size": 77818
       }
     }
   },
