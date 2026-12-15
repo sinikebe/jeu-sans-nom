@@ -1,19 +1,5 @@
 {
   "channels": {
-    "16-skill-images-du-jeu": {
-      "branch": "16-skill-images-du-jeu",
-      "cycle": 128,
-      "previous": [],
-      "target": {
-        "build": 128,
-        "code_sha256": "58128a37c4114d9f295a9b7d3147450c4bc4e2c4d607f0855d186172d4746a28",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-16-skill-images-du-jeu-128/serveur.tar.gz",
-        "released_at": "2026-12-15T20:36:24+00:00",
-        "sha256": "1ad2d42ff8d9a6c2e78138ac6cb8b90be583cd5942c44263e43e7d10421d3607",
-        "size": 83264
-      }
-    },
     "49-reprise-gestionnaire": {
       "branch": "49-reprise-gestionnaire",
       "cycle": 129,
@@ -81,7 +67,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "16-skill-images-du-jeu": {
+      "branch": "16-skill-images-du-jeu",
+      "cycle": 128,
+      "last": 133
+    }
+  },
   "retired": {
     "48-retrait-instances": [
       103
