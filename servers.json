@@ -14,20 +14,6 @@
         "size": 77606
       }
     },
-    "82-figer-version-code-android": {
-      "branch": "82-figer-version-code-android",
-      "cycle": 122,
-      "previous": [],
-      "target": {
-        "build": 122,
-        "code_sha256": "58128a37c4114d9f295a9b7d3147450c4bc4e2c4d607f0855d186172d4746a28",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-82-figer-version-code-android-122/serveur.tar.gz",
-        "released_at": "2026-12-15T19:16:23+00:00",
-        "sha256": "244e10d30aec39403fc793bc0a4bcc73f1b4b47452be96921a3315cf409a244a",
-        "size": 83263
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 97,
@@ -67,7 +53,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "82-figer-version-code-android": {
+      "branch": "82-figer-version-code-android",
+      "cycle": 122,
+      "last": 122
+    }
+  },
   "retired": {
     "48-retrait-instances": [
       103
