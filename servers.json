@@ -14,6 +14,20 @@
         "size": 83264
       }
     },
+    "49-reprise-gestionnaire": {
+      "branch": "49-reprise-gestionnaire",
+      "cycle": 129,
+      "previous": [],
+      "target": {
+        "build": 129,
+        "code_sha256": "7974d7cb90fb02e01c6a28abec0caf0f7ce7b0cca17f74f66120e7fa4de8451a",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-49-reprise-gestionnaire-129/serveur.tar.gz",
+        "released_at": "2026-12-15T20:43:35+00:00",
+        "sha256": "4850cc15ccfa0920cdbbc18e1628ca32bfce5f8b2d07535be2a78d16fb009256",
+        "size": 84452
+      }
+    },
     "70-entrainement-vigie": {
       "branch": "70-entrainement-vigie",
       "cycle": 102,
