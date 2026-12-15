@@ -56,6 +56,20 @@
         "size": 83267
       }
     },
+    "92-partie-hebergee-code-court": {
+      "branch": "92-partie-hebergee-code-court",
+      "cycle": 145,
+      "previous": [],
+      "target": {
+        "build": 145,
+        "code_sha256": "a41941fe193c4c8809029a534924a7329f7c1db30aab288de92fb417fc78063f",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-partie-hebergee-code-court-145/serveur.tar.gz",
+        "released_at": "2026-12-15T22:41:49+00:00",
+        "sha256": "bf2098814caa13cade8ed4438b3362561cbdc54729de5130d8b6ea2e4c55b226",
+        "size": 99928
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 110,
