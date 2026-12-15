@@ -16,6 +16,16 @@
       {
         "branch": "70-entrainement-vigie",
         "channel": "70-entrainement-vigie",
+        "content_version": 136,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-70-entrainement-vigie-136/manifest.json",
+        "released_at": "2026-12-15T21:44:12+00:00",
+        "tag": "jsn-70-entrainement-vigie-136",
+        "version_name": "0.3.6-70-entrainement-vigie-10",
+        "web_sha256": "b40bc50374de51ee24e1c6c2ff9537fd3924cbe65f50c19de23ac23daa92f2ba"
+      },
+      {
+        "branch": "70-entrainement-vigie",
+        "channel": "70-entrainement-vigie",
         "content_version": 130,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-70-entrainement-vigie-130/manifest.json",
         "released_at": "2026-12-15T20:54:17+00:00",
