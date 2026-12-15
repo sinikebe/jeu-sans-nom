@@ -29,14 +29,11 @@
       }
     }
   },
-  "pending": {
-    "68-nettoyage-serveur-tests": {
-      "branch": "68-nettoyage-serveur-tests",
-      "cycle": 96,
-      "last": 96
-    }
-  },
+  "pending": {},
   "retired": {
+    "68-nettoyage-serveur-tests": [
+      96
+    ],
     "f-67f803f516c30ed71adf07b5": [
       57
     ]
