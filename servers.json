@@ -67,14 +67,11 @@
       }
     }
   },
-  "pending": {
-    "16-skill-images-du-jeu": {
-      "branch": "16-skill-images-du-jeu",
-      "cycle": 128,
-      "last": 133
-    }
-  },
+  "pending": {},
   "retired": {
+    "16-skill-images-du-jeu": [
+      128
+    ],
     "48-retrait-instances": [
       103
     ],
@@ -98,6 +95,7 @@
     ]
   },
   "retired_through": {
+    "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "67-statut-serveur-204": 99,
     "68-nettoyage-serveur-tests": 96,
