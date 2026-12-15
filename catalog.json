@@ -1,5 +1,17 @@
 {
   "branches": {
+    "16-skill-images-du-jeu": [
+      {
+        "branch": "16-skill-images-du-jeu",
+        "channel": "16-skill-images-du-jeu",
+        "content_version": 128,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-16-skill-images-du-jeu-128/manifest.json",
+        "released_at": "2026-12-15T20:36:24+00:00",
+        "tag": "jsn-16-skill-images-du-jeu-128",
+        "version_name": "0.3.6-16-skill-images-du-jeu-1",
+        "web_sha256": "b5c51046bd673c51af00ccb061bdc02cb04d4d59811869caff97fa64bba6d1b5"
+      }
+    ],
     "70-entrainement-vigie": [
       {
         "branch": "70-entrainement-vigie",
