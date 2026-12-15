@@ -72,6 +72,16 @@
       {
         "branch": "76-infos-techniques-lanceur",
         "channel": "76-infos-techniques-lanceur",
+        "content_version": 108,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-76-infos-techniques-lanceur-108/manifest.json",
+        "released_at": "2026-12-15T16:34:09+00:00",
+        "tag": "jsn-76-infos-techniques-lanceur-108",
+        "version_name": "0.3.1-76-infos-techniques-lanceur-7",
+        "web_sha256": "0523de08dec316b223674caa500a3bde50b15405fddbe0600f9a683ea37414b5"
+      },
+      {
+        "branch": "76-infos-techniques-lanceur",
+        "channel": "76-infos-techniques-lanceur",
         "content_version": 107,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-76-infos-techniques-lanceur-107/manifest.json",
         "released_at": "2026-12-15T16:11:13+00:00",
