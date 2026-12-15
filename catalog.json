@@ -1,17 +1,5 @@
 {
   "branches": {
-    "48-retrait-instances": [
-      {
-        "branch": "48-retrait-instances",
-        "channel": "48-retrait-instances",
-        "content_version": 103,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-48-retrait-instances-103/manifest.json",
-        "released_at": "2026-12-15T15:44:42+00:00",
-        "tag": "jsn-48-retrait-instances-103",
-        "version_name": "0.3.1-48-retrait-instances-1",
-        "web_sha256": "ab2a2422a3714d7caf3b27c87fb98054ae3e0880d91d8fd89b50d6f05a043e69"
-      }
-    ],
     "67-statut-serveur-204": [
       {
         "branch": "67-statut-serveur-204",
