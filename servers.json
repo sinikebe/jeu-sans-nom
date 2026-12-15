@@ -13,6 +13,20 @@
         "sha256": "3cdab659adaba6cffdd1a6f4ec1adc9d99dc02a8fb5635e1b2ed40701ef3a278",
         "size": 77748
       }
+    },
+    "main": {
+      "branch": "main",
+      "cycle": 34,
+      "previous": [],
+      "target": {
+        "build": 94,
+        "code_sha256": "6964c22b538237d0d7ee2f9e14a431e7cf8c53c142f7452c4455a9665495663d",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/serveur.tar.gz",
+        "released_at": "2026-12-15T02:27:54+00:00",
+        "sha256": "19a127ea826781f81b141bcb74d250682e62755218ee089a8d0f0be3bfc13871",
+        "size": 77748
+      }
     }
   },
   "pending": {},

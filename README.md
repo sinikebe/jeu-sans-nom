@@ -10,13 +10,13 @@
 
 | Branche | Dernier build | Date (UTC) | Téléchargements |
 | --- | --- | --- | --- |
-| `main` | [nº 38](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-38) | 2026-12-13 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-38) |
+| `main` | [nº 94](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-94) | 2026-12-15 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-94) |
 | `dev` | [nº 93](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-93) | 2026-12-15 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-93/JeuSansNom.exe) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-93/jeu-sans-nom.x86_64) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-93/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-93) |
 
 <details>
 <summary>Versions précédentes par branche</summary>
 
-- `main` — [nº 34](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-34) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-34)
+- `main` — [nº 38](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-38) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-38) · [nº 34](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-34) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-34)
 - `dev` — [nº 66](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-66) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-66) · [nº 54](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-54) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-54) · [nº 49](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-49) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-49) · [nº 46](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-46) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-46)
 
 </details>
