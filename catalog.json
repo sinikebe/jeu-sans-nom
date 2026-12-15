@@ -76,6 +76,18 @@
         "web_sha256": "1ff2832a99aab31ff16e86596f78f689c9e0f34bade0eaf2e1c0b7ded814b635"
       }
     ],
+    "87-menu-principal-options": [
+      {
+        "branch": "87-menu-principal-options",
+        "channel": "87-menu-principal-options",
+        "content_version": 142,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-142/manifest.json",
+        "released_at": "2026-12-15T22:07:32+00:00",
+        "tag": "jsn-87-menu-principal-options-142",
+        "version_name": "0.3.6-87-menu-principal-options-10",
+        "web_sha256": "1250806396cbcd7d0e8bd53d46c291dca17437c6351c3ffbd5b4d25138f3108e"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
