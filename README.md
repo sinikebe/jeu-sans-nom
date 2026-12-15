@@ -33,4 +33,36 @@
 
 Dans le lanceur installé, **Branches et versions** permet de suivre une branche ou de revenir à un build compatible. Redémarrez le jeu après le téléchargement.
 
+## Installer le serveur de classements
+
+Le serveur de classements tourne sur une machine Linux avec systemd, par exemple une instance AWS sous Debian ou Ubuntu, en x86-64 ou ARM64. Avant l’installation :
+
+- un nom de domaine pointe vers l’adresse IP publique de la machine ;
+- les ports 80 et 443 sont ouverts, ainsi que 22 pour SSH ;
+- `curl` et `tar` sont installés.
+
+Pour la première installation, exécuter ces deux commandes sur la machine en remplaçant le domaine :
+
+```sh
+curl -fsSLO https://raw.githubusercontent.com/sinikebe/jeu-sans-nom/main/installer-serveur.sh
+sudo bash installer-serveur.sh classements.exemple.org
+```
+
+Le script installe uv, Python, Caddy et trois gestionnaires à partir du dernier paquet serveur de `main`. Les rôles `main` et `dev` gèrent chacun leur canal. Le rôle `features` lance une instance distincte pour chaque autre branche publiée. Chaque nouvelle branche démarre sur une base vide avec ses propres migrations, même si `dev` est indisponible.
+
+Les instances se mettent à jour automatiquement. Pour mettre à jour les gestionnaires, relancer les mêmes commandes. Les bases et les états des canaux sont conservés.
+
+Pour limiter l’installation ou la mise à jour à un seul rôle, préciser `--role main`, `--role dev` ou `--role features`. Le second argument facultatif `dev` sélectionne le paquet du gestionnaire publié sur `dev`. Pour l’essayer uniquement sur les branches de travail, exécuter la commande suivante.
+
+```sh
+sudo bash installer-serveur.sh classements.exemple.org dev --role features
+```
+
+Pour vérifier les services après une installation complète, consulter les journaux et la réponse du canal voulu.
+
+```sh
+curl https://classements.exemple.org/main/health
+journalctl -u superviseur@main -u superviseur@dev -u superviseur@features -f
+```
+
 ![Une lanterne éclaire un pont de pierre en chantier.](images/en-travaux.webp)
