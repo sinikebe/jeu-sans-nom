@@ -1,0 +1,21 @@
+{
+  "channels": {
+    "f-67f803f516c30ed71adf07b5": {
+      "branch": "claude/project-thread-3orohi",
+      "cycle": 57,
+      "previous": [],
+      "target": {
+        "build": 90,
+        "code_sha256": "f72babf29bef2dd66e99b4bb61526f541c08ebcc4ab5cc7ada2c77513b153f70",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-67f803f516c30ed71adf07b5-90/serveur.tar.gz",
+        "released_at": "2026-12-15T01:13:02+00:00",
+        "sha256": "47ca541cf4d14d39734b1590fbac325dd32e8561d9bec6d7bca8d332cf6c5d5b",
+        "size": 76834
+      }
+    }
+  },
+  "pending": {},
+  "retired": {},
+  "schema": 1
+}
