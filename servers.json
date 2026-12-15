@@ -42,6 +42,20 @@
         "size": 77606
       }
     },
+    "72-regles-rendu-echap-anglais": {
+      "branch": "72-regles-rendu-echap-anglais",
+      "cycle": 104,
+      "previous": [],
+      "target": {
+        "build": 104,
+        "code_sha256": "9a0923aa0c2b10b98197883eddfcf06c1a2560494ce2d242831d283f6279c3ea",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-72-regles-rendu-echap-anglais-104/serveur.tar.gz",
+        "released_at": "2026-12-15T15:46:37+00:00",
+        "sha256": "8096e04a788095e3e1245178df2b0d6f34490efe9fc9270117f3c45afaf6f768",
+        "size": 77611
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 49,
@@ -90,7 +104,5 @@
       57
     ]
   },
-  "retired_through": {},
-  "schema": 1,
-  "unlisted": {}
+  "schema": 1
 }
