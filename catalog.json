@@ -1,5 +1,17 @@
 {
   "branches": {
+    "68-nettoyage-serveur-tests": [
+      {
+        "branch": "68-nettoyage-serveur-tests",
+        "channel": "68-nettoyage-serveur-tests",
+        "content_version": 96,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-68-nettoyage-serveur-tests-96/manifest.json",
+        "released_at": "2026-12-15T14:13:14+00:00",
+        "tag": "jsn-68-nettoyage-serveur-tests-96",
+        "version_name": "0.3.0-68-nettoyage-serveur-tests-1",
+        "web_sha256": "312888cb91ac76b2f44022a4b8f59150bcf1c4c93dafad8dfe3e54893f750426"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
