@@ -47,12 +47,12 @@
       "cycle": 104,
       "previous": [],
       "target": {
-        "build": 105,
+        "build": 106,
         "code_sha256": "9a0923aa0c2b10b98197883eddfcf06c1a2560494ce2d242831d283f6279c3ea",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-72-regles-rendu-echap-anglais-105/serveur.tar.gz",
-        "released_at": "2026-12-15T15:47:23+00:00",
-        "sha256": "30a2acc0e582019ac2a45abd2329f9ce13ebf9f84d7c1e3bffd00b5817efdf79",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-72-regles-rendu-echap-anglais-106/serveur.tar.gz",
+        "released_at": "2026-12-15T16:25:47+00:00",
+        "sha256": "549da5aa74d883d5c63a622a167045702ab8018d95854ecdfa73596b48867a22",
         "size": 77611
       }
     },

@@ -40,6 +40,16 @@
       {
         "branch": "72-regles-rendu-echap-anglais",
         "channel": "72-regles-rendu-echap-anglais",
+        "content_version": 106,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-72-regles-rendu-echap-anglais-106/manifest.json",
+        "released_at": "2026-12-15T16:25:47+00:00",
+        "tag": "jsn-72-regles-rendu-echap-anglais-106",
+        "version_name": "0.3.1-72-regles-rendu-echap-anglais-5",
+        "web_sha256": "f1d341c11935c4b7ca7a81f9bc195507f7212deec96cf1077a2b6d0245a455c5"
+      },
+      {
+        "branch": "72-regles-rendu-echap-anglais",
+        "channel": "72-regles-rendu-echap-anglais",
         "content_version": 105,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-72-regles-rendu-echap-anglais-105/manifest.json",
         "released_at": "2026-12-15T15:47:23+00:00",
