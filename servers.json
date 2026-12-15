@@ -67,14 +67,11 @@
       }
     }
   },
-  "pending": {
-    "48-retrait-instances": {
-      "branch": "48-retrait-instances",
-      "cycle": 103,
-      "last": 114
-    }
-  },
+  "pending": {},
   "retired": {
+    "48-retrait-instances": [
+      103
+    ],
     "68-nettoyage-serveur-tests": [
       96
     ],
@@ -89,6 +86,7 @@
     ]
   },
   "retired_through": {
+    "48-retrait-instances": 114,
     "68-nettoyage-serveur-tests": 96,
     "72-regles-rendu-echap-anglais": 106,
     "76-infos-techniques-lanceur": 108,
