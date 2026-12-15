@@ -95,16 +95,13 @@
       }
     }
   },
-  "pending": {
-    "72-regles-rendu-echap-anglais": {
-      "branch": "72-regles-rendu-echap-anglais",
-      "cycle": 104,
-      "last": 106
-    }
-  },
+  "pending": {},
   "retired": {
     "68-nettoyage-serveur-tests": [
       96
+    ],
+    "72-regles-rendu-echap-anglais": [
+      104
     ],
     "f-67f803f516c30ed71adf07b5": [
       57
