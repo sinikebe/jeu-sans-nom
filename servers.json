@@ -1,5 +1,19 @@
 {
   "channels": {
+    "48-retrait-instances": {
+      "branch": "48-retrait-instances",
+      "cycle": 103,
+      "previous": [],
+      "target": {
+        "build": 103,
+        "code_sha256": "6c35ee73c6f40ba8ff2ecc35b20b11188183203bee19091b30eb22ea801232e5",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-48-retrait-instances-103/serveur.tar.gz",
+        "released_at": "2026-12-15T15:44:42+00:00",
+        "sha256": "78fb17ec3d36ef1664326a9436e7af106a371552b3743226d2ad51b75d053a36",
+        "size": 81270
+      }
+    },
     "67-statut-serveur-204": {
       "branch": "67-statut-serveur-204",
       "cycle": 99,
@@ -76,5 +90,7 @@
       57
     ]
   },
-  "schema": 1
+  "retired_through": {},
+  "schema": 1,
+  "unlisted": {}
 }
