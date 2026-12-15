@@ -56,6 +56,20 @@
         "size": 77611
       }
     },
+    "76-infos-techniques-lanceur": {
+      "branch": "76-infos-techniques-lanceur",
+      "cycle": 107,
+      "previous": [],
+      "target": {
+        "build": 107,
+        "code_sha256": "9a0923aa0c2b10b98197883eddfcf06c1a2560494ce2d242831d283f6279c3ea",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-76-infos-techniques-lanceur-107/serveur.tar.gz",
+        "released_at": "2026-12-15T16:11:13+00:00",
+        "sha256": "6387791daacc9a9458dca4e11a3c28226796000b5239c2a58621d3b39d175d14",
+        "size": 77610
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 49,
