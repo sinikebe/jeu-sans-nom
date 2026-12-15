@@ -62,16 +62,13 @@
       }
     }
   },
-  "pending": {
-    "67-statut-serveur-204": {
-      "branch": "67-statut-serveur-204",
-      "cycle": 99,
-      "last": 99
-    }
-  },
+  "pending": {},
   "retired": {
     "48-retrait-instances": [
       103
+    ],
+    "67-statut-serveur-204": [
+      99
     ],
     "68-nettoyage-serveur-tests": [
       96
@@ -88,6 +85,7 @@
   },
   "retired_through": {
     "48-retrait-instances": 114,
+    "67-statut-serveur-204": 99,
     "68-nettoyage-serveur-tests": 96,
     "72-regles-rendu-echap-anglais": 106,
     "76-infos-techniques-lanceur": 108,
