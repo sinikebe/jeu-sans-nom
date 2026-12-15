@@ -81,19 +81,16 @@
       }
     }
   },
-  "pending": {
-    "76-infos-techniques-lanceur": {
-      "branch": "76-infos-techniques-lanceur",
-      "cycle": 107,
-      "last": 108
-    }
-  },
+  "pending": {},
   "retired": {
     "68-nettoyage-serveur-tests": [
       96
     ],
     "72-regles-rendu-echap-anglais": [
       104
+    ],
+    "76-infos-techniques-lanceur": [
+      107
     ],
     "f-67f803f516c30ed71adf07b5": [
       57
