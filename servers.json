@@ -1,5 +1,19 @@
 {
   "channels": {
+    "67-statut-serveur-204": {
+      "branch": "67-statut-serveur-204",
+      "cycle": 99,
+      "previous": [],
+      "target": {
+        "build": 99,
+        "code_sha256": "9a0923aa0c2b10b98197883eddfcf06c1a2560494ce2d242831d283f6279c3ea",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-67-statut-serveur-204-99/serveur.tar.gz",
+        "released_at": "2026-12-15T14:38:53+00:00",
+        "sha256": "f745fc8028cdcd9379740ed11ad431e27bedc429495a20e9361c41cbea31ef82",
+        "size": 77602
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 49,
