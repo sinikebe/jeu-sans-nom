@@ -1,12 +1,10 @@
 {
   "channels": {},
-  "pending": {
-    "f-67f803f516c30ed71adf07b5": {
-      "branch": "claude/project-thread-3orohi",
-      "cycle": 57,
-      "last": 92
-    }
+  "pending": {},
+  "retired": {
+    "f-67f803f516c30ed71adf07b5": [
+      57
+    ]
   },
-  "retired": {},
   "schema": 1
 }
