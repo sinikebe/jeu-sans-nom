@@ -71,16 +71,13 @@
       }
     }
   },
-  "pending": {
-    "103-retour-launcher": {
-      "branch": "103-retour-launcher",
-      "cycle": 169,
-      "last": 191
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
+    ],
+    "103-retour-launcher": [
+      169
     ],
     "16-skill-images-du-jeu": [
       128
@@ -133,6 +130,7 @@
   },
   "retired_through": {
     "101-permission-installation-apk": 172,
+    "103-retour-launcher": 191,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
