@@ -5,12 +5,12 @@
       "cycle": 166,
       "previous": [],
       "target": {
-        "build": 167,
+        "build": 170,
         "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-167/serveur.tar.gz",
-        "released_at": "2026-12-16T07:25:21+00:00",
-        "sha256": "0d39877c2c6fd7d69cb7a131f0d5d51b49b47061d32d7f173b0fa75853dc8fe7",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-170/serveur.tar.gz",
+        "released_at": "2026-12-16T07:37:35+00:00",
+        "sha256": "8d2523e2841264243a7527193aba26aad1446a461acff47adaa98111a66197dc",
         "size": 101114
       }
     },
