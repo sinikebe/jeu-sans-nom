@@ -1,19 +1,5 @@
 {
   "channels": {
-    "103-retour-launcher": {
-      "branch": "103-retour-launcher",
-      "cycle": 169,
-      "previous": [],
-      "target": {
-        "build": 191,
-        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-191/serveur.tar.gz",
-        "released_at": "2026-12-16T12:45:31+00:00",
-        "sha256": "6fcbb6ae2329878d4a4accd89e2db541ec11bffc64768892d9394ca46c3fbdb1",
-        "size": 101100
-      }
-    },
     "106-lobby-actif-entrainement": {
       "branch": "106-lobby-actif-entrainement",
       "cycle": 184,
@@ -85,7 +71,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "103-retour-launcher": {
+      "branch": "103-retour-launcher",
+      "cycle": 169,
+      "last": 191
+    }
+  },
   "retired": {
     "101-permission-installation-apk": [
       166

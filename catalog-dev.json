@@ -103,30 +103,6 @@
         "web_sha256": "ed370b2228889dba9fade7bc224757efd2818123deea1d0532c138969e835a31"
       }
     ],
-    "103-retour-launcher": [
-      {
-        "binary_version": 6,
-        "branch": "103-retour-launcher",
-        "channel": "103-retour-launcher",
-        "content_version": 191,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-191/manifest.json",
-        "released_at": "2026-12-16T12:45:31+00:00",
-        "tag": "jsn-103-retour-launcher-191",
-        "version_name": "0.3.15-b1",
-        "web_sha256": "a0c79e4daca7998a84ef7ffa0359ffc994d527a8c25b5f139cc296eef1f8353f"
-      },
-      {
-        "binary_version": 6,
-        "branch": "103-retour-launcher",
-        "channel": "103-retour-launcher",
-        "content_version": 169,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-169/manifest.json",
-        "released_at": "2026-12-16T07:35:24+00:00",
-        "tag": "jsn-103-retour-launcher-169",
-        "version_name": "0.3.11-103-retour-launcher-1",
-        "web_sha256": "659d7357ff23cd72cd36530dde1a3ec672a66cd1abf3e7f180bec22c4ee17c92"
-      }
-    ],
     "99-traductions-lanceur-2-19": [
       {
         "binary_version": 6,
