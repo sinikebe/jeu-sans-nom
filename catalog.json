@@ -88,6 +88,19 @@
         "version_name": "0.3.16",
         "web_sha256": "5b4e7b7f62aa03ae53f92dfde5fe8c4ea5de54c0f930a3db92caa48949d2543f"
       }
+    ],
+    "111-outils-et-pause-entrainement": [
+      {
+        "binary_version": 6,
+        "branch": "111-outils-et-pause-entrainement",
+        "channel": "111-outils-et-pause-entrainement",
+        "content_version": 209,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-111-outils-et-pause-entrainement-209/manifest.json",
+        "released_at": "2026-12-16T16:11:38+00:00",
+        "tag": "jsn-111-outils-et-pause-entrainement-209",
+        "version_name": "0.3.20-b1",
+        "web_sha256": "0d927db16aeaa8fdc636fd69db0ad9734d6da564a980b3a86e61b127acd25e1a"
+      }
     ]
   },
   "schema": 1

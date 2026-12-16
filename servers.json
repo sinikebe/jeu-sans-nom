@@ -1,5 +1,19 @@
 {
   "channels": {
+    "111-outils-et-pause-entrainement": {
+      "branch": "111-outils-et-pause-entrainement",
+      "cycle": 209,
+      "previous": [],
+      "target": {
+        "build": 209,
+        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-111-outils-et-pause-entrainement-209/serveur.tar.gz",
+        "released_at": "2026-12-16T16:11:38+00:00",
+        "sha256": "ad5cb418daeb4b9625123f92b121650de82aeb116fb8ca47096b79d4ade0eacc",
+        "size": 101114
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 193,
