@@ -19,13 +19,13 @@
       "cycle": 142,
       "previous": [],
       "target": {
-        "build": 148,
-        "code_sha256": "58128a37c4114d9f295a9b7d3147450c4bc4e2c4d607f0855d186172d4746a28",
+        "build": 160,
+        "code_sha256": "7974d7cb90fb02e01c6a28abec0caf0f7ce7b0cca17f74f66120e7fa4de8451a",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-148/serveur.tar.gz",
-        "released_at": "2026-12-15T23:20:49+00:00",
-        "sha256": "22e71ed19311dec763f692ab9588b08bca188645eef07866f6a0f01d0ed7f999",
-        "size": 83267
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-160/serveur.tar.gz",
+        "released_at": "2026-12-16T01:43:24+00:00",
+        "sha256": "c5307440e037a12731a964675f5b50a58fe627ca4c48c09ad86c07ea3f6a2842",
+        "size": 84458
       }
     },
     "92-partie-hebergee-code-court": {

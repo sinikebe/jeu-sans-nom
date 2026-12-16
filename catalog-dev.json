@@ -12,6 +12,19 @@
         "version_name": "0.3.10-86-outils-entrainement-10",
         "web_sha256": "d24b78decef93b6c4dc27cdf25f13228e09038a41938f6c5983932f773f3ec88"
       }
+    ],
+    "87-menu-principal-options": [
+      {
+        "binary_version": 4,
+        "branch": "87-menu-principal-options",
+        "channel": "87-menu-principal-options",
+        "content_version": 160,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-160/manifest.json",
+        "released_at": "2026-12-16T01:43:24+00:00",
+        "tag": "jsn-87-menu-principal-options-160",
+        "version_name": "0.3.10-87-menu-principal-options-12",
+        "web_sha256": "d3f49dbd686c76f4b0c8d86d47ede85eddf0449fa0c2f74045a1aaa8f76833b0"
+      }
     ]
   },
   "schema": 1
