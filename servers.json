@@ -5,13 +5,13 @@
       "cycle": 213,
       "previous": [],
       "target": {
-        "build": 213,
-        "code_sha256": "a812c8b574349c0086abb358dd38cfa74454e2e4a9b34ab324af75ec7d9576df",
+        "build": 214,
+        "code_sha256": "787c749c955b07a59778f478d531a8be1320a10dcbe661e2d49942a189bf7ca9",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-121-rejoindre-version-salon-213/serveur.tar.gz",
-        "released_at": "2026-12-16T16:52:53+00:00",
-        "sha256": "f0a805dfbc483f9704d6c5f4d27852ab9a363f40ac825510d94fcecc842a69fa",
-        "size": 101460
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-121-rejoindre-version-salon-214/serveur.tar.gz",
+        "released_at": "2026-12-16T16:59:03+00:00",
+        "sha256": "95eb9022a7776f2627a2b7e3f5bc1d9a5aa0ebe87fdfb387527d0d4a37ccaca7",
+        "size": 101697
       }
     },
     "dev": {
