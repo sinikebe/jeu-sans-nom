@@ -108,6 +108,18 @@
         "web_sha256": "e3b1e2a0016c210e8c7e6aed6b2a5f7cf40fd56f492bdfa62f30e54d5ba06559"
       }
     ],
+    "launcher-19cdc16e763f": [
+      {
+        "branch": "launcher-19cdc16e763f",
+        "channel": "launcher-19cdc16e763f",
+        "content_version": 151,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-19cdc16e763f-151/manifest.json",
+        "released_at": "2026-12-16T00:32:11+00:00",
+        "tag": "jsn-launcher-19cdc16e763f-151",
+        "version_name": "0.3.8-launcher-19cdc16e763f-1",
+        "web_sha256": "877701806ac065bd3e888a3a188b66604134cf7b954347da3e37a819e361183e"
+      }
+    ],
     "main": [
       {
         "branch": "main",
