@@ -94,6 +94,17 @@
         "binary_version": 6,
         "branch": "claude/project-thread-wl05d1",
         "channel": "f-efaaf4081158091dde676c52",
+        "content_version": 235,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-235/manifest.json",
+        "released_at": "2026-12-16T20:49:52+00:00",
+        "tag": "jsn-f-efaaf4081158091dde676c52-235",
+        "version_name": "0.3.24-b6",
+        "web_sha256": "cd7041beabc22de659760af070367250b85630bc09827748ff2813c67e69b360"
+      },
+      {
+        "binary_version": 6,
+        "branch": "claude/project-thread-wl05d1",
+        "channel": "f-efaaf4081158091dde676c52",
         "content_version": 234,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-234/manifest.json",
         "released_at": "2026-12-16T20:48:42+00:00",
