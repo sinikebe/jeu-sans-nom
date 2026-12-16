@@ -43,19 +43,16 @@
       }
     }
   },
-  "pending": {
-    "108-details-reseau": {
-      "branch": "108-details-reseau",
-      "cycle": 198,
-      "last": 202
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
     ],
     "103-retour-launcher": [
       169
+    ],
+    "108-details-reseau": [
+      198
     ],
     "16-skill-images-du-jeu": [
       128
@@ -115,6 +112,7 @@
   "retired_through": {
     "101-permission-installation-apk": 172,
     "103-retour-launcher": 191,
+    "108-details-reseau": 202,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
