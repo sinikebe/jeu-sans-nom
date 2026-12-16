@@ -94,6 +94,17 @@
         "binary_version": 6,
         "branch": "106-lobby-actif-entrainement",
         "channel": "106-lobby-actif-entrainement",
+        "content_version": 190,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-190/manifest.json",
+        "released_at": "2026-12-16T11:01:46+00:00",
+        "tag": "jsn-106-lobby-actif-entrainement-190",
+        "version_name": "0.3.15-b3",
+        "web_sha256": "8fbbce5890afb9fc8a369c68dea0c26dc9c0b564c2add3dd74baabbbd2e2858f"
+      },
+      {
+        "binary_version": 6,
+        "branch": "106-lobby-actif-entrainement",
+        "channel": "106-lobby-actif-entrainement",
         "content_version": 189,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-189/manifest.json",
         "released_at": "2026-12-16T09:32:05+00:00",
