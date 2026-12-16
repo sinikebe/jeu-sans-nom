@@ -109,13 +109,7 @@
       }
     }
   },
-  "pending": {
-    "79-lisibilite-branches-versions": {
-      "branch": "79-lisibilite-branches-versions",
-      "cycle": 171,
-      "last": 178
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -143,6 +137,9 @@
     ],
     "76-infos-techniques-lanceur": [
       107
+    ],
+    "79-lisibilite-branches-versions": [
+      171
     ],
     "82-figer-version-code-android": [
       122
@@ -174,6 +171,7 @@
     "70-entrainement-vigie": 144,
     "72-regles-rendu-echap-anglais": 106,
     "76-infos-techniques-lanceur": 108,
+    "79-lisibilite-branches-versions": 178,
     "80-lanceur-issue-depot-externe": 119,
     "82-figer-version-code-android": 122,
     "86-outils-entrainement": 181,
