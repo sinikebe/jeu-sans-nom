@@ -146,14 +146,11 @@
       }
     }
   },
-  "pending": {
-    "101-permission-installation-apk": {
-      "branch": "101-permission-installation-apk",
-      "cycle": 166,
-      "last": 172
-    }
-  },
+  "pending": {},
   "retired": {
+    "101-permission-installation-apk": [
+      166
+    ],
     "16-skill-images-du-jeu": [
       128
     ],
@@ -195,6 +192,7 @@
     ]
   },
   "retired_through": {
+    "101-permission-installation-apk": 172,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
