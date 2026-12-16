@@ -5,13 +5,13 @@
       "cycle": 216,
       "previous": [],
       "target": {
-        "build": 216,
-        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
+        "build": 219,
+        "code_sha256": "787c749c955b07a59778f478d531a8be1320a10dcbe661e2d49942a189bf7ca9",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-216/serveur.tar.gz",
-        "released_at": "2026-12-16T17:08:57+00:00",
-        "sha256": "991aa73350b8970d9ca26e49a8b1b939dfb74bdeb808031a65112ca20694237a",
-        "size": 101105
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-219/serveur.tar.gz",
+        "released_at": "2026-12-16T18:15:31+00:00",
+        "sha256": "8a978bb27ff85fcf5fd9bce4fffae45f6b50583eef2b2bca6608214ddbf9aabd",
+        "size": 101698
       }
     },
     "dev": {

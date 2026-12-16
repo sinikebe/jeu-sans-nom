@@ -62,6 +62,17 @@
         "binary_version": 6,
         "branch": "113-retraduire-dock-salon",
         "channel": "113-retraduire-dock-salon",
+        "content_version": 219,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-219/manifest.json",
+        "released_at": "2026-12-16T18:15:31+00:00",
+        "tag": "jsn-113-retraduire-dock-salon-219",
+        "version_name": "0.3.22-b2",
+        "web_sha256": "a43bb887389432a3f6ab76ee1e513f5a5726244ad95587d752ca3fd5cb4c4f55"
+      },
+      {
+        "binary_version": 6,
+        "branch": "113-retraduire-dock-salon",
+        "channel": "113-retraduire-dock-salon",
         "content_version": 216,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-216/manifest.json",
         "released_at": "2026-12-16T17:08:57+00:00",
