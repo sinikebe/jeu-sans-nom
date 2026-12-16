@@ -62,6 +62,17 @@
         "binary_version": 6,
         "branch": "99-traductions-lanceur-2-19",
         "channel": "99-traductions-lanceur-2-19",
+        "content_version": 196,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-196/manifest.json",
+        "released_at": "2026-12-16T13:18:29+00:00",
+        "tag": "jsn-99-traductions-lanceur-2-19-196",
+        "version_name": "0.3.16-b4",
+        "web_sha256": "64db837a3f54e7a67fabb03006596858d4520a56e68f544b3e6631df0c54db2b"
+      },
+      {
+        "binary_version": 6,
+        "branch": "99-traductions-lanceur-2-19",
+        "channel": "99-traductions-lanceur-2-19",
         "content_version": 195,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-195/manifest.json",
         "released_at": "2026-12-16T13:15:38+00:00",
