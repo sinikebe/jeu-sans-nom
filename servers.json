@@ -1,5 +1,19 @@
 {
   "channels": {
+    "92-fiabiliser-salons": {
+      "branch": "92-fiabiliser-salons",
+      "cycle": 222,
+      "previous": [],
+      "target": {
+        "build": 222,
+        "code_sha256": "787c749c955b07a59778f478d531a8be1320a10dcbe661e2d49942a189bf7ca9",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-fiabiliser-salons-222/serveur.tar.gz",
+        "released_at": "2026-12-16T19:10:07+00:00",
+        "sha256": "884aa0b6aa03037d6f6b7d5eedd42554b42932c512adb51650429c96419e548e",
+        "size": 101695
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 204,
