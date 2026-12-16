@@ -57,6 +57,30 @@
         "web_sha256": "786307f0c1bcc9157d3d3c89ec2d90bff0cfdfa396d0ffd5f1be8976c0a43f84"
       }
     ],
+    "108-details-reseau": [
+      {
+        "binary_version": 6,
+        "branch": "108-details-reseau",
+        "channel": "108-details-reseau",
+        "content_version": 202,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-108-details-reseau-202/manifest.json",
+        "released_at": "2026-12-16T13:52:03+00:00",
+        "tag": "jsn-108-details-reseau-202",
+        "version_name": "0.3.18-b3",
+        "web_sha256": "89abf3c5f59f4be069e6a54369cfc4e2b35a43d65fbb20642c2dc95895542e5a"
+      },
+      {
+        "binary_version": 6,
+        "branch": "108-details-reseau",
+        "channel": "108-details-reseau",
+        "content_version": 198,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-108-details-reseau-198/manifest.json",
+        "released_at": "2026-12-16T13:24:47+00:00",
+        "tag": "jsn-108-details-reseau-198",
+        "version_name": "0.3.17-b1",
+        "web_sha256": "7452fbe051af95ed7b430330d1f410d34dbd567a2754cab5798d587c485649f4"
+      }
+    ],
     "106-lobby-actif-entrainement": [
       {
         "binary_version": 6,
@@ -123,19 +147,6 @@
         "tag": "jsn-106-lobby-actif-entrainement-184",
         "version_name": "0.3.12-106-lobby-actif-entrainement-1",
         "web_sha256": "ed370b2228889dba9fade7bc224757efd2818123deea1d0532c138969e835a31"
-      }
-    ],
-    "108-details-reseau": [
-      {
-        "binary_version": 6,
-        "branch": "108-details-reseau",
-        "channel": "108-details-reseau",
-        "content_version": 198,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-108-details-reseau-198/manifest.json",
-        "released_at": "2026-12-16T13:24:47+00:00",
-        "tag": "jsn-108-details-reseau-198",
-        "version_name": "0.3.17-b1",
-        "web_sha256": "7452fbe051af95ed7b430330d1f410d34dbd567a2754cab5798d587c485649f4"
       }
     ]
   },
