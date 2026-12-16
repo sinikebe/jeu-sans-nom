@@ -14,20 +14,6 @@
         "size": 101105
       }
     },
-    "121-rejoindre-version-salon": {
-      "branch": "121-rejoindre-version-salon",
-      "cycle": 213,
-      "previous": [],
-      "target": {
-        "build": 214,
-        "code_sha256": "787c749c955b07a59778f478d531a8be1320a10dcbe661e2d49942a189bf7ca9",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-121-rejoindre-version-salon-214/serveur.tar.gz",
-        "released_at": "2026-12-16T16:59:03+00:00",
-        "sha256": "95eb9022a7776f2627a2b7e3f5bc1d9a5aa0ebe87fdfb387527d0d4a37ccaca7",
-        "size": 101697
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 197,
@@ -57,7 +43,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "121-rejoindre-version-salon": {
+      "branch": "121-rejoindre-version-salon",
+      "cycle": 213,
+      "last": 215
+    }
+  },
   "retired": {
     "101-permission-installation-apk": [
       166

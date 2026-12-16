@@ -101,30 +101,6 @@
         "version_name": "0.3.21-b1",
         "web_sha256": "6061538d9080a309951551537f4ea899af47db525a6bf014ce25970b7e200e6d"
       }
-    ],
-    "121-rejoindre-version-salon": [
-      {
-        "binary_version": 6,
-        "branch": "121-rejoindre-version-salon",
-        "channel": "121-rejoindre-version-salon",
-        "content_version": 214,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-121-rejoindre-version-salon-214/manifest.json",
-        "released_at": "2026-12-16T16:59:03+00:00",
-        "tag": "jsn-121-rejoindre-version-salon-214",
-        "version_name": "0.3.21-b2",
-        "web_sha256": "54549b902d4f3e81c435bf1f91699493223651fd02f1d138e158615275980ae5"
-      },
-      {
-        "binary_version": 6,
-        "branch": "121-rejoindre-version-salon",
-        "channel": "121-rejoindre-version-salon",
-        "content_version": 213,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-121-rejoindre-version-salon-213/manifest.json",
-        "released_at": "2026-12-16T16:52:53+00:00",
-        "tag": "jsn-121-rejoindre-version-salon-213",
-        "version_name": "0.3.21-b1",
-        "web_sha256": "d5107a178111c59f5eff3722a31ec9e42f4a89545dce8fce9a5b4668fffd9d59"
-      }
     ]
   },
   "schema": 1
