@@ -42,6 +42,20 @@
         "size": 101111
       }
     },
+    "96-editions-public-dev": {
+      "branch": "96-editions-public-dev",
+      "cycle": 155,
+      "previous": [],
+      "target": {
+        "build": 155,
+        "code_sha256": "7974d7cb90fb02e01c6a28abec0caf0f7ce7b0cca17f74f66120e7fa4de8451a",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-96-editions-public-dev-155/serveur.tar.gz",
+        "released_at": "2026-12-16T00:59:09+00:00",
+        "sha256": "16bf9c8481b78484a042eea8c50a7832166fee5caf902f25fd22a73d0adb7ef9",
+        "size": 84449
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 117,

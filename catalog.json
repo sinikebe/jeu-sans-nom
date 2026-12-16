@@ -76,6 +76,19 @@
         "web_sha256": "86e1184fb9605cc7943773aaf1fb4a56a8734b50c2dbd0bce9842965f24c67f4"
       }
     ],
+    "96-editions-public-dev": [
+      {
+        "binary_version": 4,
+        "branch": "96-editions-public-dev",
+        "channel": "96-editions-public-dev",
+        "content_version": 155,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-96-editions-public-dev-155/manifest.json",
+        "released_at": "2026-12-16T00:59:09+00:00",
+        "tag": "jsn-96-editions-public-dev-155",
+        "version_name": "0.3.8-96-editions-public-dev-1",
+        "web_sha256": "27348c1a87e7b70e98599925be15f6fcfdc8f7db4f1ca238b86e7dc602f73b1f"
+      }
+    ],
     "dev": [
       {
         "branch": "dev",
