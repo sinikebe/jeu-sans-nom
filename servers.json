@@ -1,5 +1,19 @@
 {
   "channels": {
+    "101-permission-installation-apk": {
+      "branch": "101-permission-installation-apk",
+      "cycle": 166,
+      "previous": [],
+      "target": {
+        "build": 166,
+        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-166/serveur.tar.gz",
+        "released_at": "2026-12-16T07:21:37+00:00",
+        "sha256": "c480a61bc3cc90ec674d0d5e587286b822d53397aee55db83c3bfb1a868f76d4",
+        "size": 101114
+      }
+    },
     "86-outils-entrainement": {
       "branch": "86-outils-entrainement",
       "cycle": 141,

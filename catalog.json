@@ -1,5 +1,18 @@
 {
   "branches": {
+    "101-permission-installation-apk": [
+      {
+        "binary_version": 6,
+        "branch": "101-permission-installation-apk",
+        "channel": "101-permission-installation-apk",
+        "content_version": 166,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-166/manifest.json",
+        "released_at": "2026-12-16T07:21:37+00:00",
+        "tag": "jsn-101-permission-installation-apk-166",
+        "version_name": "0.3.11-101-permission-installation-apk-1",
+        "web_sha256": "b283ddb50f047a0104e0489bfcf91b0192dfef0aadf52a647079016af03f71f4"
+      }
+    ],
     "86-outils-entrainement": [
       {
         "binary_version": 4,
