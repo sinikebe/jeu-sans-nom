@@ -1,27 +1,5 @@
 {
   "branches": {
-    "49-reprise-gestionnaire": [
-      {
-        "branch": "49-reprise-gestionnaire",
-        "channel": "49-reprise-gestionnaire",
-        "content_version": 149,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-49-reprise-gestionnaire-149/manifest.json",
-        "released_at": "2026-12-16T00:22:46+00:00",
-        "tag": "jsn-49-reprise-gestionnaire-149",
-        "version_name": "0.3.7-49-reprise-gestionnaire-2",
-        "web_sha256": "d3f40b2605429ea1fc2883a1f6761e2d7fc0c51c287c72a369aed8fa81929a40"
-      },
-      {
-        "branch": "49-reprise-gestionnaire",
-        "channel": "49-reprise-gestionnaire",
-        "content_version": 129,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-49-reprise-gestionnaire-129/manifest.json",
-        "released_at": "2026-12-15T20:43:35+00:00",
-        "tag": "jsn-49-reprise-gestionnaire-129",
-        "version_name": "0.3.6-49-reprise-gestionnaire-1",
-        "web_sha256": "d132a0bd87388ccdc8c2147d0f7cecfa49549a90793ba67872d91274393f3650"
-      }
-    ],
     "86-outils-entrainement": [
       {
         "branch": "86-outils-entrainement",
