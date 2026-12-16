@@ -5,12 +5,12 @@
       "cycle": 184,
       "previous": [],
       "target": {
-        "build": 192,
+        "build": 194,
         "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-192/serveur.tar.gz",
-        "released_at": "2026-12-16T13:00:26+00:00",
-        "sha256": "64953d0e066b342efb70475f7e2b5b7e55933042fca721e6c6cbba84e1154690",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-194/serveur.tar.gz",
+        "released_at": "2026-12-16T13:06:29+00:00",
+        "sha256": "7f95c277ae2808c042893dfbe97b317a2c59cdc1903deb82ee24356978d8f458",
         "size": 101107
       }
     },
