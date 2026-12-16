@@ -28,20 +28,6 @@
         "size": 84458
       }
     },
-    "92-partie-hebergee-code-court": {
-      "branch": "92-partie-hebergee-code-court",
-      "cycle": 145,
-      "previous": [],
-      "target": {
-        "build": 161,
-        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-partie-hebergee-code-court-161/serveur.tar.gz",
-        "released_at": "2026-12-16T01:44:30+00:00",
-        "sha256": "f4f0c6cac80c150c204add102c1f68974d72566e4c12e1fe9a350f7a656e486e",
-        "size": 101110
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 123,
@@ -81,7 +67,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "92-partie-hebergee-code-court": {
+      "branch": "92-partie-hebergee-code-court",
+      "cycle": 145,
+      "last": 161
+    }
+  },
   "retired": {
     "16-skill-images-du-jeu": [
       128
