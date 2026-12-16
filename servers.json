@@ -62,13 +62,7 @@
       }
     }
   },
-  "pending": {
-    "launcher-8fecfdf0d7e8": {
-      "branch": "launcher-8fecfdf0d7e8",
-      "cycle": 228,
-      "last": 236
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -145,6 +139,9 @@
     "launcher-19cdc16e763f": [
       151
     ],
+    "launcher-8fecfdf0d7e8": [
+      228
+    ],
     "launcher-d1d9d34a6b67": [
       164
     ]
@@ -177,6 +174,7 @@
     "99-traductions-lanceur-2-19": 196,
     "f-67f803f516c30ed71adf07b5": 92,
     "launcher-19cdc16e763f": 151,
+    "launcher-8fecfdf0d7e8": 236,
     "launcher-d1d9d34a6b67": 200
   },
   "schema": 1,
