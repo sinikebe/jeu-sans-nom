@@ -95,13 +95,7 @@
       }
     }
   },
-  "pending": {
-    "launcher-19cdc16e763f": {
-      "branch": "launcher-19cdc16e763f",
-      "cycle": 151,
-      "last": 151
-    }
-  },
+  "pending": {},
   "retired": {
     "16-skill-images-du-jeu": [
       128
@@ -132,6 +126,9 @@
     ],
     "f-67f803f516c30ed71adf07b5": [
       57
+    ],
+    "launcher-19cdc16e763f": [
+      151
     ]
   },
   "retired_through": {
@@ -146,7 +143,8 @@
     "76-infos-techniques-lanceur": 108,
     "80-lanceur-issue-depot-externe": 119,
     "82-figer-version-code-android": 122,
-    "f-67f803f516c30ed71adf07b5": 92
+    "f-67f803f516c30ed71adf07b5": 92,
+    "launcher-19cdc16e763f": 151
   },
   "schema": 1,
   "unlisted": {}
