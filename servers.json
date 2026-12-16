@@ -33,12 +33,12 @@
       "cycle": 171,
       "previous": [],
       "target": {
-        "build": 171,
+        "build": 173,
         "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-79-lisibilite-branches-versions-171/serveur.tar.gz",
-        "released_at": "2026-12-16T08:06:02+00:00",
-        "sha256": "60d0249adfbd4656c9ab0ce7114c633ddaaccb9d9e32eea957869e4c777a5c69",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-79-lisibilite-branches-versions-173/serveur.tar.gz",
+        "released_at": "2026-12-16T09:02:28+00:00",
+        "sha256": "f119b160fb4d57a6f46b8948abfd1c3dd01c31d49569929090991f4772461833",
         "size": 101104
       }
     },
