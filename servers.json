@@ -19,13 +19,13 @@
       "cycle": 165,
       "previous": [],
       "target": {
-        "build": 165,
+        "build": 195,
         "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-165/serveur.tar.gz",
-        "released_at": "2026-12-16T07:19:25+00:00",
-        "sha256": "89fa9ac5aad987be9a33eab35ca699d852e55339dff4ef45c9f64a7880eaafa1",
-        "size": 101109
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-195/serveur.tar.gz",
+        "released_at": "2026-12-16T13:15:38+00:00",
+        "sha256": "5d64e67e3ab819d8fcc15bd984a3879894ec7befd4aafcd828d1726549755db4",
+        "size": 101105
       }
     },
     "dev": {

@@ -89,6 +89,30 @@
         "web_sha256": "9a85c5a71c4c90e3d715756ca8549a46bdddd26f4e7c6554f1271d7c38889180"
       }
     ],
+    "99-traductions-lanceur-2-19": [
+      {
+        "binary_version": 6,
+        "branch": "99-traductions-lanceur-2-19",
+        "channel": "99-traductions-lanceur-2-19",
+        "content_version": 195,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-195/manifest.json",
+        "released_at": "2026-12-16T13:15:38+00:00",
+        "tag": "jsn-99-traductions-lanceur-2-19-195",
+        "version_name": "0.3.16-b3",
+        "web_sha256": "8d3a032c5531adf661243e98f02f00d671cf17d2ad4b784c0c62e9e3d16d7142"
+      },
+      {
+        "binary_version": 6,
+        "branch": "99-traductions-lanceur-2-19",
+        "channel": "99-traductions-lanceur-2-19",
+        "content_version": 165,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-165/manifest.json",
+        "released_at": "2026-12-16T07:19:25+00:00",
+        "tag": "jsn-99-traductions-lanceur-2-19-165",
+        "version_name": "0.3.11-99-traductions-lanceur-2-19-1",
+        "web_sha256": "3e041222a8df3eeb332c24bf59e19630e283048252872b69299faadb4573c7dd"
+      }
+    ],
     "106-lobby-actif-entrainement": [
       {
         "binary_version": 6,
@@ -144,19 +168,6 @@
         "tag": "jsn-106-lobby-actif-entrainement-184",
         "version_name": "0.3.12-106-lobby-actif-entrainement-1",
         "web_sha256": "ed370b2228889dba9fade7bc224757efd2818123deea1d0532c138969e835a31"
-      }
-    ],
-    "99-traductions-lanceur-2-19": [
-      {
-        "binary_version": 6,
-        "branch": "99-traductions-lanceur-2-19",
-        "channel": "99-traductions-lanceur-2-19",
-        "content_version": 165,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-165/manifest.json",
-        "released_at": "2026-12-16T07:19:25+00:00",
-        "tag": "jsn-99-traductions-lanceur-2-19-165",
-        "version_name": "0.3.11-99-traductions-lanceur-2-19-1",
-        "web_sha256": "3e041222a8df3eeb332c24bf59e19630e283048252872b69299faadb4573c7dd"
       }
     ],
     "launcher-d1d9d34a6b67": [
