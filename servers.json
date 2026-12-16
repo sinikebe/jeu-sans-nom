@@ -38,6 +38,20 @@
         "size": 101673
       }
     },
+    "f-efaaf4081158091dde676c52": {
+      "branch": "claude/project-thread-wl05d1",
+      "cycle": 226,
+      "previous": [],
+      "target": {
+        "build": 226,
+        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-226/serveur.tar.gz",
+        "released_at": "2026-12-16T19:53:15+00:00",
+        "sha256": "b7a76ca5a9c14eba83cdc03c9641409f7cf78b2f540f667dff625fe55ba2ca94",
+        "size": 101127
+      }
+    },
     "main": {
       "branch": "main",
       "cycle": 34,

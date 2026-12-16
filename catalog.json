@@ -89,6 +89,19 @@
         "web_sha256": "acce51aae1bfb6ed179644cba493d903776a99bef2438883bf4ed8b856d67d7f"
       }
     ],
+    "claude/project-thread-wl05d1": [
+      {
+        "binary_version": 6,
+        "branch": "claude/project-thread-wl05d1",
+        "channel": "f-efaaf4081158091dde676c52",
+        "content_version": 226,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-226/manifest.json",
+        "released_at": "2026-12-16T19:53:15+00:00",
+        "tag": "jsn-f-efaaf4081158091dde676c52-226",
+        "version_name": "0.3.23-b2",
+        "web_sha256": "577efa5b340c7a7649efa5473ef7a43e0381cb0dc4e5b5de911328eb1a133f9a"
+      }
+    ],
     "92-fiabiliser-salons": [
       {
         "binary_version": 6,
