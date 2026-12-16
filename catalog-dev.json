@@ -72,52 +72,6 @@
         "web_sha256": "75f930ce64f83b72a2ef56478d6439351dd1c887d389937e643e4785dcb564b3"
       }
     ],
-    "86-outils-entrainement": [
-      {
-        "binary_version": 6,
-        "branch": "86-outils-entrainement",
-        "channel": "86-outils-entrainement",
-        "content_version": 181,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-181/manifest.json",
-        "released_at": "2026-12-16T09:14:06+00:00",
-        "tag": "jsn-86-outils-entrainement-181",
-        "version_name": "0.3.12-86-outils-entrainement-15",
-        "web_sha256": "38b66d5da3e89814f43ac80514b38a995a6e3e2e6a4c0a718111d6ce51508cb5"
-      },
-      {
-        "binary_version": 6,
-        "branch": "86-outils-entrainement",
-        "channel": "86-outils-entrainement",
-        "content_version": 180,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-180/manifest.json",
-        "released_at": "2026-12-16T09:13:05+00:00",
-        "tag": "jsn-86-outils-entrainement-180",
-        "version_name": "0.3.12-86-outils-entrainement-14",
-        "web_sha256": "2d9a3e0c9ecfae141ec26c7cce62ea9cbb0fd1444aae7e33022b17d7160b23cd"
-      },
-      {
-        "binary_version": 6,
-        "branch": "86-outils-entrainement",
-        "channel": "86-outils-entrainement",
-        "content_version": 176,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-176/manifest.json",
-        "released_at": "2026-12-16T09:10:46+00:00",
-        "tag": "jsn-86-outils-entrainement-176",
-        "version_name": "0.3.12-86-outils-entrainement-13",
-        "web_sha256": "65c7281836d1dc525a45803bdc9e4904b7dc1b570d85fcf3380c3fd3f5a4327b"
-      },
-      {
-        "binary_version": 6,
-        "branch": "86-outils-entrainement",
-        "channel": "86-outils-entrainement",
-        "content_version": 174,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-174/manifest.json",
-        "released_at": "2026-12-16T09:05:22+00:00",
-        "tag": "jsn-86-outils-entrainement-174",
-        "version_name": "0.3.12-86-outils-entrainement-12",
-        "web_sha256": "5206ff3f3d4f020c83fa0bc7a3829f37792cdec9cc64a9ac808bb48a194760ee"
-      }
-    ],
     "87-menu-principal-options": [
       {
         "binary_version": 6,
