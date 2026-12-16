@@ -89,20 +89,18 @@
         "web_sha256": "ea00944f40a98622bf75016cce66ffd52e13f7af0c1c036cea0f1bcbf78dc079"
       }
     ],
-    "108-details-reseau": [
+    "106-lobby-actif-entrainement": [
       {
         "binary_version": 6,
-        "branch": "108-details-reseau",
-        "channel": "108-details-reseau",
-        "content_version": 198,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-108-details-reseau-198/manifest.json",
-        "released_at": "2026-12-16T13:24:47+00:00",
-        "tag": "jsn-108-details-reseau-198",
-        "version_name": "0.3.17-b1",
-        "web_sha256": "7452fbe051af95ed7b430330d1f410d34dbd567a2754cab5798d587c485649f4"
-      }
-    ],
-    "106-lobby-actif-entrainement": [
+        "branch": "106-lobby-actif-entrainement",
+        "channel": "106-lobby-actif-entrainement",
+        "content_version": 199,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-199/manifest.json",
+        "released_at": "2026-12-16T13:26:58+00:00",
+        "tag": "jsn-106-lobby-actif-entrainement-199",
+        "version_name": "0.3.17-b6",
+        "web_sha256": "13abfcce0a1dba6a0791df7d44238733f34bc45fbaeadb95554ae2a2b577700a"
+      },
       {
         "binary_version": 6,
         "branch": "106-lobby-actif-entrainement",
@@ -157,6 +155,19 @@
         "tag": "jsn-106-lobby-actif-entrainement-184",
         "version_name": "0.3.12-106-lobby-actif-entrainement-1",
         "web_sha256": "ed370b2228889dba9fade7bc224757efd2818123deea1d0532c138969e835a31"
+      }
+    ],
+    "108-details-reseau": [
+      {
+        "binary_version": 6,
+        "branch": "108-details-reseau",
+        "channel": "108-details-reseau",
+        "content_version": 198,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-108-details-reseau-198/manifest.json",
+        "released_at": "2026-12-16T13:24:47+00:00",
+        "tag": "jsn-108-details-reseau-198",
+        "version_name": "0.3.17-b1",
+        "web_sha256": "7452fbe051af95ed7b430330d1f410d34dbd567a2754cab5798d587c485649f4"
       }
     ],
     "launcher-d1d9d34a6b67": [
