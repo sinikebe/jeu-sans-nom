@@ -101,41 +101,6 @@
         "version_name": "0.3.23-b2",
         "web_sha256": "577efa5b340c7a7649efa5473ef7a43e0381cb0dc4e5b5de911328eb1a133f9a"
       }
-    ],
-    "92-fiabiliser-salons": [
-      {
-        "binary_version": 6,
-        "branch": "92-fiabiliser-salons",
-        "channel": "92-fiabiliser-salons",
-        "content_version": 224,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-fiabiliser-salons-224/manifest.json",
-        "released_at": "2026-12-16T19:23:05+00:00",
-        "tag": "jsn-92-fiabiliser-salons-224",
-        "version_name": "0.3.23-b3",
-        "web_sha256": "ffd6ad9eeba12b0963acc7bf6e21e28e67a20ab989329e28fe29d62c34621a55"
-      },
-      {
-        "binary_version": 6,
-        "branch": "92-fiabiliser-salons",
-        "channel": "92-fiabiliser-salons",
-        "content_version": 223,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-fiabiliser-salons-223/manifest.json",
-        "released_at": "2026-12-16T19:20:10+00:00",
-        "tag": "jsn-92-fiabiliser-salons-223",
-        "version_name": "0.3.23-b2",
-        "web_sha256": "c0708231f4b44e0c20695d92a6bce413fde69d93c3f0c6855375b0c499945ea5"
-      },
-      {
-        "binary_version": 6,
-        "branch": "92-fiabiliser-salons",
-        "channel": "92-fiabiliser-salons",
-        "content_version": 222,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-fiabiliser-salons-222/manifest.json",
-        "released_at": "2026-12-16T19:10:07+00:00",
-        "tag": "jsn-92-fiabiliser-salons-222",
-        "version_name": "0.3.23-b1",
-        "web_sha256": "f6871b102bef41d8d2f944b60ee5c00af43059a99e7d05ffe081d5d7d59f79e4"
-      }
     ]
   },
   "schema": 1

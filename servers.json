@@ -1,19 +1,5 @@
 {
   "channels": {
-    "92-fiabiliser-salons": {
-      "branch": "92-fiabiliser-salons",
-      "cycle": 222,
-      "previous": [],
-      "target": {
-        "build": 224,
-        "code_sha256": "ac58a14185e97229ebf69bee835b7c8fd02cade4ecabdd2f5aa252ad4b2f54d1",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-fiabiliser-salons-224/serveur.tar.gz",
-        "released_at": "2026-12-16T19:23:05+00:00",
-        "sha256": "c9e28b61a46477c65500af6bbb468fca3b73eb97bd16f1dd5af1164cae89bbfd",
-        "size": 101805
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 204,
@@ -67,7 +53,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "92-fiabiliser-salons": {
+      "branch": "92-fiabiliser-salons",
+      "cycle": 222,
+      "last": 225
+    }
+  },
   "retired": {
     "101-permission-installation-apk": [
       166
