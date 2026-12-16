@@ -5,13 +5,13 @@
       "cycle": 222,
       "previous": [],
       "target": {
-        "build": 222,
-        "code_sha256": "787c749c955b07a59778f478d531a8be1320a10dcbe661e2d49942a189bf7ca9",
+        "build": 223,
+        "code_sha256": "ac58a14185e97229ebf69bee835b7c8fd02cade4ecabdd2f5aa252ad4b2f54d1",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-fiabiliser-salons-222/serveur.tar.gz",
-        "released_at": "2026-12-16T19:10:07+00:00",
-        "sha256": "884aa0b6aa03037d6f6b7d5eedd42554b42932c512adb51650429c96419e548e",
-        "size": 101695
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-fiabiliser-salons-223/serveur.tar.gz",
+        "released_at": "2026-12-16T19:20:10+00:00",
+        "sha256": "8cf7c46a756d7d050d901d201c58606a774f615fbd8957ebaa765a12d35a867b",
+        "size": 101805
       }
     },
     "dev": {
