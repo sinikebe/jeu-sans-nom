@@ -66,6 +66,17 @@
         "binary_version": 6,
         "branch": "86-outils-entrainement",
         "channel": "86-outils-entrainement",
+        "content_version": 180,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-180/manifest.json",
+        "released_at": "2026-12-16T09:13:05+00:00",
+        "tag": "jsn-86-outils-entrainement-180",
+        "version_name": "0.3.12-86-outils-entrainement-14",
+        "web_sha256": "2d9a3e0c9ecfae141ec26c7cce62ea9cbb0fd1444aae7e33022b17d7160b23cd"
+      },
+      {
+        "binary_version": 6,
+        "branch": "86-outils-entrainement",
+        "channel": "86-outils-entrainement",
         "content_version": 176,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-176/manifest.json",
         "released_at": "2026-12-16T09:10:46+00:00",
