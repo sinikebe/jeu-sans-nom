@@ -33,13 +33,13 @@
       "cycle": 145,
       "previous": [],
       "target": {
-        "build": 153,
+        "build": 161,
         "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-partie-hebergee-code-court-153/serveur.tar.gz",
-        "released_at": "2026-12-16T00:44:25+00:00",
-        "sha256": "13aff80bfc01dc6cfd98fc45354846c4ad8803d45e8d63e8db27ded1fb56bc12",
-        "size": 101111
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-partie-hebergee-code-court-161/serveur.tar.gz",
+        "released_at": "2026-12-16T01:44:30+00:00",
+        "sha256": "f4f0c6cac80c150c204add102c1f68974d72566e4c12e1fe9a350f7a656e486e",
+        "size": 101110
       }
     },
     "dev": {

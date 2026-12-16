@@ -58,6 +58,17 @@
     ],
     "92-partie-hebergee-code-court": [
       {
+        "binary_version": 6,
+        "branch": "92-partie-hebergee-code-court",
+        "channel": "92-partie-hebergee-code-court",
+        "content_version": 161,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-92-partie-hebergee-code-court-161/manifest.json",
+        "released_at": "2026-12-16T01:44:30+00:00",
+        "tag": "jsn-92-partie-hebergee-code-court-161",
+        "version_name": "0.3.10-92-partie-hebergee-code-court-9",
+        "web_sha256": "0087af0412d92013a2c16b73b5cec53c52d494c405bb06b102b6356737286ef8"
+      },
+      {
         "branch": "92-partie-hebergee-code-court",
         "channel": "92-partie-hebergee-code-court",
         "content_version": 153,
