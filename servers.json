@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "92-partie-hebergee-code-court": {
-      "branch": "92-partie-hebergee-code-court",
-      "cycle": 145,
-      "last": 161
-    }
-  },
+  "pending": {},
   "retired": {
     "16-skill-images-du-jeu": [
       128
@@ -102,6 +96,9 @@
     "82-figer-version-code-android": [
       122
     ],
+    "92-partie-hebergee-code-court": [
+      145
+    ],
     "96-editions-public-dev": [
       155
     ],
@@ -124,6 +121,7 @@
     "76-infos-techniques-lanceur": 108,
     "80-lanceur-issue-depot-externe": 119,
     "82-figer-version-code-android": 122,
+    "92-partie-hebergee-code-court": 161,
     "96-editions-public-dev": 155,
     "f-67f803f516c30ed71adf07b5": 92,
     "launcher-19cdc16e763f": 151
