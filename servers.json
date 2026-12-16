@@ -81,19 +81,16 @@
       }
     }
   },
-  "pending": {
-    "49-reprise-gestionnaire": {
-      "branch": "49-reprise-gestionnaire",
-      "cycle": 129,
-      "last": 149
-    }
-  },
+  "pending": {},
   "retired": {
     "16-skill-images-du-jeu": [
       128
     ],
     "48-retrait-instances": [
       103
+    ],
+    "49-reprise-gestionnaire": [
+      129
     ],
     "67-statut-serveur-204": [
       99
@@ -120,6 +117,7 @@
   "retired_through": {
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
+    "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
     "67-statut-serveur-204": 99,
     "68-nettoyage-serveur-tests": 96,
