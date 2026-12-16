@@ -123,13 +123,7 @@
       }
     }
   },
-  "pending": {
-    "86-outils-entrainement": {
-      "branch": "86-outils-entrainement",
-      "cycle": 141,
-      "last": 181
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -161,6 +155,9 @@
     "82-figer-version-code-android": [
       122
     ],
+    "86-outils-entrainement": [
+      141
+    ],
     "92-partie-hebergee-code-court": [
       145
     ],
@@ -187,6 +184,7 @@
     "76-infos-techniques-lanceur": 108,
     "80-lanceur-issue-depot-externe": 119,
     "82-figer-version-code-android": 122,
+    "86-outils-entrainement": 181,
     "92-partie-hebergee-code-court": 161,
     "96-editions-public-dev": 155,
     "f-67f803f516c30ed71adf07b5": 92,
