@@ -57,13 +57,7 @@
       }
     }
   },
-  "pending": {
-    "99-traductions-lanceur-2-19": {
-      "branch": "99-traductions-lanceur-2-19",
-      "cycle": 165,
-      "last": 196
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -113,6 +107,9 @@
     "96-editions-public-dev": [
       155
     ],
+    "99-traductions-lanceur-2-19": [
+      165
+    ],
     "f-67f803f516c30ed71adf07b5": [
       57
     ],
@@ -139,6 +136,7 @@
     "87-menu-principal-options": 183,
     "92-partie-hebergee-code-court": 161,
     "96-editions-public-dev": 155,
+    "99-traductions-lanceur-2-19": 196,
     "f-67f803f516c30ed71adf07b5": 92,
     "launcher-19cdc16e763f": 151
   },
