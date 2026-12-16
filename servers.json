@@ -29,19 +29,16 @@
       }
     }
   },
-  "pending": {
-    "106-lobby-actif-entrainement": {
-      "branch": "106-lobby-actif-entrainement",
-      "cycle": 184,
-      "last": 206
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
     ],
     "103-retour-launcher": [
       169
+    ],
+    "106-lobby-actif-entrainement": [
+      184
     ],
     "108-details-reseau": [
       198
@@ -104,6 +101,7 @@
   "retired_through": {
     "101-permission-installation-apk": 172,
     "103-retour-launcher": 191,
+    "106-lobby-actif-entrainement": 206,
     "108-details-reseau": 202,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
