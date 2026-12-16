@@ -28,6 +28,20 @@
         "size": 101104
       }
     },
+    "106-lobby-actif-entrainement": {
+      "branch": "106-lobby-actif-entrainement",
+      "cycle": 184,
+      "previous": [],
+      "target": {
+        "build": 184,
+        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-184/serveur.tar.gz",
+        "released_at": "2026-12-16T09:06:37+00:00",
+        "sha256": "9933443db33ed53c12505a84cb6c8de19c1bf526810503a0548a856704d0672a",
+        "size": 101110
+      }
+    },
     "79-lisibilite-branches-versions": {
       "branch": "79-lisibilite-branches-versions",
       "cycle": 171,
