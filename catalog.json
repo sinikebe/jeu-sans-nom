@@ -145,52 +145,6 @@
         "version_name": "0.3.23-b2",
         "web_sha256": "577efa5b340c7a7649efa5473ef7a43e0381cb0dc4e5b5de911328eb1a133f9a"
       }
-    ],
-    "launcher-8fecfdf0d7e8": [
-      {
-        "binary_version": 6,
-        "branch": "launcher-8fecfdf0d7e8",
-        "channel": "launcher-8fecfdf0d7e8",
-        "content_version": 236,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-8fecfdf0d7e8-236/manifest.json",
-        "released_at": "2026-12-16T20:38:47+00:00",
-        "tag": "jsn-launcher-8fecfdf0d7e8-236",
-        "version_name": "0.3.24-b7",
-        "web_sha256": "b503de8a5f27a8b6c1b4fa5e47e519311104ee453e22c713a87e38b6c8306e4b"
-      },
-      {
-        "binary_version": 6,
-        "branch": "launcher-8fecfdf0d7e8",
-        "channel": "launcher-8fecfdf0d7e8",
-        "content_version": 232,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-8fecfdf0d7e8-232/manifest.json",
-        "released_at": "2026-12-16T20:22:34+00:00",
-        "tag": "jsn-launcher-8fecfdf0d7e8-232",
-        "version_name": "0.3.24-b5",
-        "web_sha256": "1b455814a69e0e96c3e1989b1a1730c325da15d6cd691a8e14e74dda82b874a1"
-      },
-      {
-        "binary_version": 6,
-        "branch": "launcher-8fecfdf0d7e8",
-        "channel": "launcher-8fecfdf0d7e8",
-        "content_version": 230,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-8fecfdf0d7e8-230/manifest.json",
-        "released_at": "2026-12-16T20:05:43+00:00",
-        "tag": "jsn-launcher-8fecfdf0d7e8-230",
-        "version_name": "0.3.24-b4",
-        "web_sha256": "a308f4067e0adc750f7a40b1eb73c4073142e1b416805a535781bd31d91fe34f"
-      },
-      {
-        "binary_version": 6,
-        "branch": "launcher-8fecfdf0d7e8",
-        "channel": "launcher-8fecfdf0d7e8",
-        "content_version": 228,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-8fecfdf0d7e8-228/manifest.json",
-        "released_at": "2026-12-16T20:02:44+00:00",
-        "tag": "jsn-launcher-8fecfdf0d7e8-228",
-        "version_name": "0.3.24-b3",
-        "web_sha256": "084ef2391f3d6bf4a59b6f4a4420055574ec020e8724e16a72ab254cbad0adb7"
-      }
     ]
   },
   "schema": 1
