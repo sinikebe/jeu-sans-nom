@@ -5,12 +5,12 @@
       "cycle": 129,
       "previous": [],
       "target": {
-        "build": 129,
+        "build": 149,
         "code_sha256": "7974d7cb90fb02e01c6a28abec0caf0f7ce7b0cca17f74f66120e7fa4de8451a",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-49-reprise-gestionnaire-129/serveur.tar.gz",
-        "released_at": "2026-12-15T20:43:35+00:00",
-        "sha256": "4850cc15ccfa0920cdbbc18e1628ca32bfce5f8b2d07535be2a78d16fb009256",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-49-reprise-gestionnaire-149/serveur.tar.gz",
+        "released_at": "2026-12-16T00:22:46+00:00",
+        "sha256": "5bc1877ce85849ce8055cc1ab1c7fbd2ca640dc4aff05e681784e0d185a6d928",
         "size": 84452
       }
     },
