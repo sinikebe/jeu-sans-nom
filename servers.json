@@ -5,13 +5,13 @@
       "cycle": 141,
       "previous": [],
       "target": {
-        "build": 141,
-        "code_sha256": "58128a37c4114d9f295a9b7d3147450c4bc4e2c4d607f0855d186172d4746a28",
+        "build": 159,
+        "code_sha256": "7974d7cb90fb02e01c6a28abec0caf0f7ce7b0cca17f74f66120e7fa4de8451a",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-141/serveur.tar.gz",
-        "released_at": "2026-12-15T22:06:36+00:00",
-        "sha256": "7f8b048e1529cc7974d69344382073766cb083fa1180e070c5718679eed307da",
-        "size": 83261
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-159/serveur.tar.gz",
+        "released_at": "2026-12-16T01:41:41+00:00",
+        "sha256": "dc1bf40adbcdd8a3b925644efa200ac7ce97ce381d2e6ef8fe13fb4d505b2c76",
+        "size": 84456
       }
     },
     "87-menu-principal-options": {
