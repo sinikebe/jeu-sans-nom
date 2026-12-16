@@ -29,13 +29,7 @@
       }
     }
   },
-  "pending": {
-    "111-outils-et-pause-entrainement": {
-      "branch": "111-outils-et-pause-entrainement",
-      "cycle": 209,
-      "last": 210
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -48,6 +42,9 @@
     ],
     "108-details-reseau": [
       198
+    ],
+    "111-outils-et-pause-entrainement": [
+      209
     ],
     "16-skill-images-du-jeu": [
       128
@@ -109,6 +106,7 @@
     "103-retour-launcher": 191,
     "106-lobby-actif-entrainement": 206,
     "108-details-reseau": 202,
+    "111-outils-et-pause-entrainement": 210,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
