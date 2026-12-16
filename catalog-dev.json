@@ -57,6 +57,19 @@
         "web_sha256": "ea00944f40a98622bf75016cce66ffd52e13f7af0c1c036cea0f1bcbf78dc079"
       }
     ],
+    "108-details-reseau": [
+      {
+        "binary_version": 6,
+        "branch": "108-details-reseau",
+        "channel": "108-details-reseau",
+        "content_version": 198,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-108-details-reseau-198/manifest.json",
+        "released_at": "2026-12-16T13:24:47+00:00",
+        "tag": "jsn-108-details-reseau-198",
+        "version_name": "0.3.17-b1",
+        "web_sha256": "7452fbe051af95ed7b430330d1f410d34dbd567a2754cab5798d587c485649f4"
+      }
+    ],
     "106-lobby-actif-entrainement": [
       {
         "binary_version": 6,
