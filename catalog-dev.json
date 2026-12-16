@@ -24,6 +24,19 @@
         "web_sha256": "b283ddb50f047a0104e0489bfcf91b0192dfef0aadf52a647079016af03f71f4"
       }
     ],
+    "103-retour-launcher": [
+      {
+        "binary_version": 6,
+        "branch": "103-retour-launcher",
+        "channel": "103-retour-launcher",
+        "content_version": 169,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-169/manifest.json",
+        "released_at": "2026-12-16T07:35:24+00:00",
+        "tag": "jsn-103-retour-launcher-169",
+        "version_name": "0.3.11-103-retour-launcher-1",
+        "web_sha256": "659d7357ff23cd72cd36530dde1a3ec672a66cd1abf3e7f180bec22c4ee17c92"
+      }
+    ],
     "87-menu-principal-options": [
       {
         "binary_version": 6,

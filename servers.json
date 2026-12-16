@@ -14,6 +14,20 @@
         "size": 101114
       }
     },
+    "103-retour-launcher": {
+      "branch": "103-retour-launcher",
+      "cycle": 169,
+      "previous": [],
+      "target": {
+        "build": 169,
+        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-169/serveur.tar.gz",
+        "released_at": "2026-12-16T07:35:24+00:00",
+        "sha256": "60d9a4100a4bb2bd8b01f3f169b85070243c8f46f1714e7293f20b1f3c91aec6",
+        "size": 101104
+      }
+    },
     "86-outils-entrainement": {
       "branch": "86-outils-entrainement",
       "cycle": 141,
