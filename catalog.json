@@ -89,30 +89,6 @@
         "web_sha256": "786307f0c1bcc9157d3d3c89ec2d90bff0cfdfa396d0ffd5f1be8976c0a43f84"
       }
     ],
-    "launcher-d1d9d34a6b67": [
-      {
-        "binary_version": 6,
-        "branch": "launcher-d1d9d34a6b67",
-        "channel": "launcher-d1d9d34a6b67",
-        "content_version": 200,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-d1d9d34a6b67-200/manifest.json",
-        "released_at": "2026-12-16T13:33:31+00:00",
-        "tag": "jsn-launcher-d1d9d34a6b67-200",
-        "version_name": "0.3.17-b3",
-        "web_sha256": "11a427693b3bc2cb3566c967f4ebaa585fc129593d6862abc85c5585e188dbad"
-      },
-      {
-        "binary_version": 6,
-        "branch": "launcher-d1d9d34a6b67",
-        "channel": "launcher-d1d9d34a6b67",
-        "content_version": 164,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-d1d9d34a6b67-164/manifest.json",
-        "released_at": "2026-12-16T02:28:19+00:00",
-        "tag": "jsn-launcher-d1d9d34a6b67-164",
-        "version_name": "0.3.11-launcher-d1d9d34a6b67-1",
-        "web_sha256": "1044d435b3926180ff13d06c2f0d7b2eb614daa0b7a854521f912e06b6b0fb9e"
-      }
-    ],
     "106-lobby-actif-entrainement": [
       {
         "binary_version": 6,
