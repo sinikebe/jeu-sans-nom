@@ -19,13 +19,13 @@
       "cycle": 142,
       "previous": [],
       "target": {
-        "build": 160,
-        "code_sha256": "7974d7cb90fb02e01c6a28abec0caf0f7ce7b0cca17f74f66120e7fa4de8451a",
+        "build": 163,
+        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-160/serveur.tar.gz",
-        "released_at": "2026-12-16T01:43:24+00:00",
-        "sha256": "c5307440e037a12731a964675f5b50a58fe627ca4c48c09ad86c07ea3f6a2842",
-        "size": 84458
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-163/serveur.tar.gz",
+        "released_at": "2026-12-16T01:55:58+00:00",
+        "sha256": "c3fdee26dbd5fd67b57e1645e68ee579e7e1eab99e73df44915ec941af71923f",
+        "size": 101114
       }
     },
     "dev": {
