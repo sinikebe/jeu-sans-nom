@@ -52,13 +52,13 @@
       "cycle": 228,
       "previous": [],
       "target": {
-        "build": 232,
+        "build": 236,
         "code_sha256": "ac58a14185e97229ebf69bee835b7c8fd02cade4ecabdd2f5aa252ad4b2f54d1",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-8fecfdf0d7e8-232/serveur.tar.gz",
-        "released_at": "2026-12-16T20:22:34+00:00",
-        "sha256": "85ece893c8957dde5d86787ba1178f3ceef3a8852a831db33891edbe9886c5ac",
-        "size": 101802
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-8fecfdf0d7e8-236/serveur.tar.gz",
+        "released_at": "2026-12-16T20:38:47+00:00",
+        "sha256": "7208253eea8bde620470f5a4063b3e23c4a1a5b4ed42f242aae5ce2daf33431d",
+        "size": 101804
       }
     },
     "main": {
