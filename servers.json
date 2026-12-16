@@ -53,13 +53,7 @@
       }
     }
   },
-  "pending": {
-    "92-fiabiliser-salons": {
-      "branch": "92-fiabiliser-salons",
-      "cycle": 222,
-      "last": 225
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -118,6 +112,9 @@
     "87-menu-principal-options": [
       142
     ],
+    "92-fiabiliser-salons": [
+      222
+    ],
     "92-partie-hebergee-code-court": [
       145
     ],
@@ -159,6 +156,7 @@
     "82-figer-version-code-android": 122,
     "86-outils-entrainement": 181,
     "87-menu-principal-options": 183,
+    "92-fiabiliser-salons": 225,
     "92-partie-hebergee-code-court": 161,
     "96-editions-public-dev": 155,
     "99-traductions-lanceur-2-19": 196,
