@@ -95,13 +95,7 @@
       }
     }
   },
-  "pending": {
-    "87-menu-principal-options": {
-      "branch": "87-menu-principal-options",
-      "cycle": 142,
-      "last": 183
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -139,6 +133,9 @@
     "86-outils-entrainement": [
       141
     ],
+    "87-menu-principal-options": [
+      142
+    ],
     "92-partie-hebergee-code-court": [
       145
     ],
@@ -167,6 +164,7 @@
     "80-lanceur-issue-depot-externe": 119,
     "82-figer-version-code-android": 122,
     "86-outils-entrainement": 181,
+    "87-menu-principal-options": 183,
     "92-partie-hebergee-code-court": 161,
     "96-editions-public-dev": 155,
     "f-67f803f516c30ed71adf07b5": 92,
