@@ -5,6 +5,17 @@
         "binary_version": 6,
         "branch": "dev",
         "channel": "dev",
+        "content_version": 204,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-204/manifest.json",
+        "released_at": "2026-12-16T14:26:05+00:00",
+        "tag": "jsn-dev-204",
+        "version_name": "0.3.19",
+        "web_sha256": "acce51aae1bfb6ed179644cba493d903776a99bef2438883bf4ed8b856d67d7f"
+      },
+      {
+        "binary_version": 6,
+        "branch": "dev",
+        "channel": "dev",
         "content_version": 201,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-201/manifest.json",
         "released_at": "2026-12-16T13:38:56+00:00",
@@ -44,17 +55,6 @@
         "tag": "jsn-dev-188",
         "version_name": "0.3.15",
         "web_sha256": "52fe5535dbea1007a7ba29f023942c011870d59567dd4fbd75e8eec307cd3db2"
-      },
-      {
-        "binary_version": 6,
-        "branch": "dev",
-        "channel": "dev",
-        "content_version": 187,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-187/manifest.json",
-        "released_at": "2026-12-16T09:28:18+00:00",
-        "tag": "jsn-dev-187",
-        "version_name": "0.3.14",
-        "web_sha256": "786307f0c1bcc9157d3d3c89ec2d90bff0cfdfa396d0ffd5f1be8976c0a43f84"
       }
     ],
     "106-lobby-actif-entrainement": [
