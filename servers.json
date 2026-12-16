@@ -61,13 +61,13 @@
       "cycle": 142,
       "previous": [],
       "target": {
-        "build": 179,
+        "build": 182,
         "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-179/serveur.tar.gz",
-        "released_at": "2026-12-16T09:11:49+00:00",
-        "sha256": "4c744ecaad41227b7483f3ceeff5885d3fc22a21e538dc3e7ce986fd00b0548d",
-        "size": 101112
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-182/serveur.tar.gz",
+        "released_at": "2026-12-16T09:16:25+00:00",
+        "sha256": "bc554747a69295f447faf22cebd7d82a7da91159593e981dd9aa25dc0ba9bfaa",
+        "size": 101113
       }
     },
     "99-traductions-lanceur-2-19": {

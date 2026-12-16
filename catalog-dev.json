@@ -1,16 +1,29 @@
 {
   "branches": {
-    "dev": [
+    "103-retour-launcher": [
       {
         "binary_version": 6,
-        "branch": "dev",
-        "channel": "dev",
-        "content_version": 162,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-162/manifest.json",
-        "released_at": "2026-12-16T01:52:12+00:00",
-        "tag": "jsn-dev-162",
-        "version_name": "0.3.11",
-        "web_sha256": "9a686dca9faa3e2278ca5432e87ffaa831e38db01638e9f5055c04693f763e52"
+        "branch": "103-retour-launcher",
+        "channel": "103-retour-launcher",
+        "content_version": 169,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-169/manifest.json",
+        "released_at": "2026-12-16T07:35:24+00:00",
+        "tag": "jsn-103-retour-launcher-169",
+        "version_name": "0.3.11-103-retour-launcher-1",
+        "web_sha256": "659d7357ff23cd72cd36530dde1a3ec672a66cd1abf3e7f180bec22c4ee17c92"
+      }
+    ],
+    "106-lobby-actif-entrainement": [
+      {
+        "binary_version": 6,
+        "branch": "106-lobby-actif-entrainement",
+        "channel": "106-lobby-actif-entrainement",
+        "content_version": 184,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-184/manifest.json",
+        "released_at": "2026-12-16T09:06:37+00:00",
+        "tag": "jsn-106-lobby-actif-entrainement-184",
+        "version_name": "0.3.12-106-lobby-actif-entrainement-1",
+        "web_sha256": "ed370b2228889dba9fade7bc224757efd2818123deea1d0532c138969e835a31"
       }
     ],
     "79-lisibilite-branches-versions": [
@@ -110,6 +123,17 @@
         "binary_version": 6,
         "branch": "87-menu-principal-options",
         "channel": "87-menu-principal-options",
+        "content_version": 182,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-182/manifest.json",
+        "released_at": "2026-12-16T09:16:25+00:00",
+        "tag": "jsn-87-menu-principal-options-182",
+        "version_name": "0.3.12-87-menu-principal-options-19",
+        "web_sha256": "aae3c1b9fad98e2d930111abb94844ae02aee6497bf849d18ddc3cefe04dc472"
+      },
+      {
+        "binary_version": 6,
+        "branch": "87-menu-principal-options",
+        "channel": "87-menu-principal-options",
         "content_version": 179,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-179/manifest.json",
         "released_at": "2026-12-16T09:11:49+00:00",
@@ -140,32 +164,6 @@
         "web_sha256": "91f12ab98b0e3399acb5483bd8b6b0be00d703db5f7227a3e68f50861363fa07"
       }
     ],
-    "106-lobby-actif-entrainement": [
-      {
-        "binary_version": 6,
-        "branch": "106-lobby-actif-entrainement",
-        "channel": "106-lobby-actif-entrainement",
-        "content_version": 184,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-184/manifest.json",
-        "released_at": "2026-12-16T09:06:37+00:00",
-        "tag": "jsn-106-lobby-actif-entrainement-184",
-        "version_name": "0.3.12-106-lobby-actif-entrainement-1",
-        "web_sha256": "ed370b2228889dba9fade7bc224757efd2818123deea1d0532c138969e835a31"
-      }
-    ],
-    "103-retour-launcher": [
-      {
-        "binary_version": 6,
-        "branch": "103-retour-launcher",
-        "channel": "103-retour-launcher",
-        "content_version": 169,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-169/manifest.json",
-        "released_at": "2026-12-16T07:35:24+00:00",
-        "tag": "jsn-103-retour-launcher-169",
-        "version_name": "0.3.11-103-retour-launcher-1",
-        "web_sha256": "659d7357ff23cd72cd36530dde1a3ec672a66cd1abf3e7f180bec22c4ee17c92"
-      }
-    ],
     "99-traductions-lanceur-2-19": [
       {
         "binary_version": 6,
@@ -177,6 +175,19 @@
         "tag": "jsn-99-traductions-lanceur-2-19-165",
         "version_name": "0.3.11-99-traductions-lanceur-2-19-1",
         "web_sha256": "3e041222a8df3eeb332c24bf59e19630e283048252872b69299faadb4573c7dd"
+      }
+    ],
+    "dev": [
+      {
+        "binary_version": 6,
+        "branch": "dev",
+        "channel": "dev",
+        "content_version": 162,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-162/manifest.json",
+        "released_at": "2026-12-16T01:52:12+00:00",
+        "tag": "jsn-dev-162",
+        "version_name": "0.3.11",
+        "web_sha256": "9a686dca9faa3e2278ca5432e87ffaa831e38db01638e9f5055c04693f763e52"
       }
     ],
     "launcher-d1d9d34a6b67": [
