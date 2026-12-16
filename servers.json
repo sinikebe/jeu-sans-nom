@@ -14,20 +14,6 @@
         "size": 101109
       }
     },
-    "108-details-reseau": {
-      "branch": "108-details-reseau",
-      "cycle": 198,
-      "previous": [],
-      "target": {
-        "build": 202,
-        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-108-details-reseau-202/serveur.tar.gz",
-        "released_at": "2026-12-16T13:52:03+00:00",
-        "sha256": "8f03149f0888dda10ecaced0abe37c3d27638f396f1850e943a394510a929908",
-        "size": 101100
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 187,
@@ -57,7 +43,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "108-details-reseau": {
+      "branch": "108-details-reseau",
+      "cycle": 198,
+      "last": 202
+    }
+  },
   "retired": {
     "101-permission-installation-apk": [
       166
