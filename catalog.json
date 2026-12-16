@@ -1,35 +1,155 @@
 {
   "branches": {
-    "main": [
+    "101-permission-installation-apk": [
       {
-        "branch": "main",
-        "channel": "main",
-        "content_version": 94,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/manifest.json",
-        "released_at": "2026-12-15T02:27:54+00:00",
-        "tag": "jsn-main-94",
-        "version_name": "0.3.0",
-        "web_sha256": "a2363a682d0181e973af6106e9f29318c99da1450d44a77fb0d228a38a2ccfb1"
+        "binary_version": 6,
+        "branch": "101-permission-installation-apk",
+        "channel": "101-permission-installation-apk",
+        "content_version": 172,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-172/manifest.json",
+        "released_at": "2026-12-16T08:30:07+00:00",
+        "tag": "jsn-101-permission-installation-apk-172",
+        "version_name": "0.3.11-101-permission-installation-apk-4",
+        "web_sha256": "40bbf7e23add6b3c8768c45c40b8dc1b39f4bf9197cc111d3d20da7825835bd9"
       },
       {
-        "branch": "main",
-        "channel": "main",
-        "content_version": 38,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/manifest.json",
-        "released_at": "2026-12-13T18:43:10+00:00",
-        "tag": "jsn-main-38",
-        "version_name": "0.2.0",
-        "web_sha256": "80d7371fd40c494ab2c727086b31a09f97c4e395cb2754921e1a4af2afbd9965"
+        "binary_version": 6,
+        "branch": "101-permission-installation-apk",
+        "channel": "101-permission-installation-apk",
+        "content_version": 170,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-170/manifest.json",
+        "released_at": "2026-12-16T07:37:35+00:00",
+        "tag": "jsn-101-permission-installation-apk-170",
+        "version_name": "0.3.11-101-permission-installation-apk-3",
+        "web_sha256": "9e49bae202c61658352181375b64e19011581fa3cb51bafda575a9ec4f2d113f"
       },
       {
-        "branch": "main",
-        "channel": "main",
-        "content_version": 34,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-34/manifest.json",
-        "released_at": "2026-12-13T18:19:01+00:00",
-        "tag": "jsn-main-34",
-        "version_name": "0.1.0",
-        "web_sha256": "31f662e1a491dca7e33a08de02c27fffebe871dd46c33e57bbfce37d47c0240b"
+        "binary_version": 6,
+        "branch": "101-permission-installation-apk",
+        "channel": "101-permission-installation-apk",
+        "content_version": 167,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-167/manifest.json",
+        "released_at": "2026-12-16T07:25:21+00:00",
+        "tag": "jsn-101-permission-installation-apk-167",
+        "version_name": "0.3.11-101-permission-installation-apk-2",
+        "web_sha256": "a0e9337a8e86c5198c7e7d5e09c4fdbf2cee39d93218e94007cacef2160c3362"
+      },
+      {
+        "binary_version": 6,
+        "branch": "101-permission-installation-apk",
+        "channel": "101-permission-installation-apk",
+        "content_version": 166,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-166/manifest.json",
+        "released_at": "2026-12-16T07:21:37+00:00",
+        "tag": "jsn-101-permission-installation-apk-166",
+        "version_name": "0.3.11-101-permission-installation-apk-1",
+        "web_sha256": "b283ddb50f047a0104e0489bfcf91b0192dfef0aadf52a647079016af03f71f4"
+      }
+    ],
+    "103-retour-launcher": [
+      {
+        "binary_version": 6,
+        "branch": "103-retour-launcher",
+        "channel": "103-retour-launcher",
+        "content_version": 169,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-169/manifest.json",
+        "released_at": "2026-12-16T07:35:24+00:00",
+        "tag": "jsn-103-retour-launcher-169",
+        "version_name": "0.3.11-103-retour-launcher-1",
+        "web_sha256": "659d7357ff23cd72cd36530dde1a3ec672a66cd1abf3e7f180bec22c4ee17c92"
+      }
+    ],
+    "79-lisibilite-branches-versions": [
+      {
+        "binary_version": 6,
+        "branch": "79-lisibilite-branches-versions",
+        "channel": "79-lisibilite-branches-versions",
+        "content_version": 171,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-79-lisibilite-branches-versions-171/manifest.json",
+        "released_at": "2026-12-16T08:06:02+00:00",
+        "tag": "jsn-79-lisibilite-branches-versions-171",
+        "version_name": "0.3.11-b1",
+        "web_sha256": "75f930ce64f83b72a2ef56478d6439351dd1c887d389937e643e4785dcb564b3"
+      }
+    ],
+    "86-outils-entrainement": [
+      {
+        "binary_version": 4,
+        "branch": "86-outils-entrainement",
+        "channel": "86-outils-entrainement",
+        "content_version": 159,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-159/manifest.json",
+        "released_at": "2026-12-16T01:41:41+00:00",
+        "tag": "jsn-86-outils-entrainement-159",
+        "version_name": "0.3.10-86-outils-entrainement-10",
+        "web_sha256": "d24b78decef93b6c4dc27cdf25f13228e09038a41938f6c5983932f773f3ec88"
+      },
+      {
+        "branch": "86-outils-entrainement",
+        "channel": "86-outils-entrainement",
+        "content_version": 141,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-141/manifest.json",
+        "released_at": "2026-12-15T22:06:36+00:00",
+        "tag": "jsn-86-outils-entrainement-141",
+        "version_name": "0.3.6-86-outils-entrainement-9",
+        "web_sha256": "1ff2832a99aab31ff16e86596f78f689c9e0f34bade0eaf2e1c0b7ded814b635"
+      }
+    ],
+    "87-menu-principal-options": [
+      {
+        "binary_version": 6,
+        "branch": "87-menu-principal-options",
+        "channel": "87-menu-principal-options",
+        "content_version": 163,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-163/manifest.json",
+        "released_at": "2026-12-16T01:55:58+00:00",
+        "tag": "jsn-87-menu-principal-options-163",
+        "version_name": "0.3.11-87-menu-principal-options-13",
+        "web_sha256": "91f12ab98b0e3399acb5483bd8b6b0be00d703db5f7227a3e68f50861363fa07"
+      },
+      {
+        "binary_version": 4,
+        "branch": "87-menu-principal-options",
+        "channel": "87-menu-principal-options",
+        "content_version": 160,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-160/manifest.json",
+        "released_at": "2026-12-16T01:43:24+00:00",
+        "tag": "jsn-87-menu-principal-options-160",
+        "version_name": "0.3.10-87-menu-principal-options-12",
+        "web_sha256": "d3f49dbd686c76f4b0c8d86d47ede85eddf0449fa0c2f74045a1aaa8f76833b0"
+      },
+      {
+        "branch": "87-menu-principal-options",
+        "channel": "87-menu-principal-options",
+        "content_version": 148,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-148/manifest.json",
+        "released_at": "2026-12-15T23:20:49+00:00",
+        "tag": "jsn-87-menu-principal-options-148",
+        "version_name": "0.3.7-87-menu-principal-options-11",
+        "web_sha256": "d42e131c44e72835c64e81968561a0e5b4f1857efe5975fe0d09ef1701891e40"
+      },
+      {
+        "branch": "87-menu-principal-options",
+        "channel": "87-menu-principal-options",
+        "content_version": 142,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-142/manifest.json",
+        "released_at": "2026-12-15T22:07:32+00:00",
+        "tag": "jsn-87-menu-principal-options-142",
+        "version_name": "0.3.6-87-menu-principal-options-10",
+        "web_sha256": "1250806396cbcd7d0e8bd53d46c291dca17437c6351c3ffbd5b4d25138f3108e"
+      }
+    ],
+    "99-traductions-lanceur-2-19": [
+      {
+        "binary_version": 6,
+        "branch": "99-traductions-lanceur-2-19",
+        "channel": "99-traductions-lanceur-2-19",
+        "content_version": 165,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-165/manifest.json",
+        "released_at": "2026-12-16T07:19:25+00:00",
+        "tag": "jsn-99-traductions-lanceur-2-19-165",
+        "version_name": "0.3.11-99-traductions-lanceur-2-19-1",
+        "web_sha256": "3e041222a8df3eeb332c24bf59e19630e283048252872b69299faadb4573c7dd"
       }
     ],
     "dev": [
@@ -86,80 +206,6 @@
         "web_sha256": "5a588f54a98a4f8eb166d1cb880ee5a973ccfe3537c053d28a35cfecb191a8a2"
       }
     ],
-    "79-lisibilite-branches-versions": [
-      {
-        "binary_version": 6,
-        "branch": "79-lisibilite-branches-versions",
-        "channel": "79-lisibilite-branches-versions",
-        "content_version": 171,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-79-lisibilite-branches-versions-171/manifest.json",
-        "released_at": "2026-12-16T08:06:02+00:00",
-        "tag": "jsn-79-lisibilite-branches-versions-171",
-        "version_name": "0.3.11-b1",
-        "web_sha256": "75f930ce64f83b72a2ef56478d6439351dd1c887d389937e643e4785dcb564b3"
-      }
-    ],
-    "101-permission-installation-apk": [
-      {
-        "binary_version": 6,
-        "branch": "101-permission-installation-apk",
-        "channel": "101-permission-installation-apk",
-        "content_version": 170,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-170/manifest.json",
-        "released_at": "2026-12-16T07:37:35+00:00",
-        "tag": "jsn-101-permission-installation-apk-170",
-        "version_name": "0.3.11-101-permission-installation-apk-3",
-        "web_sha256": "9e49bae202c61658352181375b64e19011581fa3cb51bafda575a9ec4f2d113f"
-      },
-      {
-        "binary_version": 6,
-        "branch": "101-permission-installation-apk",
-        "channel": "101-permission-installation-apk",
-        "content_version": 167,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-167/manifest.json",
-        "released_at": "2026-12-16T07:25:21+00:00",
-        "tag": "jsn-101-permission-installation-apk-167",
-        "version_name": "0.3.11-101-permission-installation-apk-2",
-        "web_sha256": "a0e9337a8e86c5198c7e7d5e09c4fdbf2cee39d93218e94007cacef2160c3362"
-      },
-      {
-        "binary_version": 6,
-        "branch": "101-permission-installation-apk",
-        "channel": "101-permission-installation-apk",
-        "content_version": 166,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-166/manifest.json",
-        "released_at": "2026-12-16T07:21:37+00:00",
-        "tag": "jsn-101-permission-installation-apk-166",
-        "version_name": "0.3.11-101-permission-installation-apk-1",
-        "web_sha256": "b283ddb50f047a0104e0489bfcf91b0192dfef0aadf52a647079016af03f71f4"
-      }
-    ],
-    "103-retour-launcher": [
-      {
-        "binary_version": 6,
-        "branch": "103-retour-launcher",
-        "channel": "103-retour-launcher",
-        "content_version": 169,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-103-retour-launcher-169/manifest.json",
-        "released_at": "2026-12-16T07:35:24+00:00",
-        "tag": "jsn-103-retour-launcher-169",
-        "version_name": "0.3.11-103-retour-launcher-1",
-        "web_sha256": "659d7357ff23cd72cd36530dde1a3ec672a66cd1abf3e7f180bec22c4ee17c92"
-      }
-    ],
-    "99-traductions-lanceur-2-19": [
-      {
-        "binary_version": 6,
-        "branch": "99-traductions-lanceur-2-19",
-        "channel": "99-traductions-lanceur-2-19",
-        "content_version": 165,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-165/manifest.json",
-        "released_at": "2026-12-16T07:19:25+00:00",
-        "tag": "jsn-99-traductions-lanceur-2-19-165",
-        "version_name": "0.3.11-99-traductions-lanceur-2-19-1",
-        "web_sha256": "3e041222a8df3eeb332c24bf59e19630e283048252872b69299faadb4573c7dd"
-      }
-    ],
     "launcher-d1d9d34a6b67": [
       {
         "binary_version": 6,
@@ -173,71 +219,36 @@
         "web_sha256": "1044d435b3926180ff13d06c2f0d7b2eb614daa0b7a854521f912e06b6b0fb9e"
       }
     ],
-    "87-menu-principal-options": [
+    "main": [
       {
-        "binary_version": 6,
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 163,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-163/manifest.json",
-        "released_at": "2026-12-16T01:55:58+00:00",
-        "tag": "jsn-87-menu-principal-options-163",
-        "version_name": "0.3.11-87-menu-principal-options-13",
-        "web_sha256": "91f12ab98b0e3399acb5483bd8b6b0be00d703db5f7227a3e68f50861363fa07"
+        "branch": "main",
+        "channel": "main",
+        "content_version": 94,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/manifest.json",
+        "released_at": "2026-12-15T02:27:54+00:00",
+        "tag": "jsn-main-94",
+        "version_name": "0.3.0",
+        "web_sha256": "a2363a682d0181e973af6106e9f29318c99da1450d44a77fb0d228a38a2ccfb1"
       },
       {
-        "binary_version": 4,
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 160,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-160/manifest.json",
-        "released_at": "2026-12-16T01:43:24+00:00",
-        "tag": "jsn-87-menu-principal-options-160",
-        "version_name": "0.3.10-87-menu-principal-options-12",
-        "web_sha256": "d3f49dbd686c76f4b0c8d86d47ede85eddf0449fa0c2f74045a1aaa8f76833b0"
+        "branch": "main",
+        "channel": "main",
+        "content_version": 38,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/manifest.json",
+        "released_at": "2026-12-13T18:43:10+00:00",
+        "tag": "jsn-main-38",
+        "version_name": "0.2.0",
+        "web_sha256": "80d7371fd40c494ab2c727086b31a09f97c4e395cb2754921e1a4af2afbd9965"
       },
       {
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 148,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-148/manifest.json",
-        "released_at": "2026-12-15T23:20:49+00:00",
-        "tag": "jsn-87-menu-principal-options-148",
-        "version_name": "0.3.7-87-menu-principal-options-11",
-        "web_sha256": "d42e131c44e72835c64e81968561a0e5b4f1857efe5975fe0d09ef1701891e40"
-      },
-      {
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 142,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-142/manifest.json",
-        "released_at": "2026-12-15T22:07:32+00:00",
-        "tag": "jsn-87-menu-principal-options-142",
-        "version_name": "0.3.6-87-menu-principal-options-10",
-        "web_sha256": "1250806396cbcd7d0e8bd53d46c291dca17437c6351c3ffbd5b4d25138f3108e"
-      }
-    ],
-    "86-outils-entrainement": [
-      {
-        "binary_version": 4,
-        "branch": "86-outils-entrainement",
-        "channel": "86-outils-entrainement",
-        "content_version": 159,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-159/manifest.json",
-        "released_at": "2026-12-16T01:41:41+00:00",
-        "tag": "jsn-86-outils-entrainement-159",
-        "version_name": "0.3.10-86-outils-entrainement-10",
-        "web_sha256": "d24b78decef93b6c4dc27cdf25f13228e09038a41938f6c5983932f773f3ec88"
-      },
-      {
-        "branch": "86-outils-entrainement",
-        "channel": "86-outils-entrainement",
-        "content_version": 141,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-86-outils-entrainement-141/manifest.json",
-        "released_at": "2026-12-15T22:06:36+00:00",
-        "tag": "jsn-86-outils-entrainement-141",
-        "version_name": "0.3.6-86-outils-entrainement-9",
-        "web_sha256": "1ff2832a99aab31ff16e86596f78f689c9e0f34bade0eaf2e1c0b7ded814b635"
+        "branch": "main",
+        "channel": "main",
+        "content_version": 34,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-34/manifest.json",
+        "released_at": "2026-12-13T18:19:01+00:00",
+        "tag": "jsn-main-34",
+        "version_name": "0.1.0",
+        "web_sha256": "31f662e1a491dca7e33a08de02c27fffebe871dd46c33e57bbfce37d47c0240b"
       }
     ]
   },

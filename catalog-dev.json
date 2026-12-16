@@ -1,32 +1,17 @@
 {
   "branches": {
-    "dev": [
-      {
-        "binary_version": 6,
-        "branch": "dev",
-        "channel": "dev",
-        "content_version": 162,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-162/manifest.json",
-        "released_at": "2026-12-16T01:52:12+00:00",
-        "tag": "jsn-dev-162",
-        "version_name": "0.3.11",
-        "web_sha256": "9a686dca9faa3e2278ca5432e87ffaa831e38db01638e9f5055c04693f763e52"
-      }
-    ],
-    "79-lisibilite-branches-versions": [
-      {
-        "binary_version": 6,
-        "branch": "79-lisibilite-branches-versions",
-        "channel": "79-lisibilite-branches-versions",
-        "content_version": 171,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-79-lisibilite-branches-versions-171/manifest.json",
-        "released_at": "2026-12-16T08:06:02+00:00",
-        "tag": "jsn-79-lisibilite-branches-versions-171",
-        "version_name": "0.3.11-b1",
-        "web_sha256": "75f930ce64f83b72a2ef56478d6439351dd1c887d389937e643e4785dcb564b3"
-      }
-    ],
     "101-permission-installation-apk": [
+      {
+        "binary_version": 6,
+        "branch": "101-permission-installation-apk",
+        "channel": "101-permission-installation-apk",
+        "content_version": 172,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-172/manifest.json",
+        "released_at": "2026-12-16T08:30:07+00:00",
+        "tag": "jsn-101-permission-installation-apk-172",
+        "version_name": "0.3.11-101-permission-installation-apk-4",
+        "web_sha256": "40bbf7e23add6b3c8768c45c40b8dc1b39f4bf9197cc111d3d20da7825835bd9"
+      },
       {
         "binary_version": 6,
         "branch": "101-permission-installation-apk",
@@ -74,30 +59,17 @@
         "web_sha256": "659d7357ff23cd72cd36530dde1a3ec672a66cd1abf3e7f180bec22c4ee17c92"
       }
     ],
-    "99-traductions-lanceur-2-19": [
+    "79-lisibilite-branches-versions": [
       {
         "binary_version": 6,
-        "branch": "99-traductions-lanceur-2-19",
-        "channel": "99-traductions-lanceur-2-19",
-        "content_version": 165,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-165/manifest.json",
-        "released_at": "2026-12-16T07:19:25+00:00",
-        "tag": "jsn-99-traductions-lanceur-2-19-165",
-        "version_name": "0.3.11-99-traductions-lanceur-2-19-1",
-        "web_sha256": "3e041222a8df3eeb332c24bf59e19630e283048252872b69299faadb4573c7dd"
-      }
-    ],
-    "launcher-d1d9d34a6b67": [
-      {
-        "binary_version": 6,
-        "branch": "launcher-d1d9d34a6b67",
-        "channel": "launcher-d1d9d34a6b67",
-        "content_version": 164,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-d1d9d34a6b67-164/manifest.json",
-        "released_at": "2026-12-16T02:28:19+00:00",
-        "tag": "jsn-launcher-d1d9d34a6b67-164",
-        "version_name": "0.3.11-launcher-d1d9d34a6b67-1",
-        "web_sha256": "1044d435b3926180ff13d06c2f0d7b2eb614daa0b7a854521f912e06b6b0fb9e"
+        "branch": "79-lisibilite-branches-versions",
+        "channel": "79-lisibilite-branches-versions",
+        "content_version": 171,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-79-lisibilite-branches-versions-171/manifest.json",
+        "released_at": "2026-12-16T08:06:02+00:00",
+        "tag": "jsn-79-lisibilite-branches-versions-171",
+        "version_name": "0.3.11-b1",
+        "web_sha256": "75f930ce64f83b72a2ef56478d6439351dd1c887d389937e643e4785dcb564b3"
       }
     ],
     "87-menu-principal-options": [
@@ -111,6 +83,45 @@
         "tag": "jsn-87-menu-principal-options-163",
         "version_name": "0.3.11-87-menu-principal-options-13",
         "web_sha256": "91f12ab98b0e3399acb5483bd8b6b0be00d703db5f7227a3e68f50861363fa07"
+      }
+    ],
+    "99-traductions-lanceur-2-19": [
+      {
+        "binary_version": 6,
+        "branch": "99-traductions-lanceur-2-19",
+        "channel": "99-traductions-lanceur-2-19",
+        "content_version": 165,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-99-traductions-lanceur-2-19-165/manifest.json",
+        "released_at": "2026-12-16T07:19:25+00:00",
+        "tag": "jsn-99-traductions-lanceur-2-19-165",
+        "version_name": "0.3.11-99-traductions-lanceur-2-19-1",
+        "web_sha256": "3e041222a8df3eeb332c24bf59e19630e283048252872b69299faadb4573c7dd"
+      }
+    ],
+    "dev": [
+      {
+        "binary_version": 6,
+        "branch": "dev",
+        "channel": "dev",
+        "content_version": 162,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-162/manifest.json",
+        "released_at": "2026-12-16T01:52:12+00:00",
+        "tag": "jsn-dev-162",
+        "version_name": "0.3.11",
+        "web_sha256": "9a686dca9faa3e2278ca5432e87ffaa831e38db01638e9f5055c04693f763e52"
+      }
+    ],
+    "launcher-d1d9d34a6b67": [
+      {
+        "binary_version": 6,
+        "branch": "launcher-d1d9d34a6b67",
+        "channel": "launcher-d1d9d34a6b67",
+        "content_version": 164,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-d1d9d34a6b67-164/manifest.json",
+        "released_at": "2026-12-16T02:28:19+00:00",
+        "tag": "jsn-launcher-d1d9d34a6b67-164",
+        "version_name": "0.3.11-launcher-d1d9d34a6b67-1",
+        "web_sha256": "1044d435b3926180ff13d06c2f0d7b2eb614daa0b7a854521f912e06b6b0fb9e"
       }
     ]
   },
