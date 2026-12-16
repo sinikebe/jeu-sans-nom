@@ -28,20 +28,6 @@
         "size": 101110
       }
     },
-    "87-menu-principal-options": {
-      "branch": "87-menu-principal-options",
-      "cycle": 142,
-      "previous": [],
-      "target": {
-        "build": 183,
-        "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-183/serveur.tar.gz",
-        "released_at": "2026-12-16T09:21:16+00:00",
-        "sha256": "ee940a6e0f4c440c026f57b220e7467db9fc6bebe2ed611baaf9dfa70ec01995",
-        "size": 101114
-      }
-    },
     "99-traductions-lanceur-2-19": {
       "branch": "99-traductions-lanceur-2-19",
       "cycle": 165,
@@ -109,7 +95,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "87-menu-principal-options": {
+      "branch": "87-menu-principal-options",
+      "cycle": 142,
+      "last": 183
+    }
+  },
   "retired": {
     "101-permission-installation-apk": [
       166

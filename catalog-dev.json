@@ -46,63 +46,6 @@
         "web_sha256": "9a686dca9faa3e2278ca5432e87ffaa831e38db01638e9f5055c04693f763e52"
       }
     ],
-    "87-menu-principal-options": [
-      {
-        "binary_version": 6,
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 183,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-183/manifest.json",
-        "released_at": "2026-12-16T09:21:16+00:00",
-        "tag": "jsn-87-menu-principal-options-183",
-        "version_name": "0.3.12-87-menu-principal-options-20",
-        "web_sha256": "2637575cdca9a4ad34c42827f4af2f1333cff6692c748f6a1237a67ae61ceb9d"
-      },
-      {
-        "binary_version": 6,
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 182,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-182/manifest.json",
-        "released_at": "2026-12-16T09:16:25+00:00",
-        "tag": "jsn-87-menu-principal-options-182",
-        "version_name": "0.3.12-87-menu-principal-options-19",
-        "web_sha256": "aae3c1b9fad98e2d930111abb94844ae02aee6497bf849d18ddc3cefe04dc472"
-      },
-      {
-        "binary_version": 6,
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 179,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-179/manifest.json",
-        "released_at": "2026-12-16T09:11:49+00:00",
-        "tag": "jsn-87-menu-principal-options-179",
-        "version_name": "0.3.12-87-menu-principal-options-15",
-        "web_sha256": "07064ce0b7d22947acb0b49f32ba1ce5c3542ed6db4ebb044564480612f0592c"
-      },
-      {
-        "binary_version": 6,
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 177,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-177/manifest.json",
-        "released_at": "2026-12-16T09:08:37+00:00",
-        "tag": "jsn-87-menu-principal-options-177",
-        "version_name": "0.3.12-87-menu-principal-options-14",
-        "web_sha256": "dc0e4476b1ea44f4825e3699fc94bdd46427f32bafb01f111c6688e1b2743869"
-      },
-      {
-        "binary_version": 6,
-        "branch": "87-menu-principal-options",
-        "channel": "87-menu-principal-options",
-        "content_version": 163,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-87-menu-principal-options-163/manifest.json",
-        "released_at": "2026-12-16T01:55:58+00:00",
-        "tag": "jsn-87-menu-principal-options-163",
-        "version_name": "0.3.11-87-menu-principal-options-13",
-        "web_sha256": "91f12ab98b0e3399acb5483bd8b6b0be00d703db5f7227a3e68f50861363fa07"
-      }
-    ],
     "106-lobby-actif-entrainement": [
       {
         "binary_version": 6,
