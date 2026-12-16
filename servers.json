@@ -1,19 +1,5 @@
 {
   "channels": {
-    "113-retraduire-dock-salon": {
-      "branch": "113-retraduire-dock-salon",
-      "cycle": 216,
-      "previous": [],
-      "target": {
-        "build": 219,
-        "code_sha256": "787c749c955b07a59778f478d531a8be1320a10dcbe661e2d49942a189bf7ca9",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-219/serveur.tar.gz",
-        "released_at": "2026-12-16T18:15:31+00:00",
-        "sha256": "8a978bb27ff85fcf5fd9bce4fffae45f6b50583eef2b2bca6608214ddbf9aabd",
-        "size": 101698
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 201,
@@ -53,7 +39,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "113-retraduire-dock-salon": {
+      "branch": "113-retraduire-dock-salon",
+      "cycle": 216,
+      "last": 219
+    }
+  },
   "retired": {
     "101-permission-installation-apk": [
       166

@@ -12,14 +12,12 @@
 | --- | --- | --- | --- |
 | `main` | [nº 94](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-94) | 2026-12-15 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/JeuSansNom-windows.zip) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/jeu-sans-nom-linux.zip) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/jeu-sans-nom.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-94) |
 | `dev` | [nº 218](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-218) | 2026-12-16 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-218/JeuSansNom-windows.zip) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-218/jeu-sans-nom-linux.zip) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-218/jeu-sans-nom-dev.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-218) |
-| `113-retraduire-dock-salon` | [nº 219](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-113-retraduire-dock-salon-219) | 2026-12-16 | [Windows](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-219/JeuSansNom-windows.zip) · [Linux](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-219/jeu-sans-nom-linux.zip) · [Android](https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-113-retraduire-dock-salon-219/jeu-sans-nom-dev.apk) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-113-retraduire-dock-salon-219) |
 
 <details>
 <summary>Versions précédentes par branche</summary>
 
 - `main` — [nº 38](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-38) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-38) · [nº 34](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-main-34) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-main-34)
 - `dev` — [nº 211](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-211) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-211) · [nº 207](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-207) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-207) · [nº 204](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-204) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-204) · [nº 201](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-dev-201) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-dev-201)
-- `113-retraduire-dock-salon` — [nº 216](https://github.com/sinikebe/jeu-sans-nom/releases/tag/jsn-113-retraduire-dock-salon-216) · [Jouer en ligne](https://sinikebe.github.io/jeu-sans-nom/?build=jsn-113-retraduire-dock-salon-216)
 
 </details>
 
