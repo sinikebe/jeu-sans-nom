@@ -19,13 +19,13 @@
       "cycle": 184,
       "previous": [],
       "target": {
-        "build": 184,
+        "build": 189,
         "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-184/serveur.tar.gz",
-        "released_at": "2026-12-16T09:06:37+00:00",
-        "sha256": "9933443db33ed53c12505a84cb6c8de19c1bf526810503a0548a856704d0672a",
-        "size": 101110
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-106-lobby-actif-entrainement-189/serveur.tar.gz",
+        "released_at": "2026-12-16T09:32:05+00:00",
+        "sha256": "02861578465d2fda7d6746b5430093697d32ef09731ae8e6e63dd764f10a3c24",
+        "size": 101107
       }
     },
     "99-traductions-lanceur-2-19": {
