@@ -81,13 +81,7 @@
       }
     }
   },
-  "pending": {
-    "96-editions-public-dev": {
-      "branch": "96-editions-public-dev",
-      "cycle": 155,
-      "last": 155
-    }
-  },
+  "pending": {},
   "retired": {
     "16-skill-images-du-jeu": [
       128
@@ -116,6 +110,9 @@
     "82-figer-version-code-android": [
       122
     ],
+    "96-editions-public-dev": [
+      155
+    ],
     "f-67f803f516c30ed71adf07b5": [
       57
     ],
@@ -135,6 +132,7 @@
     "76-infos-techniques-lanceur": 108,
     "80-lanceur-issue-depot-externe": 119,
     "82-figer-version-code-android": 122,
+    "96-editions-public-dev": 155,
     "f-67f803f516c30ed71adf07b5": 92,
     "launcher-19cdc16e763f": 151
   },
