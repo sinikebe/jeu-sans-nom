@@ -1,51 +1,5 @@
 {
   "branches": {
-    "101-permission-installation-apk": [
-      {
-        "binary_version": 6,
-        "branch": "101-permission-installation-apk",
-        "channel": "101-permission-installation-apk",
-        "content_version": 172,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-172/manifest.json",
-        "released_at": "2026-12-16T08:30:07+00:00",
-        "tag": "jsn-101-permission-installation-apk-172",
-        "version_name": "0.3.11-101-permission-installation-apk-4",
-        "web_sha256": "40bbf7e23add6b3c8768c45c40b8dc1b39f4bf9197cc111d3d20da7825835bd9"
-      },
-      {
-        "binary_version": 6,
-        "branch": "101-permission-installation-apk",
-        "channel": "101-permission-installation-apk",
-        "content_version": 170,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-170/manifest.json",
-        "released_at": "2026-12-16T07:37:35+00:00",
-        "tag": "jsn-101-permission-installation-apk-170",
-        "version_name": "0.3.11-101-permission-installation-apk-3",
-        "web_sha256": "9e49bae202c61658352181375b64e19011581fa3cb51bafda575a9ec4f2d113f"
-      },
-      {
-        "binary_version": 6,
-        "branch": "101-permission-installation-apk",
-        "channel": "101-permission-installation-apk",
-        "content_version": 167,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-167/manifest.json",
-        "released_at": "2026-12-16T07:25:21+00:00",
-        "tag": "jsn-101-permission-installation-apk-167",
-        "version_name": "0.3.11-101-permission-installation-apk-2",
-        "web_sha256": "a0e9337a8e86c5198c7e7d5e09c4fdbf2cee39d93218e94007cacef2160c3362"
-      },
-      {
-        "binary_version": 6,
-        "branch": "101-permission-installation-apk",
-        "channel": "101-permission-installation-apk",
-        "content_version": 166,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-permission-installation-apk-166/manifest.json",
-        "released_at": "2026-12-16T07:21:37+00:00",
-        "tag": "jsn-101-permission-installation-apk-166",
-        "version_name": "0.3.11-101-permission-installation-apk-1",
-        "web_sha256": "b283ddb50f047a0104e0489bfcf91b0192dfef0aadf52a647079016af03f71f4"
-      }
-    ],
     "103-retour-launcher": [
       {
         "binary_version": 6,
