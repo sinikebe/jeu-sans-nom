@@ -2,8 +2,17 @@
   "channels": {
     "dev": {
       "branch": "dev",
-      "cycle": 211,
+      "cycle": 218,
       "previous": [
+        {
+          "build": 237,
+          "code_sha256": "ac58a14185e97229ebf69bee835b7c8fd02cade4ecabdd2f5aa252ad4b2f54d1",
+          "contract": 3,
+          "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-237/serveur.tar.gz",
+          "released_at": "2026-12-16T19:57:00+00:00",
+          "sha256": "e3aee140745e8a4f74febb6bd31923f1600b6a775a5a568c6b6f00aa6e3eafb5",
+          "size": 101788
+        },
         {
           "build": 220,
           "code_sha256": "787c749c955b07a59778f478d531a8be1320a10dcbe661e2d49942a189bf7ca9",
@@ -12,25 +21,16 @@
           "released_at": "2026-12-16T18:12:36+00:00",
           "sha256": "9f42ae2a85b3e7951d3cd792c5bde804339a37ceaa39b7563a09471679b2d086",
           "size": 101673
-        },
-        {
-          "build": 211,
-          "code_sha256": "ce5c186073ef4ceaaf378778ecda85afc12b3085e3fa2f4b244f4b7456fc1d9d",
-          "contract": 3,
-          "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-211/serveur.tar.gz",
-          "released_at": "2026-12-16T16:46:47+00:00",
-          "sha256": "ff8079d611f0adb4385a6697f97297df1e465e166dd841092a3cf2614603a0a2",
-          "size": 101087
         }
       ],
       "target": {
-        "build": 237,
-        "code_sha256": "ac58a14185e97229ebf69bee835b7c8fd02cade4ecabdd2f5aa252ad4b2f54d1",
+        "build": 242,
+        "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-237/serveur.tar.gz",
-        "released_at": "2026-12-16T19:57:00+00:00",
-        "sha256": "e3aee140745e8a4f74febb6bd31923f1600b6a775a5a568c6b6f00aa6e3eafb5",
-        "size": 101788
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-242/serveur.tar.gz",
+        "released_at": "2026-12-17T00:51:25+00:00",
+        "sha256": "fc502ef052a942c51dbecfd310025c9b9d448dfb160e09fddd5e4b8b1b02e1d9",
+        "size": 101868
       }
     },
     "f-efaaf4081158091dde676c52": {
