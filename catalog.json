@@ -109,6 +109,18 @@
         "binary_version": 510,
         "branch": "145-migration-windows",
         "channel": "145-migration-windows",
+        "content_version": 258,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-145-migration-windows-258/manifest.json",
+        "released_at": "2026-12-17T13:11:55+00:00",
+        "tag": "jsn-145-migration-windows-258",
+        "version_name": "0.3.28-b2",
+        "web_sha256": "4f2a1cad1db8785e21fa40b7fbb11acef204de529707c6969a3fd984b28d5895"
+      },
+      {
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
+        "branch": "145-migration-windows",
+        "channel": "145-migration-windows",
         "content_version": 257,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-145-migration-windows-257/manifest.json",
         "released_at": "2026-12-17T13:01:37+00:00",
