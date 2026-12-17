@@ -57,30 +57,6 @@
         "web_sha256": "10ddda8a149462454fdb03f7b7c55ee5bb34a2abea720187b6e6dc1f110c8528"
       }
     ],
-    "132-salon-lateral": [
-      {
-        "binary_version": 6,
-        "branch": "132-salon-lateral",
-        "channel": "132-salon-lateral",
-        "content_version": 241,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-132-salon-lateral-241/manifest.json",
-        "released_at": "2026-12-17T00:47:28+00:00",
-        "tag": "jsn-132-salon-lateral-241",
-        "version_name": "0.3.25-b3",
-        "web_sha256": "5b58e443858e5b7568d809cab0866399a0c6d942d053e797ab731e8942eea66e"
-      },
-      {
-        "binary_version": 6,
-        "branch": "132-salon-lateral",
-        "channel": "132-salon-lateral",
-        "content_version": 239,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-132-salon-lateral-239/manifest.json",
-        "released_at": "2026-12-17T00:37:22+00:00",
-        "tag": "jsn-132-salon-lateral-239",
-        "version_name": "0.3.25-b1",
-        "web_sha256": "959d8bcce1941890cb32314f22361dc4992d1a2897538c22a627090ff6783fdc"
-      }
-    ],
     "claude/project-thread-wl05d1": [
       {
         "binary_version": 6,
@@ -141,7 +117,6 @@
   },
   "schema": 1,
   "titles": {
-    "132-salon-lateral": "Salon lateral",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }
