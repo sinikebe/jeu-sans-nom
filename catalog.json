@@ -96,6 +96,18 @@
         "binary_version": 494,
         "branch": "139-ligne-de-vue",
         "channel": "139-ligne-de-vue",
+        "content_version": 250,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-250/manifest.json",
+        "released_at": "2026-12-17T12:07:21+00:00",
+        "tag": "jsn-139-ligne-de-vue-250",
+        "version_name": "0.3.27-b2",
+        "web_sha256": "fe05598800ffecfef2d0dbe026d9a5bc7cef3a07811d983a01390ea2520f42cb"
+      },
+      {
+        "binary_fingerprint": "346d3ebb65da095be48b8e38cc2a817f3c7e40624bb7976a11f30d3facec4356",
+        "binary_version": 494,
+        "branch": "139-ligne-de-vue",
+        "channel": "139-ligne-de-vue",
         "content_version": 249,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-249/manifest.json",
         "released_at": "2026-12-17T11:55:09+00:00",
