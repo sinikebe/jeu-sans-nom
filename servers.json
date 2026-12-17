@@ -76,13 +76,7 @@
       }
     }
   },
-  "pending": {
-    "134-android-arm64": {
-      "branch": "134-android-arm64",
-      "cycle": 253,
-      "last": 254
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -110,6 +104,9 @@
     ],
     "132-salon-lateral": [
       239
+    ],
+    "134-android-arm64": [
+      253
     ],
     "16-skill-images-du-jeu": [
       128
@@ -182,6 +179,7 @@
     "113-retraduire-dock-salon": 219,
     "121-rejoindre-version-salon": 215,
     "132-salon-lateral": 241,
+    "134-android-arm64": 254,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
