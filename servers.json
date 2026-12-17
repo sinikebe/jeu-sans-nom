@@ -14,6 +14,20 @@
         "size": 101884
       }
     },
+    "145-migration-windows": {
+      "branch": "145-migration-windows",
+      "cycle": 257,
+      "previous": [],
+      "target": {
+        "build": 257,
+        "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-145-migration-windows-257/serveur.tar.gz",
+        "released_at": "2026-12-17T13:01:37+00:00",
+        "sha256": "4d325e7c6a2b149f55261afe6b202a024e79df4c8359e439e06c1f67e36b28c7",
+        "size": 101888
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 227,

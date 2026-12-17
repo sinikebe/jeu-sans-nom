@@ -7,6 +7,10 @@
         "content_version": 94,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/manifest.json",
         "released_at": "2026-12-15T02:27:54+00:00",
+        "standalone": [
+          "windows",
+          "linux"
+        ],
         "tag": "jsn-main-94",
         "version_name": "0.3.0",
         "web_sha256": "a2363a682d0181e973af6106e9f29318c99da1450d44a77fb0d228a38a2ccfb1"
@@ -17,6 +21,10 @@
         "content_version": 38,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-38/manifest.json",
         "released_at": "2026-12-13T18:43:10+00:00",
+        "standalone": [
+          "windows",
+          "linux"
+        ],
         "tag": "jsn-main-38",
         "version_name": "0.2.0",
         "web_sha256": "80d7371fd40c494ab2c727086b31a09f97c4e395cb2754921e1a4af2afbd9965"
@@ -27,6 +35,10 @@
         "content_version": 34,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-34/manifest.json",
         "released_at": "2026-12-13T18:19:01+00:00",
+        "standalone": [
+          "windows",
+          "linux"
+        ],
         "tag": "jsn-main-34",
         "version_name": "0.1.0",
         "web_sha256": "31f662e1a491dca7e33a08de02c27fffebe871dd46c33e57bbfce37d47c0240b"
@@ -89,6 +101,20 @@
         "tag": "jsn-dev-227",
         "version_name": "0.3.24",
         "web_sha256": "5911ae536280d3e5f009afedb6b8f759ab356242670eab0f57c28d4889da4a3a"
+      }
+    ],
+    "145-migration-windows": [
+      {
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
+        "branch": "145-migration-windows",
+        "channel": "145-migration-windows",
+        "content_version": 257,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-145-migration-windows-257/manifest.json",
+        "released_at": "2026-12-17T13:01:37+00:00",
+        "tag": "jsn-145-migration-windows-257",
+        "version_name": "0.3.28-b1",
+        "web_sha256": "976c64675d4af4169626a6dfce81357046475049dcd0ae376b438bd2a048d7b9"
       }
     ],
     "139-ligne-de-vue": [
