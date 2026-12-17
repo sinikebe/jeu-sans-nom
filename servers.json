@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "149-salons-publics": {
-      "branch": "149-salons-publics",
-      "cycle": 263,
-      "last": 264
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -107,6 +101,9 @@
     ],
     "145-migration-windows": [
       257
+    ],
+    "149-salons-publics": [
+      263
     ],
     "16-skill-images-du-jeu": [
       128
@@ -181,6 +178,7 @@
     "132-salon-lateral": 241,
     "134-android-arm64": 254,
     "145-migration-windows": 258,
+    "149-salons-publics": 264,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
