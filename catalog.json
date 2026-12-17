@@ -50,6 +50,18 @@
         "binary_version": 510,
         "branch": "dev",
         "channel": "dev",
+        "content_version": 259,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-259/manifest.json",
+        "released_at": "2026-12-17T13:23:51+00:00",
+        "tag": "jsn-dev-259",
+        "version_name": "0.3.29",
+        "web_sha256": "21bfa59fc05cde514c6b0b212ca8e599a37e55de8c65dccf2da6ea3253aa247f"
+      },
+      {
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
+        "branch": "dev",
+        "channel": "dev",
         "content_version": 255,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-255/manifest.json",
         "released_at": "2026-12-17T12:34:46+00:00",
@@ -90,17 +102,6 @@
         "tag": "jsn-dev-237",
         "version_name": "0.3.25",
         "web_sha256": "d25cbd1f7b100d22f9aa5817a77b41c15abdc9dfc56b11faae2a0b7c51de95d6"
-      },
-      {
-        "binary_version": 6,
-        "branch": "dev",
-        "channel": "dev",
-        "content_version": 227,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-227/manifest.json",
-        "released_at": "2026-12-16T19:57:00+00:00",
-        "tag": "jsn-dev-227",
-        "version_name": "0.3.24",
-        "web_sha256": "5911ae536280d3e5f009afedb6b8f759ab356242670eab0f57c28d4889da4a3a"
       }
     ],
     "139-ligne-de-vue": [
