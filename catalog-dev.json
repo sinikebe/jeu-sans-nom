@@ -26,6 +26,20 @@
         "web_sha256": "51db4a981c75d9d859835a17dc7864d07a8acf3d0f81eac4bd34056e425b8efb"
       }
     ],
+    "149-salons-publics": [
+      {
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
+        "branch": "149-salons-publics",
+        "channel": "149-salons-publics",
+        "content_version": 263,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-149-salons-publics-263/manifest.json",
+        "released_at": "2026-12-17T15:17:27+00:00",
+        "tag": "jsn-149-salons-publics-263",
+        "version_name": "0.3.29-b1",
+        "web_sha256": "66b9d134972cf46de6f18b9f34598f96704276be65f7a7636f083406c44f7d23"
+      }
+    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
@@ -101,6 +115,7 @@
   "schema": 1,
   "titles": {
     "139-ligne-de-vue": "Ligne de vue",
+    "149-salons-publics": "Salons publics",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }

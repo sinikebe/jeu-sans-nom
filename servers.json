@@ -14,6 +14,20 @@
         "size": 101884
       }
     },
+    "149-salons-publics": {
+      "branch": "149-salons-publics",
+      "cycle": 263,
+      "previous": [],
+      "target": {
+        "build": 263,
+        "code_sha256": "6e0d17c66a66d5fb6d8eeb96354469bf7537e89f92072fa10b4c419f7a105b4d",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-149-salons-publics-263/serveur.tar.gz",
+        "released_at": "2026-12-17T15:17:27+00:00",
+        "sha256": "77e7c84acad2083c39614c363846af21b95de32443b1d3d7712409fecbeb336c",
+        "size": 102800
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 237,

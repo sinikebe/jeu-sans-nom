@@ -104,6 +104,20 @@
         "web_sha256": "d25cbd1f7b100d22f9aa5817a77b41c15abdc9dfc56b11faae2a0b7c51de95d6"
       }
     ],
+    "149-salons-publics": [
+      {
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
+        "branch": "149-salons-publics",
+        "channel": "149-salons-publics",
+        "content_version": 263,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-149-salons-publics-263/manifest.json",
+        "released_at": "2026-12-17T15:17:27+00:00",
+        "tag": "jsn-149-salons-publics-263",
+        "version_name": "0.3.29-b1",
+        "web_sha256": "66b9d134972cf46de6f18b9f34598f96704276be65f7a7636f083406c44f7d23"
+      }
+    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
