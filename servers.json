@@ -5,12 +5,12 @@
       "cycle": 244,
       "previous": [],
       "target": {
-        "build": 245,
+        "build": 246,
         "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-mise-a-jour-apk-245/serveur.tar.gz",
-        "released_at": "2026-12-17T07:29:48+00:00",
-        "sha256": "0e8c092ceb25c173e87859fd7302dae47edd4edba72926f91e1b80fd01342a2e",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-mise-a-jour-apk-246/serveur.tar.gz",
+        "released_at": "2026-12-17T07:36:22+00:00",
+        "sha256": "c118c5b658112688524b1f891e42d8239acb6751eb4cdd45c6a728c99287d4e1",
         "size": 101888
       }
     },

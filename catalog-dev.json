@@ -59,28 +59,16 @@
     ],
     "101-mise-a-jour-apk": [
       {
-        "binary_fingerprint": "e8c86fbe6f0fc1643edec73d1a53cb52f0b52fbe5e62341812e65ecb3a91945a",
-        "binary_version": 490,
+        "binary_fingerprint": "346d3ebb65da095be48b8e38cc2a817f3c7e40624bb7976a11f30d3facec4356",
+        "binary_version": 492,
         "branch": "101-mise-a-jour-apk",
         "channel": "101-mise-a-jour-apk",
-        "content_version": 245,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-mise-a-jour-apk-245/manifest.json",
-        "released_at": "2026-12-17T07:29:48+00:00",
-        "tag": "jsn-101-mise-a-jour-apk-245",
-        "version_name": "0.3.26-b2",
-        "web_sha256": "03ffbc54c06696991955e0543a9f8c4a45faec4b768090e2c5f54b1823271568"
-      },
-      {
-        "binary_fingerprint": "3a23c2f68ff0ed0a8f62cf677a813d6086a437511a07a272651b3e344fe281e8",
-        "binary_version": 488,
-        "branch": "101-mise-a-jour-apk",
-        "channel": "101-mise-a-jour-apk",
-        "content_version": 244,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-mise-a-jour-apk-244/manifest.json",
-        "released_at": "2026-12-17T07:26:55+00:00",
-        "tag": "jsn-101-mise-a-jour-apk-244",
-        "version_name": "0.3.26-b1",
-        "web_sha256": "7a2e2cf0c4b4b66d4ecb7b5a929c712f8ad7afb8644961784ce995c9408bee6e"
+        "content_version": 246,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-mise-a-jour-apk-246/manifest.json",
+        "released_at": "2026-12-17T07:36:22+00:00",
+        "tag": "jsn-101-mise-a-jour-apk-246",
+        "version_name": "0.3.26-b3",
+        "web_sha256": "2ba3abfd259ddfc6cacab05ff42d74e0cd397e6d48048e34aa0881d1316d19c0"
       }
     ],
     "claude/project-thread-wl05d1": [
