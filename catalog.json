@@ -2,6 +2,18 @@
   "branches": {
     "main": [
       {
+        "binary_fingerprint": "e42a86bf7836c3c3b4492e2b63da8078f5bea27e4695c07d6b5603898758382c",
+        "binary_version": 533,
+        "branch": "main",
+        "channel": "main",
+        "content_version": 266,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-266/manifest.json",
+        "released_at": "2026-12-17T17:59:46+00:00",
+        "tag": "jsn-main-266",
+        "version_name": "0.4.0",
+        "web_sha256": "13ed39d7196d8a469317a142f18dc442dafb926fdd972f72cd5f98efa8a1a116"
+      },
+      {
         "branch": "main",
         "channel": "main",
         "content_version": 94,

@@ -55,15 +55,25 @@
     "main": {
       "branch": "main",
       "cycle": 34,
-      "previous": [],
+      "previous": [
+        {
+          "build": 94,
+          "code_sha256": "6964c22b538237d0d7ee2f9e14a431e7cf8c53c142f7452c4455a9665495663d",
+          "contract": 3,
+          "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/serveur.tar.gz",
+          "released_at": "2026-12-15T02:27:54+00:00",
+          "sha256": "19a127ea826781f81b141bcb74d250682e62755218ee089a8d0f0be3bfc13871",
+          "size": 77748
+        }
+      ],
       "target": {
-        "build": 94,
-        "code_sha256": "6964c22b538237d0d7ee2f9e14a431e7cf8c53c142f7452c4455a9665495663d",
+        "build": 266,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-94/serveur.tar.gz",
-        "released_at": "2026-12-15T02:27:54+00:00",
-        "sha256": "19a127ea826781f81b141bcb74d250682e62755218ee089a8d0f0be3bfc13871",
-        "size": 77748
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-main-266/serveur.tar.gz",
+        "released_at": "2026-12-17T17:59:46+00:00",
+        "sha256": "0eb3c76464c9c15798c5d8bf7c416f71b0e5e0b9cc8ec30f7f7ff2e6035500d0",
+        "size": 102981
       }
     }
   },
