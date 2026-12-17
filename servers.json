@@ -14,20 +14,6 @@
         "size": 101884
       }
     },
-    "145-migration-windows": {
-      "branch": "145-migration-windows",
-      "cycle": 257,
-      "previous": [],
-      "target": {
-        "build": 258,
-        "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-145-migration-windows-258/serveur.tar.gz",
-        "released_at": "2026-12-17T13:11:55+00:00",
-        "sha256": "ddc76e8afc5a851fa5aa4e5eedd8fb7701d3629fe0f5b71a3108836b8e3c9d74",
-        "size": 101888
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 227,
@@ -81,7 +67,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "145-migration-windows": {
+      "branch": "145-migration-windows",
+      "cycle": 257,
+      "last": 258
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244
