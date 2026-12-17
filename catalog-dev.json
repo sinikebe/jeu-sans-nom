@@ -14,6 +14,20 @@
         "web_sha256": "6967c1375434589bbc65f1c1031d8975f6cac181fad9d7fc36c46c5a68173ba5"
       }
     ],
+    "139-ligne-de-vue": [
+      {
+        "binary_fingerprint": "346d3ebb65da095be48b8e38cc2a817f3c7e40624bb7976a11f30d3facec4356",
+        "binary_version": 494,
+        "branch": "139-ligne-de-vue",
+        "channel": "139-ligne-de-vue",
+        "content_version": 249,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-249/manifest.json",
+        "released_at": "2026-12-17T11:55:09+00:00",
+        "tag": "jsn-139-ligne-de-vue-249",
+        "version_name": "0.3.27-b1",
+        "web_sha256": "564a5c851b7fcf3c7e6034a55bee60c75e74cee475606ee6c55f5bd951edd65e"
+      }
+    ],
     "claude/project-thread-wl05d1": [
       {
         "binary_version": 6,
@@ -74,6 +88,7 @@
   },
   "schema": 1,
   "titles": {
+    "139-ligne-de-vue": "Ligne de vue",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }

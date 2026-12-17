@@ -1,5 +1,19 @@
 {
   "channels": {
+    "139-ligne-de-vue": {
+      "branch": "139-ligne-de-vue",
+      "cycle": 249,
+      "previous": [],
+      "target": {
+        "build": 249,
+        "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-249/serveur.tar.gz",
+        "released_at": "2026-12-17T11:55:09+00:00",
+        "sha256": "b93775a995fe5a31b030c4c318cb2982d9570467b2eaac7d70d71e57ba07fdcd",
+        "size": 101884
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 220,
