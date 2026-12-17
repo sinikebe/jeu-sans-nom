@@ -1,19 +1,5 @@
 {
   "channels": {
-    "101-mise-a-jour-apk": {
-      "branch": "101-mise-a-jour-apk",
-      "cycle": 244,
-      "previous": [],
-      "target": {
-        "build": 246,
-        "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-mise-a-jour-apk-246/serveur.tar.gz",
-        "released_at": "2026-12-17T07:36:22+00:00",
-        "sha256": "c118c5b658112688524b1f891e42d8239acb6751eb4cdd45c6a728c99287d4e1",
-        "size": 101888
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 218,
@@ -76,7 +62,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "101-mise-a-jour-apk": {
+      "branch": "101-mise-a-jour-apk",
+      "cycle": 244,
+      "last": 246
+    }
+  },
   "retired": {
     "101-permission-installation-apk": [
       166

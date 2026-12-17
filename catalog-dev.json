@@ -57,20 +57,6 @@
         "web_sha256": "9026b61f3f262cff964feb96457280a991d3f96e67869fd83293763a0dcab4e9"
       }
     ],
-    "101-mise-a-jour-apk": [
-      {
-        "binary_fingerprint": "346d3ebb65da095be48b8e38cc2a817f3c7e40624bb7976a11f30d3facec4356",
-        "binary_version": 492,
-        "branch": "101-mise-a-jour-apk",
-        "channel": "101-mise-a-jour-apk",
-        "content_version": 246,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-101-mise-a-jour-apk-246/manifest.json",
-        "released_at": "2026-12-17T07:36:22+00:00",
-        "tag": "jsn-101-mise-a-jour-apk-246",
-        "version_name": "0.3.26-b3",
-        "web_sha256": "2ba3abfd259ddfc6cacab05ff42d74e0cd397e6d48048e34aa0881d1316d19c0"
-      }
-    ],
     "claude/project-thread-wl05d1": [
       {
         "binary_version": 6,
@@ -131,7 +117,6 @@
   },
   "schema": 1,
   "titles": {
-    "101-mise-a-jour-apk": "Mise a jour apk",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }
