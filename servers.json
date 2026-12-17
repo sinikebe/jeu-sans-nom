@@ -62,14 +62,11 @@
       }
     }
   },
-  "pending": {
-    "101-mise-a-jour-apk": {
-      "branch": "101-mise-a-jour-apk",
-      "cycle": 244,
-      "last": 246
-    }
-  },
+  "pending": {},
   "retired": {
+    "101-mise-a-jour-apk": [
+      244
+    ],
     "101-permission-installation-apk": [
       166
     ],
@@ -156,6 +153,7 @@
     ]
   },
   "retired_through": {
+    "101-mise-a-jour-apk": 246,
     "101-permission-installation-apk": 172,
     "103-retour-launcher": 191,
     "106-lobby-actif-entrainement": 206,
