@@ -2,16 +2,16 @@
   "branches": {
     "dev": [
       {
-        "binary_fingerprint": "346d3ebb65da095be48b8e38cc2a817f3c7e40624bb7976a11f30d3facec4356",
-        "binary_version": 494,
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
         "branch": "dev",
         "channel": "dev",
-        "content_version": 247,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-247/manifest.json",
-        "released_at": "2026-12-17T08:04:01+00:00",
-        "tag": "jsn-dev-247",
-        "version_name": "0.3.27",
-        "web_sha256": "6967c1375434589bbc65f1c1031d8975f6cac181fad9d7fc36c46c5a68173ba5"
+        "content_version": 255,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-255/manifest.json",
+        "released_at": "2026-12-17T12:34:46+00:00",
+        "tag": "jsn-dev-255",
+        "version_name": "0.3.28",
+        "web_sha256": "51db4a981c75d9d859835a17dc7864d07a8acf3d0f81eac4bd34056e425b8efb"
       }
     ],
     "139-ligne-de-vue": [
