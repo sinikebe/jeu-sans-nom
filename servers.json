@@ -14,20 +14,6 @@
         "size": 101884
       }
     },
-    "149-salons-publics": {
-      "branch": "149-salons-publics",
-      "cycle": 263,
-      "previous": [],
-      "target": {
-        "build": 264,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-149-salons-publics-264/serveur.tar.gz",
-        "released_at": "2026-12-17T15:22:39+00:00",
-        "sha256": "75d4a47a7ae70dc73714916d152a613c643a8fe6c5730e331f4ba6069c4c9929",
-        "size": 102998
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 237,
@@ -81,7 +67,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "149-salons-publics": {
+      "branch": "149-salons-publics",
+      "cycle": 263,
+      "last": 264
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244
