@@ -90,20 +90,6 @@
         "web_sha256": "d9400029ff5c97923a154ddaaed39ff32df09a8a0709bea88a0b4b3f5affc4d1"
       }
     ],
-    "134-android-arm64": [
-      {
-        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
-        "binary_version": 506,
-        "branch": "134-android-arm64",
-        "channel": "134-android-arm64",
-        "content_version": 253,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-134-android-arm64-253/manifest.json",
-        "released_at": "2026-12-17T12:20:56+00:00",
-        "tag": "jsn-134-android-arm64-253",
-        "version_name": "0.3.27-b1",
-        "web_sha256": "7cf41fd6c44d0b34a8db7b04c32bbb8b185794c596d1b9cff9e2ed9005028fd0"
-      }
-    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "346d3ebb65da095be48b8e38cc2a817f3c7e40624bb7976a11f30d3facec4356",

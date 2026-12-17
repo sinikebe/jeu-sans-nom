@@ -1,19 +1,5 @@
 {
   "channels": {
-    "134-android-arm64": {
-      "branch": "134-android-arm64",
-      "cycle": 253,
-      "previous": [],
-      "target": {
-        "build": 253,
-        "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-134-android-arm64-253/serveur.tar.gz",
-        "released_at": "2026-12-17T12:20:56+00:00",
-        "sha256": "bc354c026ae60a9f73034a85ffbba05667a3a2054e416174e30397f3507c5e55",
-        "size": 101879
-      }
-    },
     "139-ligne-de-vue": {
       "branch": "139-ligne-de-vue",
       "cycle": 249,
@@ -90,7 +76,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "134-android-arm64": {
+      "branch": "134-android-arm64",
+      "cycle": 253,
+      "last": 254
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244
