@@ -1,10 +1,13 @@
 # Jeu sans nom
 
-**En travaux.** Ces versions permettent de tester le lanceur. **Jouer** ouvre une scène vide. Utilisez **Échap** ou **Retour au menu** pour revenir au lanceur.
+**En travaux.** Pour jouer, téléchargez la version de `main`. Pour tester les changements en cours, choisissez `dev` ou une branche de travail.
 
 [**Jouer dans le navigateur**](https://sinikebe.github.io/jeu-sans-nom/) · Choisissez une branche et une version en haut de la page.
 
-## Télécharger une version de test
+<a id="télécharger-une-version-de-test"></a>
+## Télécharger le jeu
+
+**Jeu sans nom** reçoit les mises à jour de `main`. **Jeu sans nom - dev** permet de choisir une branche de test et de consulter son historique. Les deux éditions peuvent être installées sur le même appareil.
 
 <!-- versions:debut -->
 
@@ -31,11 +34,13 @@
 
 ### Installation
 
-- **Windows x64** — Lancez `JeuSansNom.exe`.
-- **Linux x64** — Exécutez `chmod +x jeu-sans-nom.x86_64` puis `./jeu-sans-nom.x86_64`.
-- **Android** — Installez l’APK de test. Une installation signée avec une autre clé peut nécessiter une désinstallation, qui efface les données locales.
+**Ancienne installation sur Windows ou Linux** — Si vous utilisez le build 94 de `main`, le build 150 de `dev` ou un build antérieur, attendez que le lien de votre système propose un ZIP. Dans la fenêtre de mise à jour, choisissez **Plus tard** et fermez le jeu. Téléchargez le ZIP de votre branche et extrayez-le en entier dans un nouveau dossier. Lancez le jeu depuis ce dossier. Le lanceur prendra en charge les mises à jour suivantes.
 
-Dans le lanceur installé, **Branches et versions** permet de suivre une branche ou de revenir à un build compatible. Redémarrez le jeu après le téléchargement.
+- **Windows x64** — Décompressez l’archive, puis lancez `JeuSansNom.exe`. Gardez la bibliothèque `.dll` à côté : le jeu en ligne en a besoin.
+- **Linux x64** — Décompressez l’archive, puis exécutez `./jeu-sans-nom.x86_64` (`chmod +x jeu-sans-nom.x86_64` si besoin). Gardez la bibliothèque `.so` à côté : le jeu en ligne en a besoin.
+- **Android ARM64** — Installez `jeu-sans-nom.apk` pour jouer ou `jeu-sans-nom-dev.apk` pour tester. Les deux éditions nécessitent un système Android 64 bits compatible ARM64. L’ancienne application de test correspond à l’édition dev.
+
+Dans l’édition de test, **Branches et versions** permet de suivre une branche ou de revenir à un build compatible. **Revenir à la version par défaut** ramène sur `dev`. Pour jouer sur `main`, ouvrez l’édition publique. Le sélecteur du navigateur conserve toutes les branches.
 
 ## Installer le serveur de classements
 

@@ -188,31 +188,86 @@ install -m 0644 "$temp/Caddyfile" /etc/caddy/Caddyfile
 
 etape "Services systemd"
 install -m 0644 "$version/deploiement/caddy.service" /etc/systemd/system/caddy.service
-for role in "${roles[@]}"; do
-    # Une unité et un lien current par rôle, même sur une machine partagée.
-    install -m 0644 "$version/deploiement/superviseur@.service" "/etc/systemd/system/superviseur@$role.service"
-    sed "s/__ROLE__/$role/g" "$version/deploiement/serveur@.service" > "$temp/instance"
-    install -m 0644 "$temp/instance" "/etc/systemd/system/serveur-$role@.service"
-    sed "s/__ROLE__/$role/g" "$version/deploiement/serveur.tmpfiles" > "$temp/sockets"
-    install -m 0644 "$temp/sockets" "/etc/tmpfiles.d/serveur-$role.conf"
-    systemd-tmpfiles --create "/etc/tmpfiles.d/serveur-$role.conf"
-    lien=$GESTIONNAIRE/$role
-    ln -sfn "../versions/$build" "$lien/.current.tmp"
-    mv -T "$lien/.current.tmp" "$lien/current"
-done
-
 systemctl daemon-reload
 systemctl enable --now caddy.service
 systemctl reload-or-restart caddy.service
-for role in "${roles[@]}"; do
+
+installer_unites() {
+    local source=$1
+    install -m 0644 "$source/deploiement/superviseur@.service" "/etc/systemd/system/$unite"
+    sed "s/__ROLE__/$role/g" "$source/deploiement/serveur@.service" > "$temp/instance"
+    install -m 0644 "$temp/instance" "/etc/systemd/system/serveur-$role@.service"
+    sed "s/__ROLE__/$role/g" "$source/deploiement/serveur.tmpfiles" > "$temp/sockets"
+    install -m 0644 "$temp/sockets" "/etc/tmpfiles.d/serveur-$role.conf"
+    systemd-tmpfiles --create "/etc/tmpfiles.d/serveur-$role.conf"
+}
+
+# Un rôle à la fois. Seul le gestionnaire redémarre, ses instances restent en service.
+activer_role() (
     unite=superviseur@$role.service
-    marqueur=$GESTIONNAIRE/$role/demarre
-    systemctl enable "$unite"
-    # Écrire le marqueur après succès pour pouvoir reprendre une installation interrompue.
-    if [[ $(cat "$marqueur" 2>/dev/null) != "$build" ]] || ! systemctl is-active --quiet "$unite"; then
+    lien=$GESTIONNAIRE/$role
+    essai=/run/systemd/system/$unite.d/49-essai.conf
+    if [[ -e $lien/current && ! $lien/current -ef $version ]]; then
+        ancienne=$(readlink -e "$lien/current")
+        # La commande d’essai vient de la même unité que le lancement permanent.
+        commande=$(sed -n "s|^ExecStart=/opt/serveur/gestionnaire/%i/current/|$version/|p" \
+            "$version/deploiement/superviseur@.service")
+        [[ -n $commande && $commande != *$'\n'* ]] || erreur "commande du gestionnaire inconnue"
+        # Le lien stable reste utilisable au redémarrage.
+        # L’essai utilise le vrai service, son compte et le verrou de son rôle.
+        retour() {
+            trap - EXIT
+            echo "Échec de l’activation de $role (build $build), retour à $ancienne" >&2
+            systemctl stop "$unite" || true
+            rm -f "$essai"
+            installer_unites "$ancienne"
+            systemctl daemon-reload
+            systemctl restart "$unite"
+            systemctl is-active --quiet "$unite"
+            exit 1
+        }
+        trap retour EXIT
+        install -d -m 0755 "${essai%/*}"
+        cat > "$essai" <<EOF
+[Service]
+Type=notify
+Restart=no
+TimeoutStartSec=60
+ExecStart=
+ExecStart=$commande --essai $lien/current
+EOF
+        systemctl daemon-reload
+        [[ $(systemctl show "$unite" --property=Type --value) == notify ]] \
+            || erreur "essai systemd non chargé"
+        # Attend READY=1, envoyé après lecture de toutes les opérations du rôle.
         systemctl restart "$unite"
-        echo "$build" > "$marqueur"
+        rm -f "$essai"
+        installer_unites "$version"
+        systemctl daemon-reload
+        systemctl enable "$unite"
+        systemctl is-active --quiet "$unite"
+        ln -sfn "../versions/$build" "$lien/.current.tmp"
+        mv -T "$lien/.current.tmp" "$lien/current"
+        trap - EXIT
+    else
+        # Première installation ou relance à version identique, y compris les
+        # paquets publiés avant l’introduction du mode --essai.
+        rm -f "$essai"
+        installer_unites "$version"
+        ln -sfn "../versions/$build" "$lien/.current.tmp"
+        mv -T "$lien/.current.tmp" "$lien/current"
+        systemctl daemon-reload
+        systemctl enable "$unite"
+        if [[ $(cat "$lien/demarre" 2>/dev/null) != "$build" ]] || ! systemctl is-active --quiet "$unite"; then
+            systemctl restart "$unite"
+        fi
     fi
+    echo "$build" > "$lien/.demarre.tmp"
+    mv -T "$lien/.demarre.tmp" "$lien/demarre"
+)
+
+for role in "${roles[@]}"; do
+    activer_role
 done
 
 # Garder les trois dernières versions et toute version encore utilisée par un rôle.
