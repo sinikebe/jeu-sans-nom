@@ -62,13 +62,7 @@
       }
     }
   },
-  "pending": {
-    "132-salon-lateral": {
-      "branch": "132-salon-lateral",
-      "cycle": 239,
-      "last": 241
-    }
-  },
+  "pending": {},
   "retired": {
     "101-permission-installation-apk": [
       166
@@ -90,6 +84,9 @@
     ],
     "121-rejoindre-version-salon": [
       213
+    ],
+    "132-salon-lateral": [
+      239
     ],
     "16-skill-images-du-jeu": [
       128
@@ -160,6 +157,7 @@
     "111-outils-et-pause-entrainement": 210,
     "113-retraduire-dock-salon": 219,
     "121-rejoindre-version-salon": 215,
+    "132-salon-lateral": 241,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
