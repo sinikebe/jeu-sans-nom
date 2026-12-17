@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "145-migration-windows": {
-      "branch": "145-migration-windows",
-      "cycle": 257,
-      "last": 258
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -104,6 +98,9 @@
     ],
     "134-android-arm64": [
       253
+    ],
+    "145-migration-windows": [
+      257
     ],
     "16-skill-images-du-jeu": [
       128
@@ -177,6 +174,7 @@
     "121-rejoindre-version-salon": 215,
     "132-salon-lateral": 241,
     "134-android-arm64": 254,
+    "145-migration-windows": 258,
     "16-skill-images-du-jeu": 133,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
