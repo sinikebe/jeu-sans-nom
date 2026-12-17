@@ -94,6 +94,17 @@
         "binary_version": 6,
         "branch": "132-salon-lateral",
         "channel": "132-salon-lateral",
+        "content_version": 241,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-132-salon-lateral-241/manifest.json",
+        "released_at": "2026-12-17T00:47:28+00:00",
+        "tag": "jsn-132-salon-lateral-241",
+        "version_name": "0.3.25-b3",
+        "web_sha256": "5b58e443858e5b7568d809cab0866399a0c6d942d053e797ab731e8942eea66e"
+      },
+      {
+        "binary_version": 6,
+        "branch": "132-salon-lateral",
+        "channel": "132-salon-lateral",
         "content_version": 239,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-132-salon-lateral-239/manifest.json",
         "released_at": "2026-12-17T00:37:22+00:00",

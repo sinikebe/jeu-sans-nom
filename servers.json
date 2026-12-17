@@ -5,12 +5,12 @@
       "cycle": 239,
       "previous": [],
       "target": {
-        "build": 239,
+        "build": 241,
         "code_sha256": "e34616a7060a82fd6a2b3b340c37eb6a13ee3359f05869da0d6238effff41bb1",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-132-salon-lateral-239/serveur.tar.gz",
-        "released_at": "2026-12-17T00:37:22+00:00",
-        "sha256": "cafcb4b27a13b73445085ef05bbb76629287161e6ae4c7988fb09535996152b2",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-132-salon-lateral-241/serveur.tar.gz",
+        "released_at": "2026-12-17T00:47:28+00:00",
+        "sha256": "c4c8dd40f3ba6800c5ff667a12fe3d1e2d6d558b27eca039e006dd3ec142f633",
         "size": 101885
       }
     },
