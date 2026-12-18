@@ -20,6 +20,18 @@
         "binary_version": 560,
         "branch": "164-android-release",
         "channel": "164-android-release",
+        "content_version": 281,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-164-android-release-281/manifest.json",
+        "released_at": "2026-12-18T22:28:34+00:00",
+        "tag": "jsn-164-android-release-281",
+        "version_name": "0.4.2-b2",
+        "web_sha256": "a119bd627ca839a92821091c180155b49436c7333e2bfa4ff64c656cec653834"
+      },
+      {
+        "binary_fingerprint": "cfcf9148ae89361cf9dcf90089dc0786f40ad9b963ace703108667fe7b7ca43f",
+        "binary_version": 560,
+        "branch": "164-android-release",
+        "channel": "164-android-release",
         "content_version": 280,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-164-android-release-280/manifest.json",
         "released_at": "2026-12-18T19:50:25+00:00",
