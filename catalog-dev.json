@@ -14,6 +14,20 @@
         "web_sha256": "ec59849083a15b44f219a0b01adb06ae109cedba062549ef7ecbc18ee9b77152"
       }
     ],
+    "164-android-release": [
+      {
+        "binary_fingerprint": "cfcf9148ae89361cf9dcf90089dc0786f40ad9b963ace703108667fe7b7ca43f",
+        "binary_version": 560,
+        "branch": "164-android-release",
+        "channel": "164-android-release",
+        "content_version": 280,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-164-android-release-280/manifest.json",
+        "released_at": "2026-12-18T19:50:25+00:00",
+        "tag": "jsn-164-android-release-280",
+        "version_name": "0.4.2-b1",
+        "web_sha256": "750183b1d0ed3a9483bc3e8f4acf99c7fb71c12329f81c267b3a3577b8f36ad2"
+      }
+    ],
     "launcher-56d4fd57e9dd": [
       {
         "binary_fingerprint": "fa1f95c6a0d5b65f5497ccc3aa8041fe5fe3ee4343944148e55acc378a30cad6",
@@ -103,6 +117,7 @@
   "schema": 1,
   "titles": {
     "139-ligne-de-vue": "Ligne de vue",
+    "164-android-release": "Android release",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1",
     "launcher-56d4fd57e9dd": "Launcher 56d4fd57e9dd"
   }
