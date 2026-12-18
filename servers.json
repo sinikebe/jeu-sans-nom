@@ -91,13 +91,7 @@
       }
     }
   },
-  "pending": {
-    "164-android-release": {
-      "branch": "164-android-release",
-      "cycle": 280,
-      "last": 284
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -140,6 +134,9 @@
     ],
     "161-banc-vigie": [
       269
+    ],
+    "164-android-release": [
+      280
     ],
     "48-retrait-instances": [
       103
@@ -220,6 +217,7 @@
     "149-salons-publics": 264,
     "16-skill-images-du-jeu": 133,
     "161-banc-vigie": 275,
+    "164-android-release": 284,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
