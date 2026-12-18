@@ -117,6 +117,20 @@
         "web_sha256": "a5fa374563c2f1088905f25c7fe18eb722408a215a7bdf3185ccb1f8f405c5a5"
       }
     ],
+    "launcher-839713e19b8b": [
+      {
+        "binary_fingerprint": "104097ed7717e6d2605e740d70d4a7e5fb2ca30b88faea480b83603718740a4a",
+        "binary_version": 542,
+        "branch": "launcher-839713e19b8b",
+        "channel": "launcher-839713e19b8b",
+        "content_version": 271,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-839713e19b8b-271/manifest.json",
+        "released_at": "2026-12-18T15:44:57+00:00",
+        "tag": "jsn-launcher-839713e19b8b-271",
+        "version_name": "0.4.0-b3",
+        "web_sha256": "050c74f5edc48a57ebb1377bf109f85d5e7f1f6bdc44644519e435c727724faf"
+      }
+    ],
     "161-banc-vigie": [
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
