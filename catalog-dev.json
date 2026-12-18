@@ -38,21 +38,19 @@
         "web_sha256": "51db4a981c75d9d859835a17dc7864d07a8acf3d0f81eac4bd34056e425b8efb"
       }
     ],
-    "launcher-839713e19b8b": [
-      {
-        "binary_fingerprint": "104097ed7717e6d2605e740d70d4a7e5fb2ca30b88faea480b83603718740a4a",
-        "binary_version": 542,
-        "branch": "launcher-839713e19b8b",
-        "channel": "launcher-839713e19b8b",
-        "content_version": 271,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-839713e19b8b-271/manifest.json",
-        "released_at": "2026-12-18T15:44:57+00:00",
-        "tag": "jsn-launcher-839713e19b8b-271",
-        "version_name": "0.4.0-b3",
-        "web_sha256": "050c74f5edc48a57ebb1377bf109f85d5e7f1f6bdc44644519e435c727724faf"
-      }
-    ],
     "161-banc-vigie": [
+      {
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
+        "branch": "161-banc-vigie",
+        "channel": "161-banc-vigie",
+        "content_version": 272,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-161-banc-vigie-272/manifest.json",
+        "released_at": "2026-12-18T15:53:27+00:00",
+        "tag": "jsn-161-banc-vigie-272",
+        "version_name": "0.4.0-b3",
+        "web_sha256": "21368c87a8a45d27a7013efa229ddce6c0c50e1772e12c895c905003e63bf5cc"
+      },
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
         "binary_version": 510,
@@ -76,6 +74,20 @@
         "tag": "jsn-161-banc-vigie-269",
         "version_name": "0.4.0-b1",
         "web_sha256": "f3e81d9abdb79a548c49f4a4d67273873ab787d13c19a57a35f12dbbc2fad592"
+      }
+    ],
+    "launcher-839713e19b8b": [
+      {
+        "binary_fingerprint": "104097ed7717e6d2605e740d70d4a7e5fb2ca30b88faea480b83603718740a4a",
+        "binary_version": 542,
+        "branch": "launcher-839713e19b8b",
+        "channel": "launcher-839713e19b8b",
+        "content_version": 271,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-839713e19b8b-271/manifest.json",
+        "released_at": "2026-12-18T15:44:57+00:00",
+        "tag": "jsn-launcher-839713e19b8b-271",
+        "version_name": "0.4.0-b3",
+        "web_sha256": "050c74f5edc48a57ebb1377bf109f85d5e7f1f6bdc44644519e435c727724faf"
       }
     ],
     "139-ligne-de-vue": [
