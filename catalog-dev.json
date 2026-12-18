@@ -44,6 +44,18 @@
         "binary_version": 510,
         "branch": "161-banc-vigie",
         "channel": "161-banc-vigie",
+        "content_version": 273,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-161-banc-vigie-273/manifest.json",
+        "released_at": "2026-12-18T15:56:31+00:00",
+        "tag": "jsn-161-banc-vigie-273",
+        "version_name": "0.4.0-b4",
+        "web_sha256": "39bba7a111b97b67f38afd24c3ee01cda068ca7f3884715950eb9cc658b6bea8"
+      },
+      {
+        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
+        "binary_version": 510,
+        "branch": "161-banc-vigie",
+        "channel": "161-banc-vigie",
         "content_version": 272,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-161-banc-vigie-272/manifest.json",
         "released_at": "2026-12-18T15:53:27+00:00",
