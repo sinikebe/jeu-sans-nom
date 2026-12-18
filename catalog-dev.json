@@ -14,20 +14,6 @@
         "web_sha256": "7e6fc119abe301bc422e94baf1e5fd27fa43c9e30fbbed313213aef25a63dbc6"
       }
     ],
-    "78-bascule-binaire-lanceur": [
-      {
-        "binary_fingerprint": "d801a8ba58b73941c9b4c570c113af90a55cbed2178bb47015698569251fc49e",
-        "binary_version": 566,
-        "branch": "78-bascule-binaire-lanceur",
-        "channel": "78-bascule-binaire-lanceur",
-        "content_version": 283,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-78-bascule-binaire-lanceur-283/manifest.json",
-        "released_at": "2026-12-18T22:37:19+00:00",
-        "tag": "jsn-78-bascule-binaire-lanceur-283",
-        "version_name": "0.4.3-b1",
-        "web_sha256": "f892a2a86dea6a569fb6451862e107fe58f7dd58121eebc86a512b5e6022d163"
-      }
-    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
@@ -103,7 +89,6 @@
   "schema": 1,
   "titles": {
     "139-ligne-de-vue": "Ligne de vue",
-    "78-bascule-binaire-lanceur": "Bascule binaire lanceur",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }
