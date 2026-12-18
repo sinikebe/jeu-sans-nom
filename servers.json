@@ -91,13 +91,7 @@
       }
     }
   },
-  "pending": {
-    "161-banc-vigie": {
-      "branch": "161-banc-vigie",
-      "cycle": 269,
-      "last": 275
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -137,6 +131,9 @@
     ],
     "16-skill-images-du-jeu": [
       128
+    ],
+    "161-banc-vigie": [
+      269
     ],
     "48-retrait-instances": [
       103
@@ -210,6 +207,7 @@
     "145-migration-windows": 258,
     "149-salons-publics": 264,
     "16-skill-images-du-jeu": 133,
+    "161-banc-vigie": 275,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
