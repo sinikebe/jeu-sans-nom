@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "78-bascule-binaire-lanceur": {
-      "branch": "78-bascule-binaire-lanceur",
-      "cycle": 283,
-      "last": 283
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -140,6 +134,9 @@
     ],
     "76-infos-techniques-lanceur": [
       107
+    ],
+    "78-bascule-binaire-lanceur": [
+      283
     ],
     "79-lisibilite-branches-versions": [
       171
@@ -208,6 +205,7 @@
     "70-entrainement-vigie": 144,
     "72-regles-rendu-echap-anglais": 106,
     "76-infos-techniques-lanceur": 108,
+    "78-bascule-binaire-lanceur": 283,
     "79-lisibilite-branches-versions": 178,
     "80-lanceur-issue-depot-externe": 119,
     "82-figer-version-code-android": 122,
