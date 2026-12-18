@@ -14,20 +14,6 @@
         "size": 101884
       }
     },
-    "164-android-release": {
-      "branch": "164-android-release",
-      "cycle": 280,
-      "previous": [],
-      "target": {
-        "build": 284,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-164-android-release-284/serveur.tar.gz",
-        "released_at": "2026-12-18T22:39:53+00:00",
-        "sha256": "00dd29b557bf4f3e6af9c585946dd7d7356b3fdee2cd28bf99821eb6c25b2252",
-        "size": 102995
-      }
-    },
     "78-bascule-binaire-lanceur": {
       "branch": "78-bascule-binaire-lanceur",
       "cycle": 283,
@@ -105,7 +91,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "164-android-release": {
+      "branch": "164-android-release",
+      "cycle": 280,
+      "last": 284
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244
