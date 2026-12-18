@@ -52,6 +52,20 @@
         "size": 101832
       }
     },
+    "launcher-56d4fd57e9dd": {
+      "branch": "launcher-56d4fd57e9dd",
+      "cycle": 279,
+      "previous": [],
+      "target": {
+        "build": 279,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-56d4fd57e9dd-279/serveur.tar.gz",
+        "released_at": "2026-12-18T19:44:04+00:00",
+        "sha256": "fad082b8a498ee7bb12155dbaed8444d320ca40c63dbce468cb67098651c5808",
+        "size": 102993
+      }
+    },
     "main": {
       "branch": "main",
       "cycle": 34,
