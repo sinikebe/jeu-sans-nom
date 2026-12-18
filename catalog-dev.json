@@ -50,20 +50,6 @@
         "web_sha256": "51db4a981c75d9d859835a17dc7864d07a8acf3d0f81eac4bd34056e425b8efb"
       }
     ],
-    "launcher-839713e19b8b": [
-      {
-        "binary_fingerprint": "104097ed7717e6d2605e740d70d4a7e5fb2ca30b88faea480b83603718740a4a",
-        "binary_version": 542,
-        "branch": "launcher-839713e19b8b",
-        "channel": "launcher-839713e19b8b",
-        "content_version": 271,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-839713e19b8b-271/manifest.json",
-        "released_at": "2026-12-18T15:44:57+00:00",
-        "tag": "jsn-launcher-839713e19b8b-271",
-        "version_name": "0.4.0-b3",
-        "web_sha256": "050c74f5edc48a57ebb1377bf109f85d5e7f1f6bdc44644519e435c727724faf"
-      }
-    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
@@ -139,7 +125,6 @@
   "schema": 1,
   "titles": {
     "139-ligne-de-vue": "Ligne de vue",
-    "claude/project-thread-wl05d1": "Claude project thread wl05d1",
-    "launcher-839713e19b8b": "Launcher 839713e19b8b"
+    "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }
