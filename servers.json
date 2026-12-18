@@ -19,12 +19,12 @@
       "cycle": 269,
       "previous": [],
       "target": {
-        "build": 273,
+        "build": 274,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-161-banc-vigie-273/serveur.tar.gz",
-        "released_at": "2026-12-18T15:56:31+00:00",
-        "sha256": "cc33f87ba4885f44a578f4608b3c88705132edd5c61dadaf81db55d119928390",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-161-banc-vigie-274/serveur.tar.gz",
+        "released_at": "2026-12-18T16:35:01+00:00",
+        "sha256": "b9fa88ca5e1f109430ca6da85612ba96b1f57a1586f34985b605f9edc8106ee8",
         "size": 102990
       }
     },
