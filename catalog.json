@@ -118,21 +118,19 @@
         "web_sha256": "21bfa59fc05cde514c6b0b212ca8e599a37e55de8c65dccf2da6ea3253aa247f"
       }
     ],
-    "78-bascule-binaire-lanceur": [
-      {
-        "binary_fingerprint": "d801a8ba58b73941c9b4c570c113af90a55cbed2178bb47015698569251fc49e",
-        "binary_version": 566,
-        "branch": "78-bascule-binaire-lanceur",
-        "channel": "78-bascule-binaire-lanceur",
-        "content_version": 283,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-78-bascule-binaire-lanceur-283/manifest.json",
-        "released_at": "2026-12-18T22:37:19+00:00",
-        "tag": "jsn-78-bascule-binaire-lanceur-283",
-        "version_name": "0.4.3-b1",
-        "web_sha256": "f892a2a86dea6a569fb6451862e107fe58f7dd58121eebc86a512b5e6022d163"
-      }
-    ],
     "164-android-release": [
+      {
+        "binary_fingerprint": "22a15e67c73b09f38f3e33d477dbcdb516a06acf5f71761ae40cf4755038de3c",
+        "binary_version": 568,
+        "branch": "164-android-release",
+        "channel": "164-android-release",
+        "content_version": 284,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-164-android-release-284/manifest.json",
+        "released_at": "2026-12-18T22:39:53+00:00",
+        "tag": "jsn-164-android-release-284",
+        "version_name": "0.4.3-b4",
+        "web_sha256": "18daafb4a8f97521eab3c5b300a0db2f5ea3418aad573df8b683e1156e3d55a8"
+      },
       {
         "binary_fingerprint": "cfcf9148ae89361cf9dcf90089dc0786f40ad9b963ace703108667fe7b7ca43f",
         "binary_version": 560,
@@ -156,6 +154,20 @@
         "tag": "jsn-164-android-release-280",
         "version_name": "0.4.2-b1",
         "web_sha256": "750183b1d0ed3a9483bc3e8f4acf99c7fb71c12329f81c267b3a3577b8f36ad2"
+      }
+    ],
+    "78-bascule-binaire-lanceur": [
+      {
+        "binary_fingerprint": "d801a8ba58b73941c9b4c570c113af90a55cbed2178bb47015698569251fc49e",
+        "binary_version": 566,
+        "branch": "78-bascule-binaire-lanceur",
+        "channel": "78-bascule-binaire-lanceur",
+        "content_version": 283,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-78-bascule-binaire-lanceur-283/manifest.json",
+        "released_at": "2026-12-18T22:37:19+00:00",
+        "tag": "jsn-78-bascule-binaire-lanceur-283",
+        "version_name": "0.4.3-b1",
+        "web_sha256": "f892a2a86dea6a569fb6451862e107fe58f7dd58121eebc86a512b5e6022d163"
       }
     ],
     "139-ligne-de-vue": [
