@@ -58,6 +58,18 @@
     ],
     "dev": [
       {
+        "binary_fingerprint": "fa1f95c6a0d5b65f5497ccc3aa8041fe5fe3ee4343944148e55acc378a30cad6",
+        "binary_version": 564,
+        "branch": "dev",
+        "channel": "dev",
+        "content_version": 282,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-282/manifest.json",
+        "released_at": "2026-12-18T22:35:15+00:00",
+        "tag": "jsn-dev-282",
+        "version_name": "0.4.3",
+        "web_sha256": "b12bd4c57fdf472b34c4cb6439014c3fafca87e08051200d3490ced7c4977a68"
+      },
+      {
         "binary_fingerprint": "104097ed7717e6d2605e740d70d4a7e5fb2ca30b88faea480b83603718740a4a",
         "binary_version": 554,
         "branch": "dev",
@@ -104,18 +116,6 @@
         "tag": "jsn-dev-259",
         "version_name": "0.3.29",
         "web_sha256": "21bfa59fc05cde514c6b0b212ca8e599a37e55de8c65dccf2da6ea3253aa247f"
-      },
-      {
-        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
-        "binary_version": 510,
-        "branch": "dev",
-        "channel": "dev",
-        "content_version": 255,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-255/manifest.json",
-        "released_at": "2026-12-17T12:34:46+00:00",
-        "tag": "jsn-dev-255",
-        "version_name": "0.3.28",
-        "web_sha256": "51db4a981c75d9d859835a17dc7864d07a8acf3d0f81eac4bd34056e425b8efb"
       }
     ],
     "164-android-release": [
