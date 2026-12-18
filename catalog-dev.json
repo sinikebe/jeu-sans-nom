@@ -14,6 +14,20 @@
         "web_sha256": "b12bd4c57fdf472b34c4cb6439014c3fafca87e08051200d3490ced7c4977a68"
       }
     ],
+    "78-bascule-binaire-lanceur": [
+      {
+        "binary_fingerprint": "d801a8ba58b73941c9b4c570c113af90a55cbed2178bb47015698569251fc49e",
+        "binary_version": 566,
+        "branch": "78-bascule-binaire-lanceur",
+        "channel": "78-bascule-binaire-lanceur",
+        "content_version": 283,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-78-bascule-binaire-lanceur-283/manifest.json",
+        "released_at": "2026-12-18T22:37:19+00:00",
+        "tag": "jsn-78-bascule-binaire-lanceur-283",
+        "version_name": "0.4.3-b1",
+        "web_sha256": "f892a2a86dea6a569fb6451862e107fe58f7dd58121eebc86a512b5e6022d163"
+      }
+    ],
     "164-android-release": [
       {
         "binary_fingerprint": "cfcf9148ae89361cf9dcf90089dc0786f40ad9b963ace703108667fe7b7ca43f",
@@ -116,6 +130,7 @@
   "titles": {
     "139-ligne-de-vue": "Ligne de vue",
     "164-android-release": "Android release",
+    "78-bascule-binaire-lanceur": "Bascule binaire lanceur",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }
