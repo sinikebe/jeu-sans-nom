@@ -14,6 +14,20 @@
         "size": 101884
       }
     },
+    "163-supprimer-mode-individuel": {
+      "branch": "163-supprimer-mode-individuel",
+      "cycle": 297,
+      "previous": [],
+      "target": {
+        "build": 297,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-163-supprimer-mode-individuel-297/serveur.tar.gz",
+        "released_at": "2026-12-19T12:40:18+00:00",
+        "sha256": "163c5c8109fb2219a6435e3b3130095cc196c83074c8616d969e2e264120ba63",
+        "size": 103007
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 282,

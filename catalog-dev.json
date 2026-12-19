@@ -38,6 +38,20 @@
         "web_sha256": "c6046f78f997ec39e90d884dfc9685245e75fd2f722a6ed98c8748b6adeb63e1"
       }
     ],
+    "163-supprimer-mode-individuel": [
+      {
+        "binary_fingerprint": "8866a048250d73fe733dd81df402d6f5bdc42e9b604935dbb0aa6744093fb63b",
+        "binary_version": 572,
+        "branch": "163-supprimer-mode-individuel",
+        "channel": "163-supprimer-mode-individuel",
+        "content_version": 297,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-163-supprimer-mode-individuel-297/manifest.json",
+        "released_at": "2026-12-19T12:40:18+00:00",
+        "tag": "jsn-163-supprimer-mode-individuel-297",
+        "version_name": "0.4.7-b1",
+        "web_sha256": "144709e0ba5a510a660376b1b103a9c59a11dece65d1660d76e1e6e10bceeeae"
+      }
+    ],
     "launcher-902a9e4f3ac2": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -127,6 +141,7 @@
   "schema": 1,
   "titles": {
     "139-ligne-de-vue": "Ligne de vue",
+    "163-supprimer-mode-individuel": "Supprimer mode individuel",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1",
     "launcher-902a9e4f3ac2": "Launcher 902a9e4f3ac2"
   }
