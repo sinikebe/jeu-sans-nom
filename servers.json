@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "168-affichage-degats": {
-      "branch": "168-affichage-degats",
-      "cycle": 290,
-      "last": 291
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -122,6 +116,9 @@
     ],
     "164-android-release": [
       280
+    ],
+    "168-affichage-degats": [
+      290
     ],
     "48-retrait-instances": [
       103
@@ -207,6 +204,7 @@
     "16-skill-images-du-jeu": 133,
     "161-banc-vigie": 275,
     "164-android-release": 284,
+    "168-affichage-degats": 291,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
