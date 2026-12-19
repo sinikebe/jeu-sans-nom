@@ -118,20 +118,6 @@
         "web_sha256": "c6046f78f997ec39e90d884dfc9685245e75fd2f722a6ed98c8748b6adeb63e1"
       }
     ],
-    "claude/project-thread-gxskud": [
-      {
-        "binary_fingerprint": "8866a048250d73fe733dd81df402d6f5bdc42e9b604935dbb0aa6744093fb63b",
-        "binary_version": 642,
-        "branch": "claude/project-thread-gxskud",
-        "channel": "f-c63693338c5535ae3080ea9b",
-        "content_version": 321,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-c63693338c5535ae3080ea9b-321/manifest.json",
-        "released_at": "2026-12-19T17:11:54+00:00",
-        "tag": "jsn-f-c63693338c5535ae3080ea9b-321",
-        "version_name": "0.4.9-b6",
-        "web_sha256": "f8a2a5992411853b73be14b97af6fe01fd98c3cfcf18bc9f1d9508364f6f417d"
-      }
-    ],
     "176-bubble": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
