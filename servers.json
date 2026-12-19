@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "launcher-902a9e4f3ac2": {
-      "branch": "launcher-902a9e4f3ac2",
-      "cycle": 293,
-      "last": 293
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -192,6 +186,9 @@
     "launcher-8fecfdf0d7e8": [
       228
     ],
+    "launcher-902a9e4f3ac2": [
+      293
+    ],
     "launcher-d1d9d34a6b67": [
       164
     ]
@@ -240,6 +237,7 @@
     "launcher-56d4fd57e9dd": 279,
     "launcher-839713e19b8b": 271,
     "launcher-8fecfdf0d7e8": 236,
+    "launcher-902a9e4f3ac2": 293,
     "launcher-d1d9d34a6b67": 200
   },
   "schema": 1,
