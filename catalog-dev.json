@@ -62,6 +62,32 @@
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
     ],
+    "193-jackpot-revolver": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "193-jackpot-revolver",
+        "channel": "193-jackpot-revolver",
+        "content_version": 352,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-352/manifest.json",
+        "released_at": "2026-12-19T22:00:17+00:00",
+        "tag": "jsn-193-jackpot-revolver-352",
+        "version_name": "0.4.13-b2",
+        "web_sha256": "8704d69707434830e79c6440279e566094acf63be83e06374d264bf4fd84c12d"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "193-jackpot-revolver",
+        "channel": "193-jackpot-revolver",
+        "content_version": 344,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-344/manifest.json",
+        "released_at": "2026-12-19T20:50:20+00:00",
+        "tag": "jsn-193-jackpot-revolver-344",
+        "version_name": "0.4.12-b1",
+        "web_sha256": "31613e487fcdb1373355c22370056856fe81478af5c347da33464dc2b395a2e9"
+      }
+    ],
     "189-turbo-locomotive": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -124,20 +150,6 @@
         "tag": "jsn-192-champi-invocateur-345",
         "version_name": "0.4.12-b1",
         "web_sha256": "2984b2271b2e7416c98439e1b869bbe8e6f159d055577d73648b528a239c86e5"
-      }
-    ],
-    "193-jackpot-revolver": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "193-jackpot-revolver",
-        "channel": "193-jackpot-revolver",
-        "content_version": 344,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-344/manifest.json",
-        "released_at": "2026-12-19T20:50:20+00:00",
-        "tag": "jsn-193-jackpot-revolver-344",
-        "version_name": "0.4.12-b1",
-        "web_sha256": "31613e487fcdb1373355c22370056856fe81478af5c347da33464dc2b395a2e9"
       }
     ]
   },
