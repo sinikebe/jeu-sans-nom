@@ -118,6 +118,44 @@
         "web_sha256": "16828860f51cfd36f1e06a3ee2622fa1282dd17502d473a6e697a1ecc6ad7952"
       }
     ],
+    "189-turbo-locomotive": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "189-turbo-locomotive",
+        "channel": "189-turbo-locomotive",
+        "content_version": 350,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-350/manifest.json",
+        "released_at": "2026-12-19T21:51:34+00:00",
+        "tag": "jsn-189-turbo-locomotive-350",
+        "version_name": "0.4.12-b3",
+        "web_sha256": "954e6845989cb63b7cde72823a373315f0d92ef1d2783a15c4d5d93cd912538e"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "189-turbo-locomotive",
+        "channel": "189-turbo-locomotive",
+        "content_version": 342,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-342/manifest.json",
+        "released_at": "2026-12-19T20:37:21+00:00",
+        "tag": "jsn-189-turbo-locomotive-342",
+        "version_name": "0.4.12-b2",
+        "web_sha256": "17ed5fec799b85ed6d833d5429d9bd1b8d1d67b5045bd8b88353036eff5056eb"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "189-turbo-locomotive",
+        "channel": "189-turbo-locomotive",
+        "content_version": 341,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-341/manifest.json",
+        "released_at": "2026-12-19T20:07:14+00:00",
+        "tag": "jsn-189-turbo-locomotive-341",
+        "version_name": "0.4.12-b1",
+        "web_sha256": "5d6c51a268a2d912f330fc6afa94db54af1fcbaf3f3f23ef23b444b236e0b249"
+      }
+    ],
     "192-champi-invocateur": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -230,32 +268,6 @@
         "tag": "jsn-193-jackpot-revolver-344",
         "version_name": "0.4.12-b1",
         "web_sha256": "31613e487fcdb1373355c22370056856fe81478af5c347da33464dc2b395a2e9"
-      }
-    ],
-    "189-turbo-locomotive": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "189-turbo-locomotive",
-        "channel": "189-turbo-locomotive",
-        "content_version": 342,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-342/manifest.json",
-        "released_at": "2026-12-19T20:37:21+00:00",
-        "tag": "jsn-189-turbo-locomotive-342",
-        "version_name": "0.4.12-b2",
-        "web_sha256": "17ed5fec799b85ed6d833d5429d9bd1b8d1d67b5045bd8b88353036eff5056eb"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "189-turbo-locomotive",
-        "channel": "189-turbo-locomotive",
-        "content_version": 341,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-341/manifest.json",
-        "released_at": "2026-12-19T20:07:14+00:00",
-        "tag": "jsn-189-turbo-locomotive-341",
-        "version_name": "0.4.12-b1",
-        "web_sha256": "5d6c51a268a2d912f330fc6afa94db54af1fcbaf3f3f23ef23b444b236e0b249"
       }
     ]
   },
