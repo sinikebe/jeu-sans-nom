@@ -5,13 +5,13 @@
       "cycle": 341,
       "previous": [],
       "target": {
-        "build": 350,
+        "build": 356,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-350/serveur.tar.gz",
-        "released_at": "2026-12-19T21:51:34+00:00",
-        "sha256": "a2bbf317013351d07a695d106536cba41ce2c65b0c4549edeea4000e0372e114",
-        "size": 102999
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-356/serveur.tar.gz",
+        "released_at": "2026-12-19T22:10:03+00:00",
+        "sha256": "1f863424becbeaca173b125ebca9bff73f8d7cba5e52ca15443714750ef90438",
+        "size": 103000
       }
     },
     "192-champi-invocateur": {
