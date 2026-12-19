@@ -14,20 +14,6 @@
         "size": 101884
       }
     },
-    "163-supprimer-mode-individuel": {
-      "branch": "163-supprimer-mode-individuel",
-      "cycle": 297,
-      "previous": [],
-      "target": {
-        "build": 300,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-163-supprimer-mode-individuel-300/serveur.tar.gz",
-        "released_at": "2026-12-19T12:46:45+00:00",
-        "sha256": "22a45d8e4d117d980e6e98ea481bd0aa2157258d0d57ffb84d349edd872fcb6e",
-        "size": 103006
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 282,
@@ -95,7 +81,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "163-supprimer-mode-individuel": {
+      "branch": "163-supprimer-mode-individuel",
+      "cycle": 297,
+      "last": 300
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244
