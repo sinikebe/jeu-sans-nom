@@ -118,6 +118,32 @@
         "web_sha256": "16828860f51cfd36f1e06a3ee2622fa1282dd17502d473a6e697a1ecc6ad7952"
       }
     ],
+    "192-champi-invocateur": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "192-champi-invocateur",
+        "channel": "192-champi-invocateur",
+        "content_version": 349,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-349/manifest.json",
+        "released_at": "2026-12-19T21:41:57+00:00",
+        "tag": "jsn-192-champi-invocateur-349",
+        "version_name": "0.4.12-b2",
+        "web_sha256": "864519ece451c3d13f93452e780fd0f7d798cff3f285a47eece271f68b8c702d"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "192-champi-invocateur",
+        "channel": "192-champi-invocateur",
+        "content_version": 345,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-345/manifest.json",
+        "released_at": "2026-12-19T20:53:56+00:00",
+        "tag": "jsn-192-champi-invocateur-345",
+        "version_name": "0.4.12-b1",
+        "web_sha256": "2984b2271b2e7416c98439e1b869bbe8e6f159d055577d73648b528a239c86e5"
+      }
+    ],
     "190-zone-affrontement": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -190,20 +216,6 @@
         "tag": "jsn-190-zone-affrontement-339",
         "version_name": "0.4.12-b1",
         "web_sha256": "e357dbea0db0ab4f37fba14e8a558e1f55ca06117984bcc576244aeb57e75704"
-      }
-    ],
-    "192-champi-invocateur": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "192-champi-invocateur",
-        "channel": "192-champi-invocateur",
-        "content_version": 345,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-345/manifest.json",
-        "released_at": "2026-12-19T20:53:56+00:00",
-        "tag": "jsn-192-champi-invocateur-345",
-        "version_name": "0.4.12-b1",
-        "web_sha256": "2984b2271b2e7416c98439e1b869bbe8e6f159d055577d73648b528a239c86e5"
       }
     ],
     "193-jackpot-revolver": [
