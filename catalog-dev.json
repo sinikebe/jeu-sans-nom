@@ -62,6 +62,20 @@
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
     ],
+    "198-audio-vigie-v2": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "198-audio-vigie-v2",
+        "channel": "198-audio-vigie-v2",
+        "content_version": 357,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-357/manifest.json",
+        "released_at": "2026-12-19T22:16:45+00:00",
+        "tag": "jsn-198-audio-vigie-v2-357",
+        "version_name": "0.4.13-b1",
+        "web_sha256": "e7d6bc2dd2810fd493b60bca786dfeabf91f3945d7a6bf72d170e2e70a868712"
+      }
+    ],
     "189-turbo-locomotive": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -181,6 +195,7 @@
   "titles": {
     "189-turbo-locomotive": "Turbo locomotive",
     "192-champi-invocateur": "Champi invocateur",
-    "193-jackpot-revolver": "Jackpot revolver"
+    "193-jackpot-revolver": "Jackpot revolver",
+    "198-audio-vigie-v2": "Audio vigie v2"
   }
 }
