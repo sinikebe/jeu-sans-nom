@@ -124,6 +124,18 @@
         "binary_version": 616,
         "branch": "198-audio-vigie-v2",
         "channel": "198-audio-vigie-v2",
+        "content_version": 358,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-358/manifest.json",
+        "released_at": "2026-12-19T22:18:49+00:00",
+        "tag": "jsn-198-audio-vigie-v2-358",
+        "version_name": "0.4.13-b2",
+        "web_sha256": "b867067adaa3447801b27bda71a31aff300b322cde6a9b991f33464abc0ad379"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "198-audio-vigie-v2",
+        "channel": "198-audio-vigie-v2",
         "content_version": 357,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-357/manifest.json",
         "released_at": "2026-12-19T22:16:45+00:00",
