@@ -81,13 +81,7 @@
       }
     }
   },
-  "pending": {
-    "f-c63693338c5535ae3080ea9b": {
-      "branch": "claude/project-thread-gxskud",
-      "cycle": 321,
-      "last": 321
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -194,6 +188,9 @@
     "f-67f803f516c30ed71adf07b5": [
       57
     ],
+    "f-c63693338c5535ae3080ea9b": [
+      321
+    ],
     "launcher-19cdc16e763f": [
       151
     ],
@@ -253,6 +250,7 @@
     "96-editions-public-dev": 155,
     "99-traductions-lanceur-2-19": 196,
     "f-67f803f516c30ed71adf07b5": 92,
+    "f-c63693338c5535ae3080ea9b": 321,
     "launcher-19cdc16e763f": 151,
     "launcher-56d4fd57e9dd": 279,
     "launcher-839713e19b8b": 271,
