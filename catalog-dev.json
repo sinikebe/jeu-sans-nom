@@ -40,128 +40,6 @@
         "web_sha256": "b5c29fe99a9c2eb1bfd1fd777f333884b726d163462464f734002ec4467099da"
       }
     ],
-    "176-bubble": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 320,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-320/manifest.json",
-        "released_at": "2026-12-19T17:05:07+00:00",
-        "tag": "jsn-176-bubble-320",
-        "version_name": "0.4.9-b15",
-        "web_sha256": "7f333ee7981c466b5a6d961b4cda0300f4747dfb3613258289adcb8c34bd40cb"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 319,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-319/manifest.json",
-        "released_at": "2026-12-19T17:01:19+00:00",
-        "tag": "jsn-176-bubble-319",
-        "version_name": "0.4.9-b14",
-        "web_sha256": "b1b74fde1578acd3627ea9ebed31b6c611d53f97dbb74d6eb3d091008cdb6222"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 318,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-318/manifest.json",
-        "released_at": "2026-12-19T16:56:55+00:00",
-        "tag": "jsn-176-bubble-318",
-        "version_name": "0.4.9-b13",
-        "web_sha256": "ef7aba5564e0f64eacc673b78ffc961ddfeba8d656f0f1ef854dd731da2774c5"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 317,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-317/manifest.json",
-        "released_at": "2026-12-19T15:49:45+00:00",
-        "tag": "jsn-176-bubble-317",
-        "version_name": "0.4.9-b11",
-        "web_sha256": "1e9603cc108d11c03934ea758fe0b33d580f70ba84e281f1443534be6522e630"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 316,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-316/manifest.json",
-        "released_at": "2026-12-19T15:46:23+00:00",
-        "tag": "jsn-176-bubble-316",
-        "version_name": "0.4.9-b10",
-        "web_sha256": "4dac67ee702325eef23f3efd77936893120132776afbaf8d05118a2c97f8a81e"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 315,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-315/manifest.json",
-        "released_at": "2026-12-19T15:44:18+00:00",
-        "tag": "jsn-176-bubble-315",
-        "version_name": "0.4.9-b9",
-        "web_sha256": "24abbf8e2e02c237f2a874095f048e5811f00f48d7002d7f3e6504a2b8e6bca0"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 314,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-314/manifest.json",
-        "released_at": "2026-12-19T15:03:32+00:00",
-        "tag": "jsn-176-bubble-314",
-        "version_name": "0.4.9-b8",
-        "web_sha256": "53c27def55c8f6b34cc1fd82aa78659d8327fb78b7d8dcc068371a4709578cf8"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 313,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-313/manifest.json",
-        "released_at": "2026-12-19T15:01:35+00:00",
-        "tag": "jsn-176-bubble-313",
-        "version_name": "0.4.9-b7",
-        "web_sha256": "10a0dd08047cf89aaa997e845f04be6a1d21180f69d498a6abcffcf792b0c931"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 312,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-312/manifest.json",
-        "released_at": "2026-12-19T14:59:19+00:00",
-        "tag": "jsn-176-bubble-312",
-        "version_name": "0.4.9-b6",
-        "web_sha256": "3b70a3fa0bcc7e825b8036b5040047fd078a7854a62c1604749394faff3cde19"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "176-bubble",
-        "channel": "176-bubble",
-        "content_version": 310,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-310/manifest.json",
-        "released_at": "2026-12-19T14:42:53+00:00",
-        "tag": "jsn-176-bubble-310",
-        "version_name": "0.4.9-b4",
-        "web_sha256": "76c63ebe6f84d0c08143d5bef5599d98f5132ecab5b4e5c50d17ddf3f4f7300f"
-      }
-    ],
     "claude/project-thread-wl05d1": [
       {
         "binary_version": 6,
@@ -223,7 +101,6 @@
   "schema": 1,
   "titles": {
     "139-ligne-de-vue": "Ligne de vue",
-    "176-bubble": "Bubble",
     "claude/project-thread-wl05d1": "Claude project thread wl05d1"
   }
 }
