@@ -81,13 +81,7 @@
       }
     }
   },
-  "pending": {
-    "163-supprimer-mode-individuel": {
-      "branch": "163-supprimer-mode-individuel",
-      "cycle": 297,
-      "last": 300
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -133,6 +127,9 @@
     ],
     "161-banc-vigie": [
       269
+    ],
+    "163-supprimer-mode-individuel": [
+      297
     ],
     "164-android-release": [
       280
@@ -223,6 +220,7 @@
     "149-salons-publics": 264,
     "16-skill-images-du-jeu": 133,
     "161-banc-vigie": 275,
+    "163-supprimer-mode-individuel": 300,
     "164-android-release": 284,
     "168-affichage-degats": 291,
     "173-issues-attente-release": 298,
