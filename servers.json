@@ -28,6 +28,20 @@
         "size": 102996
       }
     },
+    "193-jackpot-revolver": {
+      "branch": "193-jackpot-revolver",
+      "cycle": 344,
+      "previous": [],
+      "target": {
+        "build": 344,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-344/serveur.tar.gz",
+        "released_at": "2026-12-19T20:50:20+00:00",
+        "sha256": "ce0063a8cb2343e93884c071a6901ee369d249db97340bee072301da092a8d4b",
+        "size": 102997
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 301,
