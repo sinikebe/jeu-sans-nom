@@ -44,6 +44,18 @@
         "binary_version": 616,
         "branch": "183-soleil",
         "channel": "183-soleil",
+        "content_version": 328,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-183-soleil-328/manifest.json",
+        "released_at": "2026-12-19T17:51:45+00:00",
+        "tag": "jsn-183-soleil-328",
+        "version_name": "0.4.11-b2",
+        "web_sha256": "201da592fa96ae371623474812d702ac64632f0b75ad7baccdefc7c9b1008195"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "183-soleil",
+        "channel": "183-soleil",
         "content_version": 327,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-183-soleil-327/manifest.json",
         "released_at": "2026-12-19T17:46:07+00:00",
