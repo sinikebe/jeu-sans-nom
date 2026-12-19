@@ -118,6 +118,20 @@
         "web_sha256": "c6046f78f997ec39e90d884dfc9685245e75fd2f722a6ed98c8748b6adeb63e1"
       }
     ],
+    "176-bubble": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "176-bubble",
+        "channel": "176-bubble",
+        "content_version": 310,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-310/manifest.json",
+        "released_at": "2026-12-19T14:42:53+00:00",
+        "tag": "jsn-176-bubble-310",
+        "version_name": "0.4.9-b4",
+        "web_sha256": "76c63ebe6f84d0c08143d5bef5599d98f5132ecab5b4e5c50d17ddf3f4f7300f"
+      }
+    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "8866a048250d73fe733dd81df402d6f5bdc42e9b604935dbb0aa6744093fb63b",
