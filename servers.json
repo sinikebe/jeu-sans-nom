@@ -19,13 +19,13 @@
       "cycle": 339,
       "previous": [],
       "target": {
-        "build": 340,
+        "build": 343,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-340/serveur.tar.gz",
-        "released_at": "2026-12-19T20:05:20+00:00",
-        "sha256": "fe8565be8306f336d41ad3ef0a02135ca46e031149e12f87e5a0d3b821780a3e",
-        "size": 102994
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-343/serveur.tar.gz",
+        "released_at": "2026-12-19T20:42:29+00:00",
+        "sha256": "29407b00fc936df8b78798ee6a91c919a428e9fde6209566999389232c1035ef",
+        "size": 102996
       }
     },
     "dev": {
