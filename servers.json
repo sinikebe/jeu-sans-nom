@@ -1,19 +1,5 @@
 {
   "channels": {
-    "114-meteorite-roulade-invite": {
-      "branch": "114-meteorite-roulade-invite",
-      "cycle": 287,
-      "previous": [],
-      "target": {
-        "build": 287,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-114-meteorite-roulade-invite-287/serveur.tar.gz",
-        "released_at": "2026-12-18T23:39:25+00:00",
-        "sha256": "29ff30c6a926d704413e6869c1f70f3c5fb53c13cacffec5896b5aaee90b59d6",
-        "size": 103005
-      }
-    },
     "139-ligne-de-vue": {
       "branch": "139-ligne-de-vue",
       "cycle": 249,
@@ -81,7 +67,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "114-meteorite-roulade-invite": {
+      "branch": "114-meteorite-roulade-invite",
+      "cycle": 287,
+      "last": 287
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244

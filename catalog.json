@@ -118,20 +118,6 @@
         "web_sha256": "e852c83fc82e7c9c18e50a466f6e11f51ffa72ff801e722e93e8be72d7f468c9"
       }
     ],
-    "114-meteorite-roulade-invite": [
-      {
-        "binary_fingerprint": "8866a048250d73fe733dd81df402d6f5bdc42e9b604935dbb0aa6744093fb63b",
-        "binary_version": 572,
-        "branch": "114-meteorite-roulade-invite",
-        "channel": "114-meteorite-roulade-invite",
-        "content_version": 287,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-114-meteorite-roulade-invite-287/manifest.json",
-        "released_at": "2026-12-18T23:39:25+00:00",
-        "tag": "jsn-114-meteorite-roulade-invite-287",
-        "version_name": "0.4.5-b1",
-        "web_sha256": "d759d0d9ee3ce9da83b0e30202fa3f13f0251fdd1a8e6a9648469dd90165cb55"
-      }
-    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
