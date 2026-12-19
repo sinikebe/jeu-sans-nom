@@ -20,6 +20,18 @@
         "binary_version": 616,
         "branch": "176-bubble",
         "channel": "176-bubble",
+        "content_version": 316,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-316/manifest.json",
+        "released_at": "2026-12-19T15:46:23+00:00",
+        "tag": "jsn-176-bubble-316",
+        "version_name": "0.4.9-b10",
+        "web_sha256": "4dac67ee702325eef23f3efd77936893120132776afbaf8d05118a2c97f8a81e"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "176-bubble",
+        "channel": "176-bubble",
         "content_version": 315,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-315/manifest.json",
         "released_at": "2026-12-19T15:44:18+00:00",
