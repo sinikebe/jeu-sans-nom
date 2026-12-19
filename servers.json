@@ -47,13 +47,13 @@
       "cycle": 357,
       "previous": [],
       "target": {
-        "build": 358,
+        "build": 359,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-358/serveur.tar.gz",
-        "released_at": "2026-12-19T22:18:49+00:00",
-        "sha256": "37af4395496ec239286aeb9c8f5b3e4e9400e436aaf992b391a90fec494b804b",
-        "size": 102995
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-359/serveur.tar.gz",
+        "released_at": "2026-12-19T22:20:58+00:00",
+        "sha256": "6ffd36ade45894feb998857f7e5a3ff420cd84329c456579fa4deec6ebcce5f3",
+        "size": 102996
       }
     },
     "dev": {
