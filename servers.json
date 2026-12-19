@@ -82,11 +82,6 @@
     }
   },
   "pending": {
-    "190-zone-affrontement": {
-      "branch": "190-zone-affrontement",
-      "cycle": 339,
-      "last": 348
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -156,6 +151,9 @@
     ],
     "183-soleil": [
       327
+    ],
+    "190-zone-affrontement": [
+      339
     ],
     "48-retrait-instances": [
       103
@@ -254,6 +252,7 @@
     "176-bubble": 320,
     "178-synchro-lanceur-sans-execution": 305,
     "183-soleil": 336,
+    "190-zone-affrontement": 348,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
