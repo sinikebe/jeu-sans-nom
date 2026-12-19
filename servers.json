@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "176-bubble": {
-      "branch": "176-bubble",
-      "cycle": 310,
-      "last": 320
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -128,6 +122,9 @@
     ],
     "168-affichage-degats": [
       290
+    ],
+    "176-bubble": [
+      310
     ],
     "48-retrait-instances": [
       103
@@ -222,6 +219,7 @@
     "164-android-release": 284,
     "168-affichage-degats": 291,
     "173-issues-attente-release": 298,
+    "176-bubble": 320,
     "178-synchro-lanceur-sans-execution": 305,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
