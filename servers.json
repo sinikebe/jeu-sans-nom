@@ -1,5 +1,19 @@
 {
   "channels": {
+    "190-zone-affrontement": {
+      "branch": "190-zone-affrontement",
+      "cycle": 339,
+      "previous": [],
+      "target": {
+        "build": 339,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-339/serveur.tar.gz",
+        "released_at": "2026-12-19T20:01:21+00:00",
+        "sha256": "ec2b5b73ebb186bfc24ff4b263afdc18812097e980a785442d781ad87c0ccff4",
+        "size": 102996
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 301,

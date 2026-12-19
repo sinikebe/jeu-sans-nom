@@ -49,7 +49,24 @@
         "version_name": "0.4.9",
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
+    ],
+    "190-zone-affrontement": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "190-zone-affrontement",
+        "channel": "190-zone-affrontement",
+        "content_version": 339,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-339/manifest.json",
+        "released_at": "2026-12-19T20:01:21+00:00",
+        "tag": "jsn-190-zone-affrontement-339",
+        "version_name": "0.4.12-b1",
+        "web_sha256": "e357dbea0db0ab4f37fba14e8a558e1f55ca06117984bcc576244aeb57e75704"
+      }
     ]
   },
-  "schema": 1
+  "schema": 1,
+  "titles": {
+    "190-zone-affrontement": "Zone affrontement"
+  }
 }
