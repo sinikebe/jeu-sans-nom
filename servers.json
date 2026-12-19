@@ -14,20 +14,6 @@
         "size": 101884
       }
     },
-    "168-affichage-degats": {
-      "branch": "168-affichage-degats",
-      "cycle": 290,
-      "previous": [],
-      "target": {
-        "build": 291,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-168-affichage-degats-291/serveur.tar.gz",
-        "released_at": "2026-12-19T09:54:49+00:00",
-        "sha256": "0d23695e63b3cf8352e8ed510ac5635e2a74d996980d3f4bc94e0573c128aad6",
-        "size": 102995
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 277,
@@ -81,7 +67,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "168-affichage-degats": {
+      "branch": "168-affichage-degats",
+      "cycle": 290,
+      "last": 291
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244
