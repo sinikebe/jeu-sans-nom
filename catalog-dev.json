@@ -51,68 +51,10 @@
         "version_name": "0.4.8-b5",
         "web_sha256": "b5c29fe99a9c2eb1bfd1fd777f333884b726d163462464f734002ec4467099da"
       }
-    ],
-    "claude/project-thread-wl05d1": [
-      {
-        "binary_version": 6,
-        "branch": "claude/project-thread-wl05d1",
-        "channel": "f-efaaf4081158091dde676c52",
-        "content_version": 235,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-235/manifest.json",
-        "released_at": "2026-12-16T20:49:52+00:00",
-        "tag": "jsn-f-efaaf4081158091dde676c52-235",
-        "version_name": "0.3.24-b6",
-        "web_sha256": "cd7041beabc22de659760af070367250b85630bc09827748ff2813c67e69b360"
-      },
-      {
-        "binary_version": 6,
-        "branch": "claude/project-thread-wl05d1",
-        "channel": "f-efaaf4081158091dde676c52",
-        "content_version": 234,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-234/manifest.json",
-        "released_at": "2026-12-16T20:48:42+00:00",
-        "tag": "jsn-f-efaaf4081158091dde676c52-234",
-        "version_name": "0.3.24-b5",
-        "web_sha256": "c19e5d6e5edb1fddf159f7196ed4efc7731c2529e1be0392bb907c3824b3bd03"
-      },
-      {
-        "binary_version": 6,
-        "branch": "claude/project-thread-wl05d1",
-        "channel": "f-efaaf4081158091dde676c52",
-        "content_version": 231,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-231/manifest.json",
-        "released_at": "2026-12-16T20:08:10+00:00",
-        "tag": "jsn-f-efaaf4081158091dde676c52-231",
-        "version_name": "0.3.24-b4",
-        "web_sha256": "7bb51959d8eca048bb5221febbde64c83faf588184550c0cd7340f413ad7b394"
-      },
-      {
-        "binary_version": 6,
-        "branch": "claude/project-thread-wl05d1",
-        "channel": "f-efaaf4081158091dde676c52",
-        "content_version": 229,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-229/manifest.json",
-        "released_at": "2026-12-16T20:07:05+00:00",
-        "tag": "jsn-f-efaaf4081158091dde676c52-229",
-        "version_name": "0.3.24-b3",
-        "web_sha256": "ec0dfb2a25e776d6648da475117867544bb29bb3032bc27060d396e03e583261"
-      },
-      {
-        "binary_version": 6,
-        "branch": "claude/project-thread-wl05d1",
-        "channel": "f-efaaf4081158091dde676c52",
-        "content_version": 226,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-226/manifest.json",
-        "released_at": "2026-12-16T19:53:15+00:00",
-        "tag": "jsn-f-efaaf4081158091dde676c52-226",
-        "version_name": "0.3.23-b2",
-        "web_sha256": "577efa5b340c7a7649efa5473ef7a43e0381cb0dc4e5b5de911328eb1a133f9a"
-      }
     ]
   },
   "schema": 1,
   "titles": {
-    "139-ligne-de-vue": "Ligne de vue",
-    "claude/project-thread-wl05d1": "Claude project thread wl05d1"
+    "139-ligne-de-vue": "Ligne de vue"
   }
 }

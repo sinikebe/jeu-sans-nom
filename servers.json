@@ -28,20 +28,6 @@
         "size": 102979
       }
     },
-    "f-efaaf4081158091dde676c52": {
-      "branch": "claude/project-thread-wl05d1",
-      "cycle": 226,
-      "previous": [],
-      "target": {
-        "build": 235,
-        "code_sha256": "ac58a14185e97229ebf69bee835b7c8fd02cade4ecabdd2f5aa252ad4b2f54d1",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-f-efaaf4081158091dde676c52-235/serveur.tar.gz",
-        "released_at": "2026-12-16T20:49:52+00:00",
-        "sha256": "1248d21e536eb3ba130173be20b9db7071ac85db95a99e86a353f15236390770",
-        "size": 101832
-      }
-    },
     "main": {
       "branch": "main",
       "cycle": 34,
@@ -67,7 +53,13 @@
       }
     }
   },
-  "pending": {},
+  "pending": {
+    "f-efaaf4081158091dde676c52": {
+      "branch": "claude/project-thread-wl05d1",
+      "cycle": 226,
+      "last": 235
+    }
+  },
   "retired": {
     "101-mise-a-jour-apk": [
       244
