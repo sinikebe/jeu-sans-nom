@@ -118,6 +118,20 @@
         "web_sha256": "ec59849083a15b44f219a0b01adb06ae109cedba062549ef7ecbc18ee9b77152"
       }
     ],
+    "168-affichage-degats": [
+      {
+        "binary_fingerprint": "8866a048250d73fe733dd81df402d6f5bdc42e9b604935dbb0aa6744093fb63b",
+        "binary_version": 572,
+        "branch": "168-affichage-degats",
+        "channel": "168-affichage-degats",
+        "content_version": 290,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-168-affichage-degats-290/manifest.json",
+        "released_at": "2026-12-19T00:23:04+00:00",
+        "tag": "jsn-168-affichage-degats-290",
+        "version_name": "0.4.6-b1",
+        "web_sha256": "e0c4aa763c1229e403ebfe606ea576f38fe1b60255da222f0dc9f8d2271d264c"
+      }
+    ],
     "139-ligne-de-vue": [
       {
         "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
