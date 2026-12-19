@@ -50,6 +50,20 @@
         "web_sha256": "c6046f78f997ec39e90d884dfc9685245e75fd2f722a6ed98c8748b6adeb63e1"
       }
     ],
+    "139-ligne-de-vue": [
+      {
+        "binary_fingerprint": "8866a048250d73fe733dd81df402d6f5bdc42e9b604935dbb0aa6744093fb63b",
+        "binary_version": 572,
+        "branch": "139-ligne-de-vue",
+        "channel": "139-ligne-de-vue",
+        "content_version": 302,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-302/manifest.json",
+        "released_at": "2026-12-19T14:18:42+00:00",
+        "tag": "jsn-139-ligne-de-vue-302",
+        "version_name": "0.4.8-b5",
+        "web_sha256": "b5c29fe99a9c2eb1bfd1fd777f333884b726d163462464f734002ec4467099da"
+      }
+    ],
     "launcher-902a9e4f3ac2": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -62,20 +76,6 @@
         "tag": "jsn-launcher-902a9e4f3ac2-293",
         "version_name": "0.4.7-b1",
         "web_sha256": "afa30d9df5c02ea660c2fc80458d835e98900cca812073ae5e0addea0fa22de3"
-      }
-    ],
-    "139-ligne-de-vue": [
-      {
-        "binary_fingerprint": "01f6a79cb0d739b83878e9f6ccd7c9bde03b6b1010acda82a11b04285c38e9b3",
-        "binary_version": 510,
-        "branch": "139-ligne-de-vue",
-        "channel": "139-ligne-de-vue",
-        "content_version": 261,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-261/manifest.json",
-        "released_at": "2026-12-17T14:38:30+00:00",
-        "tag": "jsn-139-ligne-de-vue-261",
-        "version_name": "0.3.29-b4",
-        "web_sha256": "fc0a1df3276e6a762e49a3a39bf50778d333f2fb523e6196ba89c39e0a4e7478"
       }
     ],
     "claude/project-thread-wl05d1": [
