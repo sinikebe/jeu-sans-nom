@@ -5,13 +5,13 @@
       "cycle": 249,
       "previous": [],
       "target": {
-        "build": 302,
+        "build": 322,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-302/serveur.tar.gz",
-        "released_at": "2026-12-19T14:18:42+00:00",
-        "sha256": "bc4d2bc6a1ee722a75af8e11210a7c64600936ea4f9988dac1e06cf3e8c31c71",
-        "size": 102993
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-139-ligne-de-vue-322/serveur.tar.gz",
+        "released_at": "2026-12-19T17:23:51+00:00",
+        "sha256": "9c2395dbfd7de0eafb7b147e4e8576d3b551e1fb9a838ad87f25974131926cf7",
+        "size": 102994
       }
     },
     "176-bubble": {
