@@ -118,45 +118,19 @@
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
     ],
-    "198-audio-vigie-v2": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "198-audio-vigie-v2",
-        "channel": "198-audio-vigie-v2",
-        "content_version": 359,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-359/manifest.json",
-        "released_at": "2026-12-19T22:20:58+00:00",
-        "tag": "jsn-198-audio-vigie-v2-359",
-        "version_name": "0.4.13-b3",
-        "web_sha256": "05bffa04b57f6ab4a175644449bb29eb18ffe73994e7e3ae31f084ab246b557b"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "198-audio-vigie-v2",
-        "channel": "198-audio-vigie-v2",
-        "content_version": 358,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-358/manifest.json",
-        "released_at": "2026-12-19T22:18:49+00:00",
-        "tag": "jsn-198-audio-vigie-v2-358",
-        "version_name": "0.4.13-b2",
-        "web_sha256": "b867067adaa3447801b27bda71a31aff300b322cde6a9b991f33464abc0ad379"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "198-audio-vigie-v2",
-        "channel": "198-audio-vigie-v2",
-        "content_version": 357,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-357/manifest.json",
-        "released_at": "2026-12-19T22:16:45+00:00",
-        "tag": "jsn-198-audio-vigie-v2-357",
-        "version_name": "0.4.13-b1",
-        "web_sha256": "e7d6bc2dd2810fd493b60bca786dfeabf91f3945d7a6bf72d170e2e70a868712"
-      }
-    ],
     "189-turbo-locomotive": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "189-turbo-locomotive",
+        "channel": "189-turbo-locomotive",
+        "content_version": 361,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-361/manifest.json",
+        "released_at": "2026-12-19T22:41:46+00:00",
+        "tag": "jsn-189-turbo-locomotive-361",
+        "version_name": "0.4.13-b6",
+        "web_sha256": "db6b82f6949456b16dc1cc7a80e171cb20c02ccf3f07703ece746bfeb281c992"
+      },
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
         "binary_version": 616,
@@ -204,6 +178,44 @@
         "tag": "jsn-189-turbo-locomotive-341",
         "version_name": "0.4.12-b1",
         "web_sha256": "5d6c51a268a2d912f330fc6afa94db54af1fcbaf3f3f23ef23b444b236e0b249"
+      }
+    ],
+    "198-audio-vigie-v2": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "198-audio-vigie-v2",
+        "channel": "198-audio-vigie-v2",
+        "content_version": 359,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-359/manifest.json",
+        "released_at": "2026-12-19T22:20:58+00:00",
+        "tag": "jsn-198-audio-vigie-v2-359",
+        "version_name": "0.4.13-b3",
+        "web_sha256": "05bffa04b57f6ab4a175644449bb29eb18ffe73994e7e3ae31f084ab246b557b"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "198-audio-vigie-v2",
+        "channel": "198-audio-vigie-v2",
+        "content_version": 358,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-358/manifest.json",
+        "released_at": "2026-12-19T22:18:49+00:00",
+        "tag": "jsn-198-audio-vigie-v2-358",
+        "version_name": "0.4.13-b2",
+        "web_sha256": "b867067adaa3447801b27bda71a31aff300b322cde6a9b991f33464abc0ad379"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "198-audio-vigie-v2",
+        "channel": "198-audio-vigie-v2",
+        "content_version": 357,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-198-audio-vigie-v2-357/manifest.json",
+        "released_at": "2026-12-19T22:16:45+00:00",
+        "tag": "jsn-198-audio-vigie-v2-357",
+        "version_name": "0.4.13-b1",
+        "web_sha256": "e7d6bc2dd2810fd493b60bca786dfeabf91f3945d7a6bf72d170e2e70a868712"
       }
     ],
     "192-champi-invocateur": [
