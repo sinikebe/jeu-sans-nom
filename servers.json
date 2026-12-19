@@ -5,13 +5,13 @@
       "cycle": 327,
       "previous": [],
       "target": {
-        "build": 335,
+        "build": 336,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-183-soleil-335/serveur.tar.gz",
-        "released_at": "2026-12-19T19:14:27+00:00",
-        "sha256": "6a8d6e65c9b74700fb31c03e958f011d7386db064bc889ed7a159e24ae9cad34",
-        "size": 102989
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-183-soleil-336/serveur.tar.gz",
+        "released_at": "2026-12-19T19:16:26+00:00",
+        "sha256": "2990a1266b35fd73d5efab5d7539c39db3fae911798081f3c1eb52cbae853d79",
+        "size": 102988
       }
     },
     "dev": {
