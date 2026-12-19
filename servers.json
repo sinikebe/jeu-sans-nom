@@ -28,6 +28,20 @@
         "size": 102998
       }
     },
+    "192-champi-invocateur": {
+      "branch": "192-champi-invocateur",
+      "cycle": 345,
+      "previous": [],
+      "target": {
+        "build": 345,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-345/serveur.tar.gz",
+        "released_at": "2026-12-19T20:53:56+00:00",
+        "sha256": "87c7db29958b71fe975ff409305f8326d9b8fad0f03c48b959fb3002fbccf858",
+        "size": 102999
+      }
+    },
     "193-jackpot-revolver": {
       "branch": "193-jackpot-revolver",
       "cycle": 344,

@@ -50,6 +50,20 @@
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
     ],
+    "192-champi-invocateur": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "192-champi-invocateur",
+        "channel": "192-champi-invocateur",
+        "content_version": 345,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-345/manifest.json",
+        "released_at": "2026-12-19T20:53:56+00:00",
+        "tag": "jsn-192-champi-invocateur-345",
+        "version_name": "0.4.12-b1",
+        "web_sha256": "2984b2271b2e7416c98439e1b869bbe8e6f159d055577d73648b528a239c86e5"
+      }
+    ],
     "190-zone-affrontement": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -145,6 +159,7 @@
   "titles": {
     "189-turbo-locomotive": "Turbo locomotive",
     "190-zone-affrontement": "Zone affrontement",
+    "192-champi-invocateur": "Champi invocateur",
     "193-jackpot-revolver": "Jackpot revolver"
   }
 }
