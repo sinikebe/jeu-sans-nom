@@ -19,13 +19,13 @@
       "cycle": 339,
       "previous": [],
       "target": {
-        "build": 347,
+        "build": 348,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-347/serveur.tar.gz",
-        "released_at": "2026-12-19T20:56:12+00:00",
-        "sha256": "6c2af8e554cdaa2e4f97d9e99ba2c2d58a4f7a37af43e8b3b3faf3a9face556b",
-        "size": 102998
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-348/serveur.tar.gz",
+        "released_at": "2026-12-19T20:57:53+00:00",
+        "sha256": "4f216bd12b0adb5e0ba6537dbfaf3c6faf5ca024467cbb8ebb5563cfb5f4e6dd",
+        "size": 102996
       }
     },
     "192-champi-invocateur": {

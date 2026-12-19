@@ -124,6 +124,18 @@
         "binary_version": 616,
         "branch": "190-zone-affrontement",
         "channel": "190-zone-affrontement",
+        "content_version": 348,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-348/manifest.json",
+        "released_at": "2026-12-19T20:57:53+00:00",
+        "tag": "jsn-190-zone-affrontement-348",
+        "version_name": "0.4.12-b8",
+        "web_sha256": "345f726cad32d7cc0cdf73b352f592ca6d95138b3df3be1f8e8ec6834af4c33f"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "190-zone-affrontement",
+        "channel": "190-zone-affrontement",
         "content_version": 347,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-347/manifest.json",
         "released_at": "2026-12-19T20:56:12+00:00",
