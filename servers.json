@@ -1,5 +1,19 @@
 {
   "channels": {
+    "189-turbo-locomotive": {
+      "branch": "189-turbo-locomotive",
+      "cycle": 341,
+      "previous": [],
+      "target": {
+        "build": 341,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-341/serveur.tar.gz",
+        "released_at": "2026-12-19T20:07:14+00:00",
+        "sha256": "4d2b34c02be44b296c05b7462dd4dec36068daf0e6962968b50e0c2571656484",
+        "size": 102999
+      }
+    },
     "190-zone-affrontement": {
       "branch": "190-zone-affrontement",
       "cycle": 339,
