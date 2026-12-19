@@ -1,19 +1,5 @@
 {
   "channels": {
-    "183-soleil": {
-      "branch": "183-soleil",
-      "cycle": 327,
-      "previous": [],
-      "target": {
-        "build": 336,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-183-soleil-336/serveur.tar.gz",
-        "released_at": "2026-12-19T19:16:26+00:00",
-        "sha256": "2990a1266b35fd73d5efab5d7539c39db3fae911798081f3c1eb52cbae853d79",
-        "size": 102988
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 292,
@@ -54,6 +40,11 @@
     }
   },
   "pending": {
+    "183-soleil": {
+      "branch": "183-soleil",
+      "cycle": 327,
+      "last": 336
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
