@@ -126,80 +126,6 @@
         "web_sha256": "2984b2271b2e7416c98439e1b869bbe8e6f159d055577d73648b528a239c86e5"
       }
     ],
-    "190-zone-affrontement": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "190-zone-affrontement",
-        "channel": "190-zone-affrontement",
-        "content_version": 348,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-348/manifest.json",
-        "released_at": "2026-12-19T20:57:53+00:00",
-        "tag": "jsn-190-zone-affrontement-348",
-        "version_name": "0.4.12-b8",
-        "web_sha256": "345f726cad32d7cc0cdf73b352f592ca6d95138b3df3be1f8e8ec6834af4c33f"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "190-zone-affrontement",
-        "channel": "190-zone-affrontement",
-        "content_version": 347,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-347/manifest.json",
-        "released_at": "2026-12-19T20:56:12+00:00",
-        "tag": "jsn-190-zone-affrontement-347",
-        "version_name": "0.4.12-b7",
-        "web_sha256": "0d56c96528a9af2efce2bed381cfadf9b507ce38171b234b66c62d33442ce911"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "190-zone-affrontement",
-        "channel": "190-zone-affrontement",
-        "content_version": 346,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-346/manifest.json",
-        "released_at": "2026-12-19T20:53:01+00:00",
-        "tag": "jsn-190-zone-affrontement-346",
-        "version_name": "0.4.12-b6",
-        "web_sha256": "11513f17b6f46518ee7848dd6486a5ead74cae35d6da4c7821c8d15af515a469"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "190-zone-affrontement",
-        "channel": "190-zone-affrontement",
-        "content_version": 343,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-343/manifest.json",
-        "released_at": "2026-12-19T20:42:29+00:00",
-        "tag": "jsn-190-zone-affrontement-343",
-        "version_name": "0.4.12-b3",
-        "web_sha256": "09c9299e7f653395aa5b9688ab88fc0955b8c85d82d7aa4b209cdfb0a85b3bb9"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "190-zone-affrontement",
-        "channel": "190-zone-affrontement",
-        "content_version": 340,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-340/manifest.json",
-        "released_at": "2026-12-19T20:05:20+00:00",
-        "tag": "jsn-190-zone-affrontement-340",
-        "version_name": "0.4.12-b2",
-        "web_sha256": "dfa00d2f22b9f7d47df7e4676efd4d8196a9817a45c0fe70a2cbb2c4f0ef52fa"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "190-zone-affrontement",
-        "channel": "190-zone-affrontement",
-        "content_version": 339,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-339/manifest.json",
-        "released_at": "2026-12-19T20:01:21+00:00",
-        "tag": "jsn-190-zone-affrontement-339",
-        "version_name": "0.4.12-b1",
-        "web_sha256": "e357dbea0db0ab4f37fba14e8a558e1f55ca06117984bcc576244aeb57e75704"
-      }
-    ],
     "193-jackpot-revolver": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -218,7 +144,6 @@
   "schema": 1,
   "titles": {
     "189-turbo-locomotive": "Turbo locomotive",
-    "190-zone-affrontement": "Zone affrontement",
     "192-champi-invocateur": "Champi invocateur",
     "193-jackpot-revolver": "Jackpot revolver"
   }

@@ -14,20 +14,6 @@
         "size": 102999
       }
     },
-    "190-zone-affrontement": {
-      "branch": "190-zone-affrontement",
-      "cycle": 339,
-      "previous": [],
-      "target": {
-        "build": 348,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-348/serveur.tar.gz",
-        "released_at": "2026-12-19T20:57:53+00:00",
-        "sha256": "4f216bd12b0adb5e0ba6537dbfaf3c6faf5ca024467cbb8ebb5563cfb5f4e6dd",
-        "size": 102996
-      }
-    },
     "192-champi-invocateur": {
       "branch": "192-champi-invocateur",
       "cycle": 345,
@@ -96,6 +82,11 @@
     }
   },
   "pending": {
+    "190-zone-affrontement": {
+      "branch": "190-zone-affrontement",
+      "cycle": 339,
+      "last": 348
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
