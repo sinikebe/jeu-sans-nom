@@ -50,21 +50,19 @@
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
     ],
-    "193-jackpot-revolver": [
+    "190-zone-affrontement": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
         "binary_version": 616,
-        "branch": "193-jackpot-revolver",
-        "channel": "193-jackpot-revolver",
-        "content_version": 344,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-344/manifest.json",
-        "released_at": "2026-12-19T20:50:20+00:00",
-        "tag": "jsn-193-jackpot-revolver-344",
-        "version_name": "0.4.12-b1",
-        "web_sha256": "31613e487fcdb1373355c22370056856fe81478af5c347da33464dc2b395a2e9"
-      }
-    ],
-    "190-zone-affrontement": [
+        "branch": "190-zone-affrontement",
+        "channel": "190-zone-affrontement",
+        "content_version": 346,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-190-zone-affrontement-346/manifest.json",
+        "released_at": "2026-12-19T20:53:01+00:00",
+        "tag": "jsn-190-zone-affrontement-346",
+        "version_name": "0.4.12-b6",
+        "web_sha256": "11513f17b6f46518ee7848dd6486a5ead74cae35d6da4c7821c8d15af515a469"
+      },
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
         "binary_version": 616,
@@ -100,6 +98,20 @@
         "tag": "jsn-190-zone-affrontement-339",
         "version_name": "0.4.12-b1",
         "web_sha256": "e357dbea0db0ab4f37fba14e8a558e1f55ca06117984bcc576244aeb57e75704"
+      }
+    ],
+    "193-jackpot-revolver": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "193-jackpot-revolver",
+        "channel": "193-jackpot-revolver",
+        "content_version": 344,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-344/manifest.json",
+        "released_at": "2026-12-19T20:50:20+00:00",
+        "tag": "jsn-193-jackpot-revolver-344",
+        "version_name": "0.4.12-b1",
+        "web_sha256": "31613e487fcdb1373355c22370056856fe81478af5c347da33464dc2b395a2e9"
       }
     ],
     "189-turbo-locomotive": [
