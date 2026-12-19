@@ -44,6 +44,18 @@
         "binary_version": 572,
         "branch": "163-supprimer-mode-individuel",
         "channel": "163-supprimer-mode-individuel",
+        "content_version": 300,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-163-supprimer-mode-individuel-300/manifest.json",
+        "released_at": "2026-12-19T12:46:45+00:00",
+        "tag": "jsn-163-supprimer-mode-individuel-300",
+        "version_name": "0.4.7-b2",
+        "web_sha256": "2807633032c53d7b8d87cfafe2dcd602c9ccd5b267347b9ce2d515ee1100c31e"
+      },
+      {
+        "binary_fingerprint": "8866a048250d73fe733dd81df402d6f5bdc42e9b604935dbb0aa6744093fb63b",
+        "binary_version": 572,
+        "branch": "163-supprimer-mode-individuel",
+        "channel": "163-supprimer-mode-individuel",
         "content_version": 297,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-163-supprimer-mode-individuel-297/manifest.json",
         "released_at": "2026-12-19T12:40:18+00:00",
