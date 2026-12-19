@@ -67,13 +67,7 @@
       }
     }
   },
-  "pending": {
-    "114-meteorite-roulade-invite": {
-      "branch": "114-meteorite-roulade-invite",
-      "cycle": 287,
-      "last": 287
-    }
-  },
+  "pending": {},
   "retired": {
     "101-mise-a-jour-apk": [
       244
@@ -95,6 +89,9 @@
     ],
     "113-retraduire-dock-salon": [
       216
+    ],
+    "114-meteorite-roulade-invite": [
+      287
     ],
     "121-rejoindre-version-salon": [
       213
@@ -195,6 +192,7 @@
     "108-details-reseau": 202,
     "111-outils-et-pause-entrainement": 210,
     "113-retraduire-dock-salon": 219,
+    "114-meteorite-roulade-invite": 287,
     "121-rejoindre-version-salon": 215,
     "132-salon-lateral": 241,
     "134-android-arm64": 254,
