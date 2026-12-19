@@ -19,13 +19,13 @@
       "cycle": 310,
       "previous": [],
       "target": {
-        "build": 314,
+        "build": 315,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-314/serveur.tar.gz",
-        "released_at": "2026-12-19T15:03:32+00:00",
-        "sha256": "e42553c75b1dbdb7356ca363040df9a90bdc8538ac16d4b87b09646b255f610c",
-        "size": 102986
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-176-bubble-315/serveur.tar.gz",
+        "released_at": "2026-12-19T15:44:18+00:00",
+        "sha256": "be2f7d25d7845b386410448fbce6136ede84503d68499a70134a12d8799d0b6d",
+        "size": 102987
       }
     },
     "dev": {
