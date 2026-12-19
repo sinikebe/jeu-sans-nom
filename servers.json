@@ -40,11 +40,6 @@
     }
   },
   "pending": {
-    "183-soleil": {
-      "branch": "183-soleil",
-      "cycle": 327,
-      "last": 336
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -111,6 +106,9 @@
     ],
     "176-bubble": [
       310
+    ],
+    "183-soleil": [
+      327
     ],
     "48-retrait-instances": [
       103
@@ -208,6 +206,7 @@
     "173-issues-attente-release": 298,
     "176-bubble": 320,
     "178-synchro-lanceur-sans-execution": 305,
+    "183-soleil": 336,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
