@@ -14,6 +14,20 @@
         "web_sha256": "07d54ce95af448a0e9fd13cb872e444e83975db939ab4aec4e7a2336158e1060"
       }
     ],
+    "232-ecran-selection-personnage": [
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "232-ecran-selection-personnage",
+        "channel": "232-ecran-selection-personnage",
+        "content_version": 396,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-396/manifest.json",
+        "released_at": "2026-12-20T11:15:18+00:00",
+        "tag": "jsn-232-ecran-selection-personnage-396",
+        "version_name": "0.4.18-b1",
+        "web_sha256": "fa795786c92e11703eca139a3ccbf4789207aec5e0d2080000c309735f5898c9"
+      }
+    ],
     "189-turbo-locomotive": [
       {
         "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
@@ -43,6 +57,7 @@
   },
   "schema": 1,
   "titles": {
-    "189-turbo-locomotive": "Turbo locomotive"
+    "189-turbo-locomotive": "Turbo locomotive",
+    "232-ecran-selection-personnage": "Ecran selection personnage"
   }
 }
