@@ -19,12 +19,12 @@
       "cycle": 345,
       "previous": [],
       "target": {
-        "build": 354,
+        "build": 368,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-354/serveur.tar.gz",
-        "released_at": "2026-12-19T22:08:07+00:00",
-        "sha256": "da4cc7a3fc14ded9b0c9dc39ac4b76b03b4c5adc5361c40ec31404bc0f275eaf",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-368/serveur.tar.gz",
+        "released_at": "2026-12-20T03:54:51+00:00",
+        "sha256": "c1286953a9acac421af05b1fe47bcf49b72e3be848e2d359d5d50f680f6d09fa",
         "size": 103000
       }
     },
