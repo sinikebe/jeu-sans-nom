@@ -56,6 +56,20 @@
         "size": 102996
       }
     },
+    "200-prototypes-19-champions": {
+      "branch": "200-prototypes-19-champions",
+      "cycle": 363,
+      "previous": [],
+      "target": {
+        "build": 363,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-363/serveur.tar.gz",
+        "released_at": "2026-12-20T00:10:17+00:00",
+        "sha256": "9fedc49a3890597e8a08155a53c43c0cfbef5e345abf86bdeea85ed69e0b64ee",
+        "size": 103004
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 308,
