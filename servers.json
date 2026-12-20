@@ -5,13 +5,13 @@
       "cycle": 341,
       "previous": [],
       "target": {
-        "build": 375,
+        "build": 379,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-375/serveur.tar.gz",
-        "released_at": "2026-12-20T04:36:26+00:00",
-        "sha256": "85df30e272d0b5d36dd5c77a1c80884b95a52d83a52d5791f2bbc2ce3746640b",
-        "size": 103001
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-379/serveur.tar.gz",
+        "released_at": "2026-12-20T04:46:56+00:00",
+        "sha256": "578c6af47cc63dbd7c612be397dc3f2b7657457fc0f59c39d77326800ecfb920",
+        "size": 102999
       }
     },
     "198-audio-vigie-v2": {
