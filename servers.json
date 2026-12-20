@@ -96,11 +96,6 @@
     }
   },
   "pending": {
-    "192-champi-invocateur": {
-      "branch": "192-champi-invocateur",
-      "cycle": 345,
-      "last": 376
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -173,6 +168,9 @@
     ],
     "190-zone-affrontement": [
       339
+    ],
+    "192-champi-invocateur": [
+      345
     ],
     "193-jackpot-revolver": [
       344
@@ -275,6 +273,7 @@
     "178-synchro-lanceur-sans-execution": 305,
     "183-soleil": 336,
     "190-zone-affrontement": 348,
+    "192-champi-invocateur": 376,
     "193-jackpot-revolver": 371,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
