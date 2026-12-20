@@ -19,13 +19,13 @@
       "cycle": 363,
       "previous": [],
       "target": {
-        "build": 365,
+        "build": 386,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-365/serveur.tar.gz",
-        "released_at": "2026-12-20T00:24:34+00:00",
-        "sha256": "e9dba349fb422bd5532ca4980240f961a0143b9b00a9d36c4100c3d0eaa26adc",
-        "size": 103004
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-386/serveur.tar.gz",
+        "released_at": "2026-12-20T10:09:18+00:00",
+        "sha256": "c6675491206afe419065953a7265ac69d408a50453969979e1769d7f1cc96979",
+        "size": 103005
       }
     },
     "220-controles-tactiles-android": {
