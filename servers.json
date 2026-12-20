@@ -14,20 +14,6 @@
         "size": 103001
       }
     },
-    "192-champi-invocateur": {
-      "branch": "192-champi-invocateur",
-      "cycle": 345,
-      "previous": [],
-      "target": {
-        "build": 376,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-192-champi-invocateur-376/serveur.tar.gz",
-        "released_at": "2026-12-20T04:37:15+00:00",
-        "sha256": "5fe7b425c5e5e7325b29f3fcb5fd5a0705e8269953181a1e49109e4f4fa182f1",
-        "size": 103001
-      }
-    },
     "198-audio-vigie-v2": {
       "branch": "198-audio-vigie-v2",
       "cycle": 357,
@@ -110,6 +96,11 @@
     }
   },
   "pending": {
+    "192-champi-invocateur": {
+      "branch": "192-champi-invocateur",
+      "cycle": 345,
+      "last": 376
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
