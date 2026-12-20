@@ -14,20 +14,6 @@
         "size": 103001
       }
     },
-    "232-ecran-selection-personnage": {
-      "branch": "232-ecran-selection-personnage",
-      "cycle": 396,
-      "previous": [],
-      "target": {
-        "build": 414,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-414/serveur.tar.gz",
-        "released_at": "2026-12-20T15:01:09+00:00",
-        "sha256": "3532baf5f7a233b4f0457f8c2cb4815d753712f11badaf2b50e3c5a475df353c",
-        "size": 103003
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 373,
@@ -68,6 +54,11 @@
     }
   },
   "pending": {
+    "232-ecran-selection-personnage": {
+      "branch": "232-ecran-selection-personnage",
+      "cycle": 396,
+      "last": 414
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
