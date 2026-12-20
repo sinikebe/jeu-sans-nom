@@ -124,6 +124,18 @@
         "binary_version": 786,
         "branch": "189-turbo-locomotive",
         "channel": "189-turbo-locomotive",
+        "content_version": 417,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-417/manifest.json",
+        "released_at": "2026-12-20T15:50:51+00:00",
+        "tag": "jsn-189-turbo-locomotive-417",
+        "version_name": "0.4.19-b33",
+        "web_sha256": "43c55b2f828ee8cf1cf013533ba1c7e5aa4450dea8f836204d8a92b356595026"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "189-turbo-locomotive",
+        "channel": "189-turbo-locomotive",
         "content_version": 416,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-416/manifest.json",
         "released_at": "2026-12-20T15:47:26+00:00",
