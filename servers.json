@@ -19,13 +19,13 @@
       "cycle": 366,
       "previous": [],
       "target": {
-        "build": 389,
+        "build": 392,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-389/serveur.tar.gz",
-        "released_at": "2026-12-20T10:16:14+00:00",
-        "sha256": "2254790daf1be30bec2ecc358e02cc8e7c0852cbb282e39bd8a6f955f9e4917c",
-        "size": 103004
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-392/serveur.tar.gz",
+        "released_at": "2026-12-20T10:33:08+00:00",
+        "sha256": "b4b5eb1986e84280be7ad89f37b4d2069b9507a2384abf40c0b5af61dffb0c85",
+        "size": 103002
       }
     },
     "dev": {
