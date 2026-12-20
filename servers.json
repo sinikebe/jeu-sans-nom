@@ -68,11 +68,6 @@
     }
   },
   "pending": {
-    "200-prototypes-19-champions": {
-      "branch": "200-prototypes-19-champions",
-      "cycle": 363,
-      "last": 386
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -154,6 +149,9 @@
     ],
     "198-audio-vigie-v2": [
       357
+    ],
+    "200-prototypes-19-champions": [
+      363
     ],
     "224-avertissements-menu-accueil": [
       384
@@ -259,6 +257,7 @@
     "192-champi-invocateur": 376,
     "193-jackpot-revolver": 371,
     "198-audio-vigie-v2": 383,
+    "200-prototypes-19-champions": 386,
     "224-avertissements-menu-accueil": 388,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
