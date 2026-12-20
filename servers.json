@@ -19,12 +19,12 @@
       "cycle": 396,
       "previous": [],
       "target": {
-        "build": 405,
+        "build": 406,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-405/serveur.tar.gz",
-        "released_at": "2026-12-20T13:48:34+00:00",
-        "sha256": "1a7bd060a73969ea396d3872ba5144c2b4b9655aafab3d374d3073ae1a818ea6",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-406/serveur.tar.gz",
+        "released_at": "2026-12-20T13:51:35+00:00",
+        "sha256": "f0a3a98c4d575218cfd78e1b9aa9122bcad90c9858026435c595f9bc42948626",
         "size": 103003
       }
     },
