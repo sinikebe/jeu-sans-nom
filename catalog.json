@@ -118,6 +118,32 @@
         "web_sha256": "646cac3756c1f0b0067ef9c4d61f008eaf9aa7264247b8ccfbbbb6f007c380ad"
       }
     ],
+    "224-avertissements-menu-accueil": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 774,
+        "branch": "224-avertissements-menu-accueil",
+        "channel": "224-avertissements-menu-accueil",
+        "content_version": 387,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-224-avertissements-menu-accueil-387/manifest.json",
+        "released_at": "2026-12-20T10:13:14+00:00",
+        "tag": "jsn-224-avertissements-menu-accueil-387",
+        "version_name": "0.4.16-b2",
+        "web_sha256": "0ed07ad639e5246bc5faf2dd80730b4a7e2f71156731b6467691f76f0892aace"
+      },
+      {
+        "binary_fingerprint": "2028e2f83856821e576f19161a3da309c0cbe3ecf8abd2afe9c121677edc70b3",
+        "binary_version": 768,
+        "branch": "224-avertissements-menu-accueil",
+        "channel": "224-avertissements-menu-accueil",
+        "content_version": 384,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-224-avertissements-menu-accueil-384/manifest.json",
+        "released_at": "2026-12-20T09:54:25+00:00",
+        "tag": "jsn-224-avertissements-menu-accueil-384",
+        "version_name": "0.4.15-b1",
+        "web_sha256": "ff9c332bcec3accfb4ed099ab3cb2e252510cced8f86747581dfa660cf2f6082"
+      }
+    ],
     "200-prototypes-19-champions": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -166,20 +192,6 @@
         "tag": "jsn-200-prototypes-19-champions-363",
         "version_name": "0.4.13-b1",
         "web_sha256": "78fb9b8aafd5c4509b3d554c5d4666735acae9e9acc4397aca4571a8cc0a104b"
-      }
-    ],
-    "224-avertissements-menu-accueil": [
-      {
-        "binary_fingerprint": "2028e2f83856821e576f19161a3da309c0cbe3ecf8abd2afe9c121677edc70b3",
-        "binary_version": 768,
-        "branch": "224-avertissements-menu-accueil",
-        "channel": "224-avertissements-menu-accueil",
-        "content_version": 384,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-224-avertissements-menu-accueil-384/manifest.json",
-        "released_at": "2026-12-20T09:54:25+00:00",
-        "tag": "jsn-224-avertissements-menu-accueil-384",
-        "version_name": "0.4.15-b1",
-        "web_sha256": "ff9c332bcec3accfb4ed099ab3cb2e252510cced8f86747581dfa660cf2f6082"
       }
     ],
     "220-controles-tactiles-android": [
