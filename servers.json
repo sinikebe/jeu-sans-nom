@@ -14,20 +14,6 @@
         "size": 103001
       }
     },
-    "220-controles-tactiles-android": {
-      "branch": "220-controles-tactiles-android",
-      "cycle": 366,
-      "previous": [],
-      "target": {
-        "build": 392,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-392/serveur.tar.gz",
-        "released_at": "2026-12-20T10:33:08+00:00",
-        "sha256": "b4b5eb1986e84280be7ad89f37b4d2069b9507a2384abf40c0b5af61dffb0c85",
-        "size": 103002
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 351,
@@ -68,6 +54,11 @@
     }
   },
   "pending": {
+    "220-controles-tactiles-android": {
+      "branch": "220-controles-tactiles-android",
+      "cycle": 366,
+      "last": 392
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
