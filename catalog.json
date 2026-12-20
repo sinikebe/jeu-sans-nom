@@ -124,6 +124,18 @@
         "binary_version": 616,
         "branch": "200-prototypes-19-champions",
         "channel": "200-prototypes-19-champions",
+        "content_version": 365,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-365/manifest.json",
+        "released_at": "2026-12-20T00:24:34+00:00",
+        "tag": "jsn-200-prototypes-19-champions-365",
+        "version_name": "0.4.13-b3",
+        "web_sha256": "5382b97a7c7afcd78d3df4b1fc1bf03ab646c4d2d3a6c3e57b9d5ba5f1238132"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "200-prototypes-19-champions",
+        "channel": "200-prototypes-19-champions",
         "content_version": 364,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-364/manifest.json",
         "released_at": "2026-12-20T00:20:40+00:00",

@@ -61,12 +61,12 @@
       "cycle": 363,
       "previous": [],
       "target": {
-        "build": 364,
+        "build": 365,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-364/serveur.tar.gz",
-        "released_at": "2026-12-20T00:20:40+00:00",
-        "sha256": "0baab031f4bc063a8b12893ef9182e4ebd8f50d4cf5b54c9b88d36daf7832f30",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-365/serveur.tar.gz",
+        "released_at": "2026-12-20T00:24:34+00:00",
+        "sha256": "e9dba349fb422bd5532ca4980240f961a0143b9b00a9d36c4100c3d0eaa26adc",
         "size": 103004
       }
     },
