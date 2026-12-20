@@ -62,6 +62,32 @@
         "web_sha256": "646cac3756c1f0b0067ef9c4d61f008eaf9aa7264247b8ccfbbbb6f007c380ad"
       }
     ],
+    "220-controles-tactiles-android": [
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 762,
+        "branch": "220-controles-tactiles-android",
+        "channel": "220-controles-tactiles-android",
+        "content_version": 389,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-389/manifest.json",
+        "released_at": "2026-12-20T10:16:14+00:00",
+        "tag": "jsn-220-controles-tactiles-android-389",
+        "version_name": "0.4.16-b7",
+        "web_sha256": "dd8142c2711d2532698e1238457b1371bd0d172834947019b6399fba9938a9ab"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 762,
+        "branch": "220-controles-tactiles-android",
+        "channel": "220-controles-tactiles-android",
+        "content_version": 381,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-381/manifest.json",
+        "released_at": "2026-12-20T09:42:11+00:00",
+        "tag": "jsn-220-controles-tactiles-android-381",
+        "version_name": "0.4.15-b6",
+        "web_sha256": "fa764ceb485d4634d203838263ca0792906a5f6ca78654545912c31e6aa534c5"
+      }
+    ],
     "200-prototypes-19-champions": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -110,20 +136,6 @@
         "tag": "jsn-200-prototypes-19-champions-363",
         "version_name": "0.4.13-b1",
         "web_sha256": "78fb9b8aafd5c4509b3d554c5d4666735acae9e9acc4397aca4571a8cc0a104b"
-      }
-    ],
-    "220-controles-tactiles-android": [
-      {
-        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
-        "binary_version": 762,
-        "branch": "220-controles-tactiles-android",
-        "channel": "220-controles-tactiles-android",
-        "content_version": 381,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-381/manifest.json",
-        "released_at": "2026-12-20T09:42:11+00:00",
-        "tag": "jsn-220-controles-tactiles-android-381",
-        "version_name": "0.4.15-b6",
-        "web_sha256": "fa764ceb485d4634d203838263ca0792906a5f6ca78654545912c31e6aa534c5"
       }
     ],
     "189-turbo-locomotive": [
