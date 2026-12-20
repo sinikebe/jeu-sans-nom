@@ -62,6 +62,20 @@
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
     ],
+    "220-controles-tactiles-android": [
+      {
+        "binary_fingerprint": "3d3262e6b1c54f3efc62c68377f89147c8446659707e2303782fd60cb0842c3e",
+        "binary_version": 732,
+        "branch": "220-controles-tactiles-android",
+        "channel": "220-controles-tactiles-android",
+        "content_version": 366,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-366/manifest.json",
+        "released_at": "2026-12-20T00:27:51+00:00",
+        "tag": "jsn-220-controles-tactiles-android-366",
+        "version_name": "0.4.13-b1",
+        "web_sha256": "c5c36cc4318eb123a4f126c39c3118d42b38d28cd92e6d328d8bb909150a1c9d"
+      }
+    ],
     "200-prototypes-19-champions": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -271,6 +285,7 @@
     "192-champi-invocateur": "Champi invocateur",
     "193-jackpot-revolver": "Jackpot revolver",
     "198-audio-vigie-v2": "Audio vigie v2",
-    "200-prototypes-19-champions": "Prototypes 19 champions"
+    "200-prototypes-19-champions": "Prototypes 19 champions",
+    "220-controles-tactiles-android": "Controles tactiles android"
   }
 }
