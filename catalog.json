@@ -118,69 +118,19 @@
         "web_sha256": "105bc674bbdb92fff3dc1ffdd44f64fef53da2fe6c641b8dfbfde40ebe2e8df8"
       }
     ],
-    "232-ecran-selection-personnage": [
-      {
-        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
-        "binary_version": 786,
-        "branch": "232-ecran-selection-personnage",
-        "channel": "232-ecran-selection-personnage",
-        "content_version": 406,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-406/manifest.json",
-        "released_at": "2026-12-20T13:51:35+00:00",
-        "tag": "jsn-232-ecran-selection-personnage-406",
-        "version_name": "0.4.18-b5",
-        "web_sha256": "1585f2cb54cc6144d099f8b41050ddb8c458950be99c90e13d129de21f016032"
-      },
-      {
-        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
-        "binary_version": 786,
-        "branch": "232-ecran-selection-personnage",
-        "channel": "232-ecran-selection-personnage",
-        "content_version": 405,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-405/manifest.json",
-        "released_at": "2026-12-20T13:48:34+00:00",
-        "tag": "jsn-232-ecran-selection-personnage-405",
-        "version_name": "0.4.18-b4",
-        "web_sha256": "5712c76d1eb661d6c3ceab2da4fc993f3f75aa54db2308f2015bd39e7cce0f33"
-      },
-      {
-        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
-        "binary_version": 786,
-        "branch": "232-ecran-selection-personnage",
-        "channel": "232-ecran-selection-personnage",
-        "content_version": 404,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-404/manifest.json",
-        "released_at": "2026-12-20T13:39:57+00:00",
-        "tag": "jsn-232-ecran-selection-personnage-404",
-        "version_name": "0.4.18-b3",
-        "web_sha256": "bdb8d92d0a7e91faff89e4847c321a19f95d0cf637ce0b1334ba2b41a782575f"
-      },
-      {
-        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
-        "binary_version": 786,
-        "branch": "232-ecran-selection-personnage",
-        "channel": "232-ecran-selection-personnage",
-        "content_version": 399,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-399/manifest.json",
-        "released_at": "2026-12-20T11:58:21+00:00",
-        "tag": "jsn-232-ecran-selection-personnage-399",
-        "version_name": "0.4.18-b2",
-        "web_sha256": "5871570da58b5d6f2a3e08dde7ef7ad9496d5ce5e5c4d874e959ff86c79db37f"
-      },
-      {
-        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
-        "binary_version": 786,
-        "branch": "232-ecran-selection-personnage",
-        "channel": "232-ecran-selection-personnage",
-        "content_version": 396,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-396/manifest.json",
-        "released_at": "2026-12-20T11:15:18+00:00",
-        "tag": "jsn-232-ecran-selection-personnage-396",
-        "version_name": "0.4.18-b1",
-        "web_sha256": "fa795786c92e11703eca139a3ccbf4789207aec5e0d2080000c309735f5898c9"
-      }
-    ],
     "189-turbo-locomotive": [
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "189-turbo-locomotive",
+        "channel": "189-turbo-locomotive",
+        "content_version": 407,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-407/manifest.json",
+        "released_at": "2026-12-20T14:09:22+00:00",
+        "tag": "jsn-189-turbo-locomotive-407",
+        "version_name": "0.4.18-b23",
+        "web_sha256": "fd79bffa6e9f7ed6d99cceb0d1e126bcddf362337c8e675272e52f0b68fb59d9"
+      },
       {
         "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
         "binary_version": 786,
@@ -372,6 +322,68 @@
         "tag": "jsn-189-turbo-locomotive-341",
         "version_name": "0.4.12-b1",
         "web_sha256": "5d6c51a268a2d912f330fc6afa94db54af1fcbaf3f3f23ef23b444b236e0b249"
+      }
+    ],
+    "232-ecran-selection-personnage": [
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "232-ecran-selection-personnage",
+        "channel": "232-ecran-selection-personnage",
+        "content_version": 406,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-406/manifest.json",
+        "released_at": "2026-12-20T13:51:35+00:00",
+        "tag": "jsn-232-ecran-selection-personnage-406",
+        "version_name": "0.4.18-b5",
+        "web_sha256": "1585f2cb54cc6144d099f8b41050ddb8c458950be99c90e13d129de21f016032"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "232-ecran-selection-personnage",
+        "channel": "232-ecran-selection-personnage",
+        "content_version": 405,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-405/manifest.json",
+        "released_at": "2026-12-20T13:48:34+00:00",
+        "tag": "jsn-232-ecran-selection-personnage-405",
+        "version_name": "0.4.18-b4",
+        "web_sha256": "5712c76d1eb661d6c3ceab2da4fc993f3f75aa54db2308f2015bd39e7cce0f33"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "232-ecran-selection-personnage",
+        "channel": "232-ecran-selection-personnage",
+        "content_version": 404,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-404/manifest.json",
+        "released_at": "2026-12-20T13:39:57+00:00",
+        "tag": "jsn-232-ecran-selection-personnage-404",
+        "version_name": "0.4.18-b3",
+        "web_sha256": "bdb8d92d0a7e91faff89e4847c321a19f95d0cf637ce0b1334ba2b41a782575f"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "232-ecran-selection-personnage",
+        "channel": "232-ecran-selection-personnage",
+        "content_version": 399,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-399/manifest.json",
+        "released_at": "2026-12-20T11:58:21+00:00",
+        "tag": "jsn-232-ecran-selection-personnage-399",
+        "version_name": "0.4.18-b2",
+        "web_sha256": "5871570da58b5d6f2a3e08dde7ef7ad9496d5ce5e5c4d874e959ff86c79db37f"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "232-ecran-selection-personnage",
+        "channel": "232-ecran-selection-personnage",
+        "content_version": 396,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-396/manifest.json",
+        "released_at": "2026-12-20T11:15:18+00:00",
+        "tag": "jsn-232-ecran-selection-personnage-396",
+        "version_name": "0.4.18-b1",
+        "web_sha256": "fa795786c92e11703eca139a3ccbf4789207aec5e0d2080000c309735f5898c9"
       }
     ]
   },
