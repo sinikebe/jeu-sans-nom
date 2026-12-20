@@ -124,6 +124,18 @@
         "binary_version": 786,
         "branch": "232-ecran-selection-personnage",
         "channel": "232-ecran-selection-personnage",
+        "content_version": 410,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-410/manifest.json",
+        "released_at": "2026-12-20T14:39:08+00:00",
+        "tag": "jsn-232-ecran-selection-personnage-410",
+        "version_name": "0.4.18-b7",
+        "web_sha256": "8d90223791b43d8d3d6c3e1f8207d9bc722850c9e1343aa9bbfb681415bde895"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "232-ecran-selection-personnage",
+        "channel": "232-ecran-selection-personnage",
         "content_version": 409,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-232-ecran-selection-personnage-409/manifest.json",
         "released_at": "2026-12-20T14:20:19+00:00",
