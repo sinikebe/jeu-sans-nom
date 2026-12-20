@@ -120,6 +120,18 @@
     ],
     "220-controles-tactiles-android": [
       {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 762,
+        "branch": "220-controles-tactiles-android",
+        "channel": "220-controles-tactiles-android",
+        "content_version": 381,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-220-controles-tactiles-android-381/manifest.json",
+        "released_at": "2026-12-20T09:42:11+00:00",
+        "tag": "jsn-220-controles-tactiles-android-381",
+        "version_name": "0.4.15-b6",
+        "web_sha256": "fa764ceb485d4634d203838263ca0792906a5f6ca78654545912c31e6aa534c5"
+      },
+      {
         "binary_fingerprint": "3d3262e6b1c54f3efc62c68377f89147c8446659707e2303782fd60cb0842c3e",
         "binary_version": 732,
         "branch": "220-controles-tactiles-android",
