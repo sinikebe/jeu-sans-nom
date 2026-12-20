@@ -5,12 +5,12 @@
       "cycle": 341,
       "previous": [],
       "target": {
-        "build": 412,
+        "build": 413,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-412/serveur.tar.gz",
-        "released_at": "2026-12-20T14:50:21+00:00",
-        "sha256": "45cd2b2f075d609dea71ef75bbff4dc518b870dac41dea0764e8b1cb85ed7b8c",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-locomotive-413/serveur.tar.gz",
+        "released_at": "2026-12-20T14:55:31+00:00",
+        "sha256": "8a3c4ce78d4711cd1732bdf871afef41b649304cc92ea9e980f69dda16c5a07a",
         "size": 103001
       }
     },
