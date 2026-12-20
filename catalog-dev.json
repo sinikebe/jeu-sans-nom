@@ -62,6 +62,44 @@
         "web_sha256": "9d7f47d12a6e3577db6266c97a44941a3450898de111fe99a865036dbe0fbed3"
       }
     ],
+    "193-jackpot-revolver": [
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "193-jackpot-revolver",
+        "channel": "193-jackpot-revolver",
+        "content_version": 369,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-369/manifest.json",
+        "released_at": "2026-12-20T04:12:11+00:00",
+        "tag": "jsn-193-jackpot-revolver-369",
+        "version_name": "0.4.13-b3",
+        "web_sha256": "447887c80ecfe8e4afa1b493b120058e64b488fc39a7b32169d020c7a0dc16e1"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "193-jackpot-revolver",
+        "channel": "193-jackpot-revolver",
+        "content_version": 352,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-352/manifest.json",
+        "released_at": "2026-12-19T22:00:17+00:00",
+        "tag": "jsn-193-jackpot-revolver-352",
+        "version_name": "0.4.13-b2",
+        "web_sha256": "8704d69707434830e79c6440279e566094acf63be83e06374d264bf4fd84c12d"
+      },
+      {
+        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
+        "binary_version": 616,
+        "branch": "193-jackpot-revolver",
+        "channel": "193-jackpot-revolver",
+        "content_version": 344,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-344/manifest.json",
+        "released_at": "2026-12-19T20:50:20+00:00",
+        "tag": "jsn-193-jackpot-revolver-344",
+        "version_name": "0.4.12-b1",
+        "web_sha256": "31613e487fcdb1373355c22370056856fe81478af5c347da33464dc2b395a2e9"
+      }
+    ],
     "192-champi-invocateur": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -274,32 +312,6 @@
         "tag": "jsn-198-audio-vigie-v2-357",
         "version_name": "0.4.13-b1",
         "web_sha256": "e7d6bc2dd2810fd493b60bca786dfeabf91f3945d7a6bf72d170e2e70a868712"
-      }
-    ],
-    "193-jackpot-revolver": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "193-jackpot-revolver",
-        "channel": "193-jackpot-revolver",
-        "content_version": 352,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-352/manifest.json",
-        "released_at": "2026-12-19T22:00:17+00:00",
-        "tag": "jsn-193-jackpot-revolver-352",
-        "version_name": "0.4.13-b2",
-        "web_sha256": "8704d69707434830e79c6440279e566094acf63be83e06374d264bf4fd84c12d"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "193-jackpot-revolver",
-        "channel": "193-jackpot-revolver",
-        "content_version": 344,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-193-jackpot-revolver-344/manifest.json",
-        "released_at": "2026-12-19T20:50:20+00:00",
-        "tag": "jsn-193-jackpot-revolver-344",
-        "version_name": "0.4.12-b1",
-        "web_sha256": "31613e487fcdb1373355c22370056856fe81478af5c347da33464dc2b395a2e9"
       }
     ]
   },
