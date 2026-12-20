@@ -62,6 +62,18 @@
         "binary_version": 786,
         "branch": "dev",
         "channel": "dev",
+        "content_version": 415,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-415/manifest.json",
+        "released_at": "2026-12-20T15:10:32+00:00",
+        "tag": "jsn-dev-415",
+        "version_name": "0.4.19",
+        "web_sha256": "058e15d9e9fbb86878fec6e5e217627bbce4aa4561405f69c316adbc10f35d3c"
+      },
+      {
+        "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
+        "binary_version": 786,
+        "branch": "dev",
+        "channel": "dev",
         "content_version": 393,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-393/manifest.json",
         "released_at": "2026-12-20T10:41:42+00:00",
@@ -104,18 +116,6 @@
         "tag": "jsn-dev-377",
         "version_name": "0.4.15",
         "web_sha256": "7fd59afaa9aead5008d05239ee34cf37ff2e3e247ef874fa78c2762469edf3ea"
-      },
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 616,
-        "branch": "dev",
-        "channel": "dev",
-        "content_version": 373,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-373/manifest.json",
-        "released_at": "2026-12-20T04:26:51+00:00",
-        "tag": "jsn-dev-373",
-        "version_name": "0.4.14",
-        "web_sha256": "105bc674bbdb92fff3dc1ffdd44f64fef53da2fe6c641b8dfbfde40ebe2e8df8"
       }
     ],
     "189-turbo-locomotive": [
