@@ -62,20 +62,6 @@
         "web_sha256": "646cac3756c1f0b0067ef9c4d61f008eaf9aa7264247b8ccfbbbb6f007c380ad"
       }
     ],
-    "224-avertissements-menu-accueil": [
-      {
-        "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
-        "binary_version": 774,
-        "branch": "224-avertissements-menu-accueil",
-        "channel": "224-avertissements-menu-accueil",
-        "content_version": 387,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-224-avertissements-menu-accueil-387/manifest.json",
-        "released_at": "2026-12-20T10:13:14+00:00",
-        "tag": "jsn-224-avertissements-menu-accueil-387",
-        "version_name": "0.4.16-b2",
-        "web_sha256": "0ed07ad639e5246bc5faf2dd80730b4a7e2f71156731b6467691f76f0892aace"
-      }
-    ],
     "200-prototypes-19-champions": [
       {
         "binary_fingerprint": "1a0a3c52abc8d0c239f9247b5a21ad73589897e269008cfd892e44f148a0b4b0",
@@ -231,7 +217,6 @@
   "titles": {
     "189-turbo-locomotive": "Turbo locomotive",
     "200-prototypes-19-champions": "Prototypes 19 champions",
-    "220-controles-tactiles-android": "Controles tactiles android",
-    "224-avertissements-menu-accueil": "Avertissements menu accueil"
+    "220-controles-tactiles-android": "Controles tactiles android"
   }
 }
