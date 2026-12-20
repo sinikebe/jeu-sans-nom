@@ -14,20 +14,6 @@
         "size": 102999
       }
     },
-    "200-prototypes-19-champions": {
-      "branch": "200-prototypes-19-champions",
-      "cycle": 363,
-      "previous": [],
-      "target": {
-        "build": 386,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-200-prototypes-19-champions-386/serveur.tar.gz",
-        "released_at": "2026-12-20T10:09:18+00:00",
-        "sha256": "c6675491206afe419065953a7265ac69d408a50453969979e1769d7f1cc96979",
-        "size": 103005
-      }
-    },
     "220-controles-tactiles-android": {
       "branch": "220-controles-tactiles-android",
       "cycle": 366,
@@ -82,6 +68,11 @@
     }
   },
   "pending": {
+    "200-prototypes-19-champions": {
+      "branch": "200-prototypes-19-champions",
+      "cycle": 363,
+      "last": 386
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
