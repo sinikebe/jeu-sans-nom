@@ -56,6 +56,20 @@
         "size": 103003
       }
     },
+    "224-avertissements-menu-accueil": {
+      "branch": "224-avertissements-menu-accueil",
+      "cycle": 384,
+      "previous": [],
+      "target": {
+        "build": 384,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-224-avertissements-menu-accueil-384/serveur.tar.gz",
+        "released_at": "2026-12-20T09:54:25+00:00",
+        "sha256": "42374e3700b7fb9699218382c5062b84f87999bc932b5e6638b6b73ed78ad6d7",
+        "size": 103005
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 326,

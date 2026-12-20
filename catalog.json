@@ -118,6 +118,20 @@
         "web_sha256": "4e911b665ecf9b1a3d998f6bca25e6b3b7963aa4902c523eddcab16e5287c7ee"
       }
     ],
+    "224-avertissements-menu-accueil": [
+      {
+        "binary_fingerprint": "2028e2f83856821e576f19161a3da309c0cbe3ecf8abd2afe9c121677edc70b3",
+        "binary_version": 768,
+        "branch": "224-avertissements-menu-accueil",
+        "channel": "224-avertissements-menu-accueil",
+        "content_version": 384,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-224-avertissements-menu-accueil-384/manifest.json",
+        "released_at": "2026-12-20T09:54:25+00:00",
+        "tag": "jsn-224-avertissements-menu-accueil-384",
+        "version_name": "0.4.15-b1",
+        "web_sha256": "ff9c332bcec3accfb4ed099ab3cb2e252510cced8f86747581dfa660cf2f6082"
+      }
+    ],
     "220-controles-tactiles-android": [
       {
         "binary_fingerprint": "1c886ed1d80fe83d1d10cecc822675f4f508d2941ce816df68639a928b9c6c89",
