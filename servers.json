@@ -54,11 +54,6 @@
     }
   },
   "pending": {
-    "220-controles-tactiles-android": {
-      "branch": "220-controles-tactiles-android",
-      "cycle": 366,
-      "last": 392
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -143,6 +138,9 @@
     ],
     "200-prototypes-19-champions": [
       363
+    ],
+    "220-controles-tactiles-android": [
+      366
     ],
     "224-avertissements-menu-accueil": [
       384
@@ -249,6 +247,7 @@
     "193-jackpot-revolver": 371,
     "198-audio-vigie-v2": 383,
     "200-prototypes-19-champions": 386,
+    "220-controles-tactiles-android": 392,
     "224-avertissements-menu-accueil": 388,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
