@@ -5,12 +5,12 @@
       "cycle": 430,
       "previous": [],
       "target": {
-        "build": 432,
+        "build": 433,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-195-volt-432/serveur.tar.gz",
-        "released_at": "2026-12-21T03:49:04+00:00",
-        "sha256": "43fea0d0928049c4e1110f8a847a0c799cea2dd8c08371055642f186b6ac0634",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-195-volt-433/serveur.tar.gz",
+        "released_at": "2026-12-21T03:52:10+00:00",
+        "sha256": "e14521870a0ffc044c440e1aca8dd574cc2d191062c9204c7b5ed642759457e2",
         "size": 102988
       }
     },
