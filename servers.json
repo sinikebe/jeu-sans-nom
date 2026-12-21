@@ -1,5 +1,19 @@
 {
   "channels": {
+    "154-retour-android-fenetres-menu": {
+      "branch": "154-retour-android-fenetres-menu",
+      "cycle": 435,
+      "previous": [],
+      "target": {
+        "build": 435,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-154-retour-android-fenetres-menu-435/serveur.tar.gz",
+        "released_at": "2026-12-21T12:16:58+00:00",
+        "sha256": "9a8bc3e03e7c8f6ffd3ffea1dcb2c66f3f80e8bb1647c2b8ff1d52e9d11113f6",
+        "size": 103012
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 393,
