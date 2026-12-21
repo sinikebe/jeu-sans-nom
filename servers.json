@@ -40,11 +40,6 @@
     }
   },
   "pending": {
-    "189-turbo-locomotive": {
-      "branch": "189-turbo-locomotive",
-      "cycle": 341,
-      "last": 425
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -114,6 +109,9 @@
     ],
     "183-soleil": [
       327
+    ],
+    "189-turbo-locomotive": [
+      341
     ],
     "190-zone-affrontement": [
       339
@@ -236,6 +234,7 @@
     "176-bubble": 320,
     "178-synchro-lanceur-sans-execution": 305,
     "183-soleil": 336,
+    "189-turbo-locomotive": 425,
     "190-zone-affrontement": 348,
     "192-champi-invocateur": 376,
     "193-jackpot-revolver": 371,
