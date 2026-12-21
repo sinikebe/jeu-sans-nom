@@ -14,6 +14,20 @@
         "size": 103010
       }
     },
+    "263-musiques-sons-vigie-brakk": {
+      "branch": "263-musiques-sons-vigie-brakk",
+      "cycle": 448,
+      "previous": [],
+      "target": {
+        "build": 448,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-263-musiques-sons-vigie-brakk-448/serveur.tar.gz",
+        "released_at": "2026-12-21T21:09:46+00:00",
+        "sha256": "4e9d3f3d20b8bae7b95858aaa4f94a137d41273f4da6eea8f475a88634086a21",
+        "size": 103007
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 428,

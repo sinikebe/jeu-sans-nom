@@ -118,6 +118,20 @@
         "web_sha256": "df1a4cbaafa3ddab74fa3bccee258d19820633b932ef581465ca1c8d6e11fe8a"
       }
     ],
+    "263-musiques-sons-vigie-brakk": [
+      {
+        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
+        "binary_version": 856,
+        "branch": "263-musiques-sons-vigie-brakk",
+        "channel": "263-musiques-sons-vigie-brakk",
+        "content_version": 448,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-263-musiques-sons-vigie-brakk-448/manifest.json",
+        "released_at": "2026-12-21T21:09:46+00:00",
+        "tag": "jsn-263-musiques-sons-vigie-brakk-448",
+        "version_name": "0.4.25-b1",
+        "web_sha256": "2c2c37e739fe916bda8d7c19a0e487fa78605c909daf718d0a7dd131f9fa82a7"
+      }
+    ],
     "261-carte-carrefour-boites-blanches": [
       {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
