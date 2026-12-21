@@ -118,20 +118,6 @@
         "web_sha256": "07d54ce95af448a0e9fd13cb872e444e83975db939ab4aec4e7a2336158e1060"
       }
     ],
-    "247-nettoyage-tag-absent": [
-      {
-        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
-        "binary_version": 856,
-        "branch": "247-nettoyage-tag-absent",
-        "channel": "247-nettoyage-tag-absent",
-        "content_version": 436,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-247-nettoyage-tag-absent-436/manifest.json",
-        "released_at": "2026-12-21T12:24:19+00:00",
-        "tag": "jsn-247-nettoyage-tag-absent-436",
-        "version_name": "0.4.22-b1",
-        "web_sha256": "784ba9194cf40981074eb49153e411e738d659c7968213a9c8ccd4a08aed71c6"
-      }
-    ],
     "154-retour-android-fenetres-menu": [
       {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
