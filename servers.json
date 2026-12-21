@@ -1,5 +1,19 @@
 {
   "channels": {
+    "261-carte-carrefour-boites-blanches": {
+      "branch": "261-carte-carrefour-boites-blanches",
+      "cycle": 443,
+      "previous": [],
+      "target": {
+        "build": 443,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-261-carte-carrefour-boites-blanches-443/serveur.tar.gz",
+        "released_at": "2026-12-21T16:29:06+00:00",
+        "sha256": "b967422f0981d3c7abc327eeb8a71968316f5705dc592308fd80d56a66f11cb2",
+        "size": 103009
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 428,
