@@ -40,11 +40,6 @@
     }
   },
   "pending": {
-    "110-test-statut-serveur-isole": {
-      "branch": "110-test-statut-serveur-isole",
-      "cycle": 438,
-      "last": 438
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -66,6 +61,9 @@
     ],
     "108-details-reseau": [
       198
+    ],
+    "110-test-statut-serveur-isole": [
+      438
     ],
     "111-outils-et-pause-entrainement": [
       209
@@ -233,6 +231,7 @@
     "103-retour-launcher": 191,
     "106-lobby-actif-entrainement": 206,
     "108-details-reseau": 202,
+    "110-test-statut-serveur-isole": 438,
     "111-outils-et-pause-entrainement": 210,
     "113-retraduire-dock-salon": 219,
     "114-meteorite-roulade-invite": 287,
