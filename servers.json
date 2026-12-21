@@ -40,11 +40,6 @@
     }
   },
   "pending": {
-    "195-volt": {
-      "branch": "195-volt",
-      "cycle": 430,
-      "last": 433
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -126,6 +121,9 @@
     ],
     "193-jackpot-revolver": [
       344
+    ],
+    "195-volt": [
+      430
     ],
     "198-audio-vigie-v2": [
       357
@@ -246,6 +244,7 @@
     "190-zone-affrontement": 348,
     "192-champi-invocateur": 376,
     "193-jackpot-revolver": 371,
+    "195-volt": 433,
     "198-audio-vigie-v2": 383,
     "200-prototypes-19-champions": 386,
     "220-controles-tactiles-android": 392,
