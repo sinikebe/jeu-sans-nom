@@ -1,5 +1,19 @@
 {
   "channels": {
+    "195-volt": {
+      "branch": "195-volt",
+      "cycle": 430,
+      "previous": [],
+      "target": {
+        "build": 430,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-195-volt-430/serveur.tar.gz",
+        "released_at": "2026-12-21T03:37:29+00:00",
+        "sha256": "dc4b772a1e92b1feb6d1e50ed3db8721c2702e0ee8b81d5335434953aed58ca6",
+        "size": 102988
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 390,

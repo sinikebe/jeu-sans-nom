@@ -13,7 +13,24 @@
         "version_name": "0.4.21",
         "web_sha256": "df1a4cbaafa3ddab74fa3bccee258d19820633b932ef581465ca1c8d6e11fe8a"
       }
+    ],
+    "195-volt": [
+      {
+        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
+        "binary_version": 856,
+        "branch": "195-volt",
+        "channel": "195-volt",
+        "content_version": 430,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-195-volt-430/manifest.json",
+        "released_at": "2026-12-21T03:37:29+00:00",
+        "tag": "jsn-195-volt-430",
+        "version_name": "0.4.21-b1",
+        "web_sha256": "4f9c58300e076e387345d225b88b014891c79a77826f61cf82540880e30a6449"
+      }
     ]
   },
-  "schema": 1
+  "schema": 1,
+  "titles": {
+    "195-volt": "Volt"
+  }
 }
