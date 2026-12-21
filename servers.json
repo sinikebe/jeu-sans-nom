@@ -14,6 +14,20 @@
         "size": 103012
       }
     },
+    "247-nettoyage-tag-absent": {
+      "branch": "247-nettoyage-tag-absent",
+      "cycle": 436,
+      "previous": [],
+      "target": {
+        "build": 436,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-247-nettoyage-tag-absent-436/serveur.tar.gz",
+        "released_at": "2026-12-21T12:24:19+00:00",
+        "sha256": "5632fa2acf65263a84ccdc37b2c63c2df0ca156b0b4a2b3bfc57f51e01ec70a2",
+        "size": 103003
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 393,

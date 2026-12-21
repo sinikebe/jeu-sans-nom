@@ -26,6 +26,20 @@
         "web_sha256": "df1a4cbaafa3ddab74fa3bccee258d19820633b932ef581465ca1c8d6e11fe8a"
       }
     ],
+    "247-nettoyage-tag-absent": [
+      {
+        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
+        "binary_version": 856,
+        "branch": "247-nettoyage-tag-absent",
+        "channel": "247-nettoyage-tag-absent",
+        "content_version": 436,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-247-nettoyage-tag-absent-436/manifest.json",
+        "released_at": "2026-12-21T12:24:19+00:00",
+        "tag": "jsn-247-nettoyage-tag-absent-436",
+        "version_name": "0.4.22-b1",
+        "web_sha256": "784ba9194cf40981074eb49153e411e738d659c7968213a9c8ccd4a08aed71c6"
+      }
+    ],
     "154-retour-android-fenetres-menu": [
       {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
@@ -43,6 +57,7 @@
   },
   "schema": 1,
   "titles": {
-    "154-retour-android-fenetres-menu": "Retour android fenetres menu"
+    "154-retour-android-fenetres-menu": "Retour android fenetres menu",
+    "247-nettoyage-tag-absent": "Nettoyage tag absent"
   }
 }
