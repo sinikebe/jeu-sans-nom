@@ -68,6 +68,18 @@
         "binary_version": 856,
         "branch": "261-carte-carrefour-boites-blanches",
         "channel": "261-carte-carrefour-boites-blanches",
+        "content_version": 446,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-261-carte-carrefour-boites-blanches-446/manifest.json",
+        "released_at": "2026-12-21T18:15:37+00:00",
+        "tag": "jsn-261-carte-carrefour-boites-blanches-446",
+        "version_name": "0.4.25-b11",
+        "web_sha256": "133f1b6ec7c5d5296a8d943eecb0402623928cf5a5a5dbab202b7ec00e71d486"
+      },
+      {
+        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
+        "binary_version": 856,
+        "branch": "261-carte-carrefour-boites-blanches",
+        "channel": "261-carte-carrefour-boites-blanches",
         "content_version": 445,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-261-carte-carrefour-boites-blanches-445/manifest.json",
         "released_at": "2026-12-21T17:49:41+00:00",

@@ -5,12 +5,12 @@
       "cycle": 443,
       "previous": [],
       "target": {
-        "build": 445,
+        "build": 446,
         "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-261-carte-carrefour-boites-blanches-445/serveur.tar.gz",
-        "released_at": "2026-12-21T17:49:41+00:00",
-        "sha256": "311e9bfd7e1977b0544e6d19dec6aa8327f0d29f72f5b4a7d55d6f00dcdd7540",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-261-carte-carrefour-boites-blanches-446/serveur.tar.gz",
+        "released_at": "2026-12-21T18:15:37+00:00",
+        "sha256": "f21e1c92d21a5fe4a608ecffa7048b8e2bb6f456d4b9f0e3bed63daef8154384",
         "size": 103010
       }
     },
