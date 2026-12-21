@@ -1,5 +1,19 @@
 {
   "channels": {
+    "110-test-statut-serveur-isole": {
+      "branch": "110-test-statut-serveur-isole",
+      "cycle": 438,
+      "previous": [],
+      "target": {
+        "build": 438,
+        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-110-test-statut-serveur-isole-438/serveur.tar.gz",
+        "released_at": "2026-12-21T13:02:51+00:00",
+        "sha256": "f45d48bc8f96c0665b6297a90ca2f1685ebdf32ccbfaf70f91d7303432fdfef0",
+        "size": 103003
+      }
+    },
     "154-retour-android-fenetres-menu": {
       "branch": "154-retour-android-fenetres-menu",
       "cycle": 435,

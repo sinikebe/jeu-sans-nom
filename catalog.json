@@ -118,6 +118,20 @@
         "web_sha256": "058e15d9e9fbb86878fec6e5e217627bbce4aa4561405f69c316adbc10f35d3c"
       }
     ],
+    "110-test-statut-serveur-isole": [
+      {
+        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
+        "binary_version": 856,
+        "branch": "110-test-statut-serveur-isole",
+        "channel": "110-test-statut-serveur-isole",
+        "content_version": 438,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-110-test-statut-serveur-isole-438/manifest.json",
+        "released_at": "2026-12-21T13:02:51+00:00",
+        "tag": "jsn-110-test-statut-serveur-isole-438",
+        "version_name": "0.4.23-b1",
+        "web_sha256": "427b922f641b66846f300cd1965ee5fac6979608eff75dd25f1af472dde8b8bb"
+      }
+    ],
     "154-retour-android-fenetres-menu": [
       {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
