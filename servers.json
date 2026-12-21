@@ -54,11 +54,6 @@
     }
   },
   "pending": {
-    "247-nettoyage-tag-absent": {
-      "branch": "247-nettoyage-tag-absent",
-      "cycle": 436,
-      "last": 436
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -158,6 +153,9 @@
     ],
     "232-ecran-selection-personnage": [
       396
+    ],
+    "247-nettoyage-tag-absent": [
+      436
     ],
     "48-retrait-instances": [
       103
@@ -269,6 +267,7 @@
     "220-controles-tactiles-android": 392,
     "224-avertissements-menu-accueil": 388,
     "232-ecran-selection-personnage": 414,
+    "247-nettoyage-tag-absent": 436,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
