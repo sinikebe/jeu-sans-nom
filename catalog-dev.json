@@ -6,6 +6,18 @@
         "binary_version": 906,
         "branch": "dev",
         "channel": "dev",
+        "content_version": 462,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-462/manifest.json",
+        "released_at": "2026-12-23T14:32:07+00:00",
+        "tag": "jsn-dev-462",
+        "version_name": "0.4.27",
+        "web_sha256": "eb37053d6e537ddc47b034cd4e7f62fc3442985f1abe7466d4c8d37684eefab0"
+      },
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "dev",
+        "channel": "dev",
         "content_version": 453,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-453/manifest.json",
         "released_at": "2026-12-23T12:15:28+00:00",
