@@ -124,6 +124,18 @@
         "binary_version": 920,
         "branch": "265-serveur-cloudflare-workers",
         "channel": "265-serveur-cloudflare-workers",
+        "content_version": 461,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-265-serveur-cloudflare-workers-461/manifest.json",
+        "released_at": "2026-12-23T14:23:47+00:00",
+        "tag": "jsn-265-serveur-cloudflare-workers-461",
+        "version_name": "0.4.26-b8",
+        "web_sha256": "9fb1a9f1bbece33eea222a85c9e3f2705c656c7febf137566378248147271949"
+      },
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 920,
+        "branch": "265-serveur-cloudflare-workers",
+        "channel": "265-serveur-cloudflare-workers",
         "content_version": 460,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-265-serveur-cloudflare-workers-460/manifest.json",
         "released_at": "2026-12-23T14:04:30+00:00",
