@@ -42,20 +42,6 @@
         "size": 102981
       }
     },
-    "launcher-ab012569306e": {
-      "branch": "launcher-ab012569306e",
-      "cycle": 450,
-      "previous": [],
-      "target": {
-        "build": 450,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-ab012569306e-450/serveur.tar.gz",
-        "released_at": "2026-12-23T12:07:01+00:00",
-        "sha256": "12e34950812b40ed07c386f60d839e00b05fd075df10f14e90bd7c9f4f6c7c5b",
-        "size": 102994
-      }
-    },
     "main": {
       "branch": "main",
       "cycle": 34,
@@ -86,6 +72,11 @@
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
       "last": 235
+    },
+    "launcher-ab012569306e": {
+      "branch": "launcher-ab012569306e",
+      "cycle": 450,
+      "last": 450
     }
   },
   "retired": {

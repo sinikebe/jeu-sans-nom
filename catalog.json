@@ -118,20 +118,6 @@
         "web_sha256": "df1a4cbaafa3ddab74fa3bccee258d19820633b932ef581465ca1c8d6e11fe8a"
       }
     ],
-    "launcher-ab012569306e": [
-      {
-        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
-        "binary_version": 900,
-        "branch": "launcher-ab012569306e",
-        "channel": "launcher-ab012569306e",
-        "content_version": 450,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-launcher-ab012569306e-450/manifest.json",
-        "released_at": "2026-12-23T12:07:01+00:00",
-        "tag": "jsn-launcher-ab012569306e-450",
-        "version_name": "0.4.25-b1",
-        "web_sha256": "5837670f5159d47a2d0b79a1b35b091dad5cb2ec9784c99b129f664eca6e63f8"
-      }
-    ],
     "263-musiques-sons-vigie-brakk": [
       {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
