@@ -28,20 +28,6 @@
         "size": 103008
       }
     },
-    "271-adresse-serveur-builds-test": {
-      "branch": "271-adresse-serveur-builds-test",
-      "cycle": 463,
-      "previous": [],
-      "target": {
-        "build": 464,
-        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-271-adresse-serveur-builds-test-464/serveur.tar.gz",
-        "released_at": "2026-12-23T15:16:19+00:00",
-        "sha256": "4c4ef31394a2bf055cfb83886e79abf3cf32674a6f83e818d158680508b5ea8f",
-        "size": 103104
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 437,
@@ -92,6 +78,11 @@
     }
   },
   "pending": {
+    "271-adresse-serveur-builds-test": {
+      "branch": "271-adresse-serveur-builds-test",
+      "cycle": 463,
+      "last": 465
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
