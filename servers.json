@@ -72,11 +72,6 @@
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
       "last": 235
-    },
-    "launcher-ab012569306e": {
-      "branch": "launcher-ab012569306e",
-      "cycle": 450,
-      "last": 450
     }
   },
   "retired": {
@@ -251,6 +246,9 @@
     "launcher-902a9e4f3ac2": [
       293
     ],
+    "launcher-ab012569306e": [
+      450
+    ],
     "launcher-d1d9d34a6b67": [
       164
     ],
@@ -321,6 +319,7 @@
     "launcher-839713e19b8b": 271,
     "launcher-8fecfdf0d7e8": 236,
     "launcher-902a9e4f3ac2": 293,
+    "launcher-ab012569306e": 450,
     "launcher-d1d9d34a6b67": 200,
     "launcher-f26d02a6f804": 427
   },
