@@ -68,11 +68,6 @@
     }
   },
   "pending": {
-    "265-serveur-cloudflare-workers": {
-      "branch": "265-serveur-cloudflare-workers",
-      "cycle": 454,
-      "last": 461
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -181,6 +176,9 @@
     ],
     "247-nettoyage-tag-absent": [
       436
+    ],
+    "265-serveur-cloudflare-workers": [
+      454
     ],
     "48-retrait-instances": [
       103
@@ -299,6 +297,7 @@
     "224-avertissements-menu-accueil": 388,
     "232-ecran-selection-personnage": 414,
     "247-nettoyage-tag-absent": 436,
+    "265-serveur-cloudflare-workers": 461,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
