@@ -124,6 +124,18 @@
         "binary_version": 906,
         "branch": "271-adresse-serveur-builds-test",
         "channel": "271-adresse-serveur-builds-test",
+        "content_version": 464,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-271-adresse-serveur-builds-test-464/manifest.json",
+        "released_at": "2026-12-23T15:16:19+00:00",
+        "tag": "jsn-271-adresse-serveur-builds-test-464",
+        "version_name": "0.4.27-b2",
+        "web_sha256": "84d6c4881008c1dc0cbd67851badd8c2dd35540d2454463e78b21e045b4fa99b"
+      },
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "271-adresse-serveur-builds-test",
+        "channel": "271-adresse-serveur-builds-test",
         "content_version": 463,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-271-adresse-serveur-builds-test-463/manifest.json",
         "released_at": "2026-12-23T14:37:57+00:00",

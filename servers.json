@@ -33,12 +33,12 @@
       "cycle": 463,
       "previous": [],
       "target": {
-        "build": 463,
+        "build": 464,
         "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-271-adresse-serveur-builds-test-463/serveur.tar.gz",
-        "released_at": "2026-12-23T14:37:57+00:00",
-        "sha256": "d87c5ff4ab64ee5f699ca6ff046982ed84f9020473b6df0ea1e35c75ad8a57b4",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-271-adresse-serveur-builds-test-464/serveur.tar.gz",
+        "released_at": "2026-12-23T15:16:19+00:00",
+        "sha256": "4c4ef31394a2bf055cfb83886e79abf3cf32674a6f83e818d158680508b5ea8f",
         "size": 103104
       }
     },
