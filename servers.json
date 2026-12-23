@@ -33,12 +33,12 @@
       "cycle": 454,
       "previous": [],
       "target": {
-        "build": 455,
+        "build": 456,
         "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-265-serveur-cloudflare-workers-455/serveur.tar.gz",
-        "released_at": "2026-12-23T13:38:08+00:00",
-        "sha256": "cb53d8738a06c229128321e7ec093c54e0af23447da6d7584ca5500ab4832675",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-265-serveur-cloudflare-workers-456/serveur.tar.gz",
+        "released_at": "2026-12-23T13:40:03+00:00",
+        "sha256": "632492857f4fcfbb5339a86dd1117c03ff7446b6f388be6ffb5ca51c678a6a4e",
         "size": 103107
       }
     },
