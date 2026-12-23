@@ -58,6 +58,18 @@
     ],
     "dev": [
       {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "dev",
+        "channel": "dev",
+        "content_version": 453,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-453/manifest.json",
+        "released_at": "2026-12-23T12:15:28+00:00",
+        "tag": "jsn-dev-453",
+        "version_name": "0.4.26",
+        "web_sha256": "0bc89b6cd3487919414c6c5dd8f375e858363685dcb1064ca93f449132929d2e"
+      },
+      {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
         "binary_version": 856,
         "branch": "dev",
@@ -104,18 +116,6 @@
         "tag": "jsn-dev-434",
         "version_name": "0.4.22",
         "web_sha256": "a844bdcc28a1e91f93524018a1d168645864346bffc1a918357afadb03d711fb"
-      },
-      {
-        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
-        "binary_version": 856,
-        "branch": "dev",
-        "channel": "dev",
-        "content_version": 428,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-428/manifest.json",
-        "released_at": "2026-12-21T02:08:41+00:00",
-        "tag": "jsn-dev-428",
-        "version_name": "0.4.21",
-        "web_sha256": "df1a4cbaafa3ddab74fa3bccee258d19820633b932ef581465ca1c8d6e11fe8a"
       }
     ],
     "263-musiques-sons-vigie-brakk": [
