@@ -28,6 +28,20 @@
         "size": 103008
       }
     },
+    "265-serveur-cloudflare-workers": {
+      "branch": "265-serveur-cloudflare-workers",
+      "cycle": 454,
+      "previous": [],
+      "target": {
+        "build": 454,
+        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-265-serveur-cloudflare-workers-454/serveur.tar.gz",
+        "released_at": "2026-12-23T12:17:19+00:00",
+        "sha256": "12751a643b15e19acd5d3b671ea07804a694d464b6cfaabc24329e7dbe766afb",
+        "size": 103107
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 434,

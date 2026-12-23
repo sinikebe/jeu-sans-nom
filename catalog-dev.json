@@ -14,6 +14,20 @@
         "web_sha256": "0bc89b6cd3487919414c6c5dd8f375e858363685dcb1064ca93f449132929d2e"
       }
     ],
+    "265-serveur-cloudflare-workers": [
+      {
+        "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
+        "binary_version": 908,
+        "branch": "265-serveur-cloudflare-workers",
+        "channel": "265-serveur-cloudflare-workers",
+        "content_version": 454,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-265-serveur-cloudflare-workers-454/manifest.json",
+        "released_at": "2026-12-23T12:17:19+00:00",
+        "tag": "jsn-265-serveur-cloudflare-workers-454",
+        "version_name": "0.4.26-b1",
+        "web_sha256": "3478178afa7fc15676b8053f513308a622bffac0e1331ea1ac738de4469aefd9"
+      }
+    ],
     "263-musiques-sons-vigie-brakk": [
       {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
@@ -94,6 +108,7 @@
   "schema": 1,
   "titles": {
     "261-carte-carrefour-boites-blanches": "Carte carrefour boites blanches",
-    "263-musiques-sons-vigie-brakk": "Musiques sons vigie brakk"
+    "263-musiques-sons-vigie-brakk": "Musiques sons vigie brakk",
+    "265-serveur-cloudflare-workers": "Serveur cloudflare workers"
   }
 }
