@@ -124,6 +124,18 @@
         "binary_version": 906,
         "branch": "116-entrainement-et-impacts",
         "channel": "116-entrainement-et-impacts",
+        "content_version": 469,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-116-entrainement-et-impacts-469/manifest.json",
+        "released_at": "2026-12-26T11:00:01+00:00",
+        "tag": "jsn-116-entrainement-et-impacts-469",
+        "version_name": "0.4.28-b11",
+        "web_sha256": "1a3800af69e3781f5379c6052f91316830fc58109515552ecae3cce2b8b0f23d"
+      },
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "116-entrainement-et-impacts",
+        "channel": "116-entrainement-et-impacts",
         "content_version": 468,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-116-entrainement-et-impacts-468/manifest.json",
         "released_at": "2026-12-26T10:42:21+00:00",
