@@ -78,11 +78,6 @@
     }
   },
   "pending": {
-    "116-entrainement-et-impacts": {
-      "branch": "116-entrainement-et-impacts",
-      "cycle": 468,
-      "last": 472
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -116,6 +111,9 @@
     ],
     "114-meteorite-roulade-invite": [
       287
+    ],
+    "116-entrainement-et-impacts": [
+      468
     ],
     "121-rejoindre-version-salon": [
       213
@@ -287,6 +285,7 @@
     "111-outils-et-pause-entrainement": 210,
     "113-retraduire-dock-salon": 219,
     "114-meteorite-roulade-invite": 287,
+    "116-entrainement-et-impacts": 472,
     "121-rejoindre-version-salon": 215,
     "132-salon-lateral": 241,
     "134-android-arm64": 254,
