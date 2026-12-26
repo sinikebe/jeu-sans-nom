@@ -1,5 +1,19 @@
 {
   "channels": {
+    "116-entrainement-et-impacts": {
+      "branch": "116-entrainement-et-impacts",
+      "cycle": 468,
+      "previous": [],
+      "target": {
+        "build": 468,
+        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-116-entrainement-et-impacts-468/serveur.tar.gz",
+        "released_at": "2026-12-26T10:42:21+00:00",
+        "sha256": "7e259edfacb5e444c94a968e8998d54641063ed864fe23b07bbbc6f95dac8b34",
+        "size": 103103
+      }
+    },
     "261-carte-carrefour-boites-blanches": {
       "branch": "261-carte-carrefour-boites-blanches",
       "cycle": 443,

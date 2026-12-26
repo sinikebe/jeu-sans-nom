@@ -38,6 +38,20 @@
         "web_sha256": "0bc89b6cd3487919414c6c5dd8f375e858363685dcb1064ca93f449132929d2e"
       }
     ],
+    "116-entrainement-et-impacts": [
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "116-entrainement-et-impacts",
+        "channel": "116-entrainement-et-impacts",
+        "content_version": 468,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-116-entrainement-et-impacts-468/manifest.json",
+        "released_at": "2026-12-26T10:42:21+00:00",
+        "tag": "jsn-116-entrainement-et-impacts-468",
+        "version_name": "0.4.28-b5",
+        "web_sha256": "f5eccf43e6b82f05e3fd8414f28eab172feeb63719e1a6194f2b8cbf4d2b3778"
+      }
+    ],
     "263-musiques-sons-vigie-brakk": [
       {
         "binary_fingerprint": "e4d7390792cf4ecb8888c461f5466b4833fd223ffdbe8e858e220458008e09ae",
@@ -117,6 +131,7 @@
   },
   "schema": 1,
   "titles": {
+    "116-entrainement-et-impacts": "Entrainement et impacts",
     "261-carte-carrefour-boites-blanches": "Carte carrefour boites blanches",
     "263-musiques-sons-vigie-brakk": "Musiques sons vigie brakk"
   }
