@@ -61,7 +61,24 @@
         "version_name": "0.4.28",
         "web_sha256": "482225ae873c67f0c398e3d44ba067d9adfcd145987ba89bf1cab4d0347f3b6e"
       }
+    ],
+    "218-boo-traversee-obstacle": [
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "218-boo-traversee-obstacle",
+        "channel": "218-boo-traversee-obstacle",
+        "content_version": 489,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-218-boo-traversee-obstacle-489/manifest.json",
+        "released_at": "2026-12-29T18:49:51+00:00",
+        "tag": "jsn-218-boo-traversee-obstacle-489",
+        "version_name": "0.4.32-b1",
+        "web_sha256": "e737ba0efd67d688c67de2aae5c1097bf960bb62f28e591861e04fc2d66eb5d6"
+      }
     ]
   },
-  "schema": 1
+  "schema": 1,
+  "titles": {
+    "218-boo-traversee-obstacle": "Boo traversee obstacle"
+  }
 }
