@@ -5,13 +5,13 @@
       "cycle": 448,
       "previous": [],
       "target": {
-        "build": 449,
-        "code_sha256": "1a3f24632871e40d67160c1c4b564d119f14a3cb299f93824582bb519f21b702",
+        "build": 475,
+        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-263-musiques-sons-vigie-brakk-449/serveur.tar.gz",
-        "released_at": "2026-12-21T21:21:55+00:00",
-        "sha256": "5148d5982d864ef18ed3c2a7ffa097eeee66b0ef4258bdaaaddb264d5e803ffb",
-        "size": 103008
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-263-musiques-sons-vigie-brakk-475/serveur.tar.gz",
+        "released_at": "2026-12-29T16:43:52+00:00",
+        "sha256": "19fc82249860b6238f28fe8de8f63f439ce16faa125def81cfe7c751a731c3fc",
+        "size": 103108
       }
     },
     "dev": {
