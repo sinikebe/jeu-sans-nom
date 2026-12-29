@@ -64,11 +64,6 @@
     }
   },
   "pending": {
-    "261-carte-carrefour-boites-blanches": {
-      "branch": "261-carte-carrefour-boites-blanches",
-      "cycle": 443,
-      "last": 446
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -180,6 +175,9 @@
     ],
     "247-nettoyage-tag-absent": [
       436
+    ],
+    "261-carte-carrefour-boites-blanches": [
+      443
     ],
     "265-serveur-cloudflare-workers": [
       454
@@ -305,6 +303,7 @@
     "224-avertissements-menu-accueil": 388,
     "232-ecran-selection-personnage": 414,
     "247-nettoyage-tag-absent": 436,
+    "261-carte-carrefour-boites-blanches": 446,
     "265-serveur-cloudflare-workers": 461,
     "271-adresse-serveur-builds-test": 465,
     "48-retrait-instances": 114,
