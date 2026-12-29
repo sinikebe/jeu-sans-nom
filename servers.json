@@ -1,19 +1,5 @@
 {
   "channels": {
-    "263-musiques-sons-vigie-brakk": {
-      "branch": "263-musiques-sons-vigie-brakk",
-      "cycle": 448,
-      "previous": [],
-      "target": {
-        "build": 475,
-        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-263-musiques-sons-vigie-brakk-475/serveur.tar.gz",
-        "released_at": "2026-12-29T16:43:52+00:00",
-        "sha256": "19fc82249860b6238f28fe8de8f63f439ce16faa125def81cfe7c751a731c3fc",
-        "size": 103108
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 453,
@@ -64,6 +50,11 @@
     }
   },
   "pending": {
+    "263-musiques-sons-vigie-brakk": {
+      "branch": "263-musiques-sons-vigie-brakk",
+      "cycle": 448,
+      "last": 475
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,

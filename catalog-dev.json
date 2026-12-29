@@ -61,24 +61,7 @@
         "version_name": "0.4.26",
         "web_sha256": "0bc89b6cd3487919414c6c5dd8f375e858363685dcb1064ca93f449132929d2e"
       }
-    ],
-    "263-musiques-sons-vigie-brakk": [
-      {
-        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
-        "binary_version": 906,
-        "branch": "263-musiques-sons-vigie-brakk",
-        "channel": "263-musiques-sons-vigie-brakk",
-        "content_version": 475,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-263-musiques-sons-vigie-brakk-475/manifest.json",
-        "released_at": "2026-12-29T16:43:52+00:00",
-        "tag": "jsn-263-musiques-sons-vigie-brakk-475",
-        "version_name": "0.4.30-b3",
-        "web_sha256": "79ef8e9d4e91ae242464a4eab2fb3552496ff62f126dbde06465764f42369e29"
-      }
     ]
   },
-  "schema": 1,
-  "titles": {
-    "263-musiques-sons-vigie-brakk": "Musiques sons vigie brakk"
-  }
+  "schema": 1
 }
