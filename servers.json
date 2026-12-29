@@ -5,12 +5,12 @@
       "cycle": 483,
       "previous": [],
       "target": {
-        "build": 485,
+        "build": 487,
         "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-commandes-et-rails-485/serveur.tar.gz",
-        "released_at": "2026-12-29T18:32:40+00:00",
-        "sha256": "09bebf96e54db36e6ef4328f5a166810548e0d3f501861d3af5e420a43d4d859",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-commandes-et-rails-487/serveur.tar.gz",
+        "released_at": "2026-12-29T18:38:47+00:00",
+        "sha256": "40283297eb239a1b6353a2424905e10066b4e97e32f2b381eb67e7be3f4e5bac",
         "size": 103107
       }
     },
