@@ -50,11 +50,6 @@
     }
   },
   "pending": {
-    "263-musiques-sons-vigie-brakk": {
-      "branch": "263-musiques-sons-vigie-brakk",
-      "cycle": 448,
-      "last": 475
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -169,6 +164,9 @@
     ],
     "261-carte-carrefour-boites-blanches": [
       443
+    ],
+    "263-musiques-sons-vigie-brakk": [
+      448
     ],
     "265-serveur-cloudflare-workers": [
       454
@@ -295,6 +293,7 @@
     "232-ecran-selection-personnage": 414,
     "247-nettoyage-tag-absent": 436,
     "261-carte-carrefour-boites-blanches": 446,
+    "263-musiques-sons-vigie-brakk": 475,
     "265-serveur-cloudflare-workers": 461,
     "271-adresse-serveur-builds-test": 465,
     "48-retrait-instances": 114,
