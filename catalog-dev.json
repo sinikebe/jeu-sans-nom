@@ -68,6 +68,18 @@
         "binary_version": 906,
         "branch": "189-turbo-commandes-et-rails",
         "channel": "189-turbo-commandes-et-rails",
+        "content_version": 485,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-commandes-et-rails-485/manifest.json",
+        "released_at": "2026-12-29T18:32:40+00:00",
+        "tag": "jsn-189-turbo-commandes-et-rails-485",
+        "version_name": "0.4.31-b3",
+        "web_sha256": "5d211f0dde738e3e5050c7e39294cba3efe037021a137f1c8725c87766245032"
+      },
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "189-turbo-commandes-et-rails",
+        "channel": "189-turbo-commandes-et-rails",
         "content_version": 484,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-commandes-et-rails-484/manifest.json",
         "released_at": "2026-12-29T18:26:29+00:00",
