@@ -1,5 +1,19 @@
 {
   "channels": {
+    "189-turbo-commandes-et-rails": {
+      "branch": "189-turbo-commandes-et-rails",
+      "cycle": 483,
+      "previous": [],
+      "target": {
+        "build": 483,
+        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-189-turbo-commandes-et-rails-483/serveur.tar.gz",
+        "released_at": "2026-12-29T18:15:05+00:00",
+        "sha256": "5fd822329cfae116e8a4ab2c6469059b337bbd4e7e85f1271d0a838c557da653",
+        "size": 103107
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 462,
