@@ -5,12 +5,12 @@
       "cycle": 489,
       "previous": [],
       "target": {
-        "build": 490,
+        "build": 491,
         "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-218-boo-traversee-obstacle-490/serveur.tar.gz",
-        "released_at": "2026-12-29T18:51:50+00:00",
-        "sha256": "6f25005c740488777208ffa08feb86159204e696c09796e00132bf1d536f7bf4",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-218-boo-traversee-obstacle-491/serveur.tar.gz",
+        "released_at": "2026-12-29T18:54:50+00:00",
+        "sha256": "bbb7b10ffad51e6d943a13f295a0c1c7aa8f37e3f8d6202b72ce671be4be935e",
         "size": 103097
       }
     },
