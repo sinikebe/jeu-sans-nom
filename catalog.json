@@ -124,6 +124,18 @@
         "binary_version": 906,
         "branch": "290-transfert-local",
         "channel": "290-transfert-local",
+        "content_version": 504,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-290-transfert-local-504/manifest.json",
+        "released_at": "2026-12-30T14:04:10+00:00",
+        "tag": "jsn-290-transfert-local-504",
+        "version_name": "0.4.33-b3",
+        "web_sha256": "76169c14cdacea32d9da0737062b14112ef091cf620fab3342b41e31c9a6c365"
+      },
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "290-transfert-local",
+        "channel": "290-transfert-local",
         "content_version": 503,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-290-transfert-local-503/manifest.json",
         "released_at": "2026-12-30T13:58:56+00:00",
