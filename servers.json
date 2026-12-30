@@ -1,5 +1,19 @@
 {
   "channels": {
+    "290-transfert-local": {
+      "branch": "290-transfert-local",
+      "cycle": 503,
+      "previous": [],
+      "target": {
+        "build": 503,
+        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-290-transfert-local-503/serveur.tar.gz",
+        "released_at": "2026-12-30T13:58:56+00:00",
+        "sha256": "093e529a3b5a281c9291b89c184633c03e5a36ae86009bf28b8f51e24e5f2595",
+        "size": 103095
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 466,
