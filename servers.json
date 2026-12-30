@@ -1,19 +1,5 @@
 {
   "channels": {
-    "218-boo-traversee-obstacle": {
-      "branch": "218-boo-traversee-obstacle",
-      "cycle": 489,
-      "previous": [],
-      "target": {
-        "build": 493,
-        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-218-boo-traversee-obstacle-493/serveur.tar.gz",
-        "released_at": "2026-12-29T19:37:42+00:00",
-        "sha256": "f67a93bd8b1e54e3538e8c6432baed16b7405f6d143e1cfbabf827a6b50ec020",
-        "size": 103099
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 466,
@@ -54,6 +40,11 @@
     }
   },
   "pending": {
+    "218-boo-traversee-obstacle": {
+      "branch": "218-boo-traversee-obstacle",
+      "cycle": 489,
+      "last": 493
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
