@@ -40,11 +40,6 @@
     }
   },
   "pending": {
-    "137-notes-de-version": {
-      "branch": "137-notes-de-version",
-      "cycle": 506,
-      "last": 506
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -90,6 +85,9 @@
     ],
     "134-android-arm64": [
       253
+    ],
+    "137-notes-de-version": [
+      506
     ],
     "139-ligne-de-vue": [
       249
@@ -271,6 +269,7 @@
     "121-rejoindre-version-salon": 215,
     "132-salon-lateral": 241,
     "134-android-arm64": 254,
+    "137-notes-de-version": 506,
     "139-ligne-de-vue": 324,
     "145-migration-windows": 258,
     "149-salons-publics": 264,
