@@ -1,19 +1,5 @@
 {
   "channels": {
-    "137-notes-de-version": {
-      "branch": "137-notes-de-version",
-      "cycle": 506,
-      "previous": [],
-      "target": {
-        "build": 506,
-        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-137-notes-de-version-506/serveur.tar.gz",
-        "released_at": "2026-12-30T14:25:43+00:00",
-        "sha256": "8d1defe3e91abfb2f7463f0356d3a516ddbb7a3afcc9caad75cb8e96ccaa7138",
-        "size": 103092
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 473,
@@ -54,6 +40,11 @@
     }
   },
   "pending": {
+    "137-notes-de-version": {
+      "branch": "137-notes-de-version",
+      "cycle": 506,
+      "last": 506
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
