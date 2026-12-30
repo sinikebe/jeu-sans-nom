@@ -61,7 +61,24 @@
         "version_name": "0.4.29",
         "web_sha256": "6f115ca0ee4b64b77ada3233ae7d658d5c75d42d4bf260b649d3806ddbb1abe7"
       }
+    ],
+    "137-notes-de-version": [
+      {
+        "binary_fingerprint": "9aa11f94a9f1e46b3b2ce1b9b7e7f4abf70740c17ee74c2e45baf3f7a791f58e",
+        "binary_version": 906,
+        "branch": "137-notes-de-version",
+        "channel": "137-notes-de-version",
+        "content_version": 506,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-137-notes-de-version-506/manifest.json",
+        "released_at": "2026-12-30T14:25:43+00:00",
+        "tag": "jsn-137-notes-de-version-506",
+        "version_name": "0.4.33-b6",
+        "web_sha256": "275799af21d5fad1d4f7738c354087fc1bbfb264469d36acc965b42c123ed1f8"
+      }
     ]
   },
-  "schema": 1
+  "schema": 1,
+  "titles": {
+    "137-notes-de-version": "Notes de version"
+  }
 }
