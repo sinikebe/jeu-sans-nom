@@ -2,15 +2,15 @@
   "channels": {
     "dev": {
       "branch": "dev",
-      "cycle": 473,
+      "cycle": 474,
       "previous": [],
       "target": {
-        "build": 505,
+        "build": 507,
         "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-505/serveur.tar.gz",
-        "released_at": "2026-12-26T11:33:54+00:00",
-        "sha256": "e5c6b7435904d3d50306c78c33c85e26895b3643badb0a9865f17ad5ff8a5f9b",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-dev-507/serveur.tar.gz",
+        "released_at": "2026-12-29T16:46:32+00:00",
+        "sha256": "d6991fd32a1a97906040a57350487c8ac023a79719129235e60ab657618dab7d",
         "size": 103079
       }
     },
