@@ -1,19 +1,5 @@
 {
   "channels": {
-    "294-personnages-et-carte-3d": {
-      "branch": "294-personnages-et-carte-3d",
-      "cycle": 516,
-      "previous": [],
-      "target": {
-        "build": 519,
-        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-519/serveur.tar.gz",
-        "released_at": "2027-01-02T09:26:50+00:00",
-        "sha256": "8e8a0664fe20e3c04941f03dbeccf91cb6e8962dbbf7d862b0eb606fc33fcee2",
-        "size": 103101
-      }
-    },
     "dev": {
       "branch": "dev",
       "cycle": 488,
@@ -54,6 +40,11 @@
     }
   },
   "pending": {
+    "294-personnages-et-carte-3d": {
+      "branch": "294-personnages-et-carte-3d",
+      "cycle": 516,
+      "last": 519
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
