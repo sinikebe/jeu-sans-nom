@@ -5,13 +5,13 @@
       "cycle": 516,
       "previous": [],
       "target": {
-        "build": 516,
+        "build": 519,
         "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-516/serveur.tar.gz",
-        "released_at": "2027-01-02T08:49:43+00:00",
-        "sha256": "fd0ae6f330c7656f77d0ffa198e6ea6d21a440419a26071aef85c77fbe246728",
-        "size": 103102
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-519/serveur.tar.gz",
+        "released_at": "2027-01-02T09:26:50+00:00",
+        "sha256": "8e8a0664fe20e3c04941f03dbeccf91cb6e8962dbbf7d862b0eb606fc33fcee2",
+        "size": 103101
       }
     },
     "dev": {

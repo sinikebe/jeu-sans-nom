@@ -32,6 +32,18 @@
         "binary_version": 1020,
         "branch": "294-personnages-et-carte-3d",
         "channel": "294-personnages-et-carte-3d",
+        "content_version": 519,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-519/manifest.json",
+        "released_at": "2027-01-02T09:26:50+00:00",
+        "tag": "jsn-294-personnages-et-carte-3d-519",
+        "version_name": "0.4.36-b4",
+        "web_sha256": "883f7fb19669979077ec62ec1d87da13c7f1a01092e9f970ba55e6ef4aff393f"
+      },
+      {
+        "binary_fingerprint": "7403ad1f16a4e6e93647f4bca979f43c7679758a7434538e31130243a659275c",
+        "binary_version": 1020,
+        "branch": "294-personnages-et-carte-3d",
+        "channel": "294-personnages-et-carte-3d",
         "content_version": 516,
         "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-516/manifest.json",
         "released_at": "2027-01-02T08:49:43+00:00",
