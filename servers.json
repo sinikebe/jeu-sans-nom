@@ -14,6 +14,20 @@
         "size": 103105
       }
     },
+    "294-personnages-et-carte-3d": {
+      "branch": "294-personnages-et-carte-3d",
+      "cycle": 516,
+      "previous": [],
+      "target": {
+        "build": 516,
+        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-516/serveur.tar.gz",
+        "released_at": "2027-01-02T08:49:43+00:00",
+        "sha256": "fd0ae6f330c7656f77d0ffa198e6ea6d21a440419a26071aef85c77fbe246728",
+        "size": 103102
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 480,
