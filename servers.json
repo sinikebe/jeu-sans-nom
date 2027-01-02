@@ -40,11 +40,6 @@
     }
   },
   "pending": {
-    "294-personnages-et-carte-3d": {
-      "branch": "294-personnages-et-carte-3d",
-      "cycle": 516,
-      "last": 519
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -184,6 +179,9 @@
     "292-champions-effets-sons-murs": [
       512
     ],
+    "294-personnages-et-carte-3d": [
+      516
+    ],
     "48-retrait-instances": [
       103
     ],
@@ -315,6 +313,7 @@
     "271-adresse-serveur-builds-test": 465,
     "290-transfert-local": 504,
     "292-champions-effets-sons-murs": 517,
+    "294-personnages-et-carte-3d": 519,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
