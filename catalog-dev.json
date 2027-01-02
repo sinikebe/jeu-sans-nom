@@ -14,21 +14,19 @@
         "web_sha256": "1791e6ece74cdf262617aeb24608022da0149d1cad9898d04f183915576fa63c"
       }
     ],
-    "294-personnages-et-carte-3d": [
+    "292-champions-effets-sons-murs": [
       {
         "binary_fingerprint": "7403ad1f16a4e6e93647f4bca979f43c7679758a7434538e31130243a659275c",
         "binary_version": 1020,
-        "branch": "294-personnages-et-carte-3d",
-        "channel": "294-personnages-et-carte-3d",
-        "content_version": 516,
-        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-516/manifest.json",
-        "released_at": "2027-01-02T08:49:43+00:00",
-        "tag": "jsn-294-personnages-et-carte-3d-516",
-        "version_name": "0.4.35-b14",
-        "web_sha256": "0d2e899d2b476580ee2ce872103d2d42d4fb16d399230511ee63020c4fb4053e"
-      }
-    ],
-    "292-champions-effets-sons-murs": [
+        "branch": "292-champions-effets-sons-murs",
+        "channel": "292-champions-effets-sons-murs",
+        "content_version": 517,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-292-champions-effets-sons-murs-517/manifest.json",
+        "released_at": "2027-01-02T09:10:30+00:00",
+        "tag": "jsn-292-champions-effets-sons-murs-517",
+        "version_name": "0.4.35-b12",
+        "web_sha256": "6a32eb7b867a8c6ead62b2b6739f6396150ff5a2c7f6b00424fd7f93385f2a56"
+      },
       {
         "binary_fingerprint": "7403ad1f16a4e6e93647f4bca979f43c7679758a7434538e31130243a659275c",
         "binary_version": 1020,
@@ -52,6 +50,20 @@
         "tag": "jsn-292-champions-effets-sons-murs-512",
         "version_name": "0.4.35-b9",
         "web_sha256": "56b2d74816205265fa03e0cee24c232c1614cc57d5c002b8aa1831df8088d44f"
+      }
+    ],
+    "294-personnages-et-carte-3d": [
+      {
+        "binary_fingerprint": "7403ad1f16a4e6e93647f4bca979f43c7679758a7434538e31130243a659275c",
+        "binary_version": 1020,
+        "branch": "294-personnages-et-carte-3d",
+        "channel": "294-personnages-et-carte-3d",
+        "content_version": 516,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-294-personnages-et-carte-3d-516/manifest.json",
+        "released_at": "2027-01-02T08:49:43+00:00",
+        "tag": "jsn-294-personnages-et-carte-3d-516",
+        "version_name": "0.4.35-b14",
+        "web_sha256": "0d2e899d2b476580ee2ce872103d2d42d4fb16d399230511ee63020c4fb4053e"
       }
     ]
   },

@@ -5,12 +5,12 @@
       "cycle": 512,
       "previous": [],
       "target": {
-        "build": 514,
+        "build": 517,
         "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
         "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-292-champions-effets-sons-murs-514/serveur.tar.gz",
-        "released_at": "2027-01-02T00:45:22+00:00",
-        "sha256": "e52d3fe68fcf65e9a46e43720aca06cb9d5b9b0e154e08692833f0c34a763f11",
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-292-champions-effets-sons-murs-517/serveur.tar.gz",
+        "released_at": "2027-01-02T09:10:30+00:00",
+        "sha256": "8893de7c40808cf0042f1b4dc171a6a381240c2059206bebd85baea1208c6aba",
         "size": 103105
       }
     },
