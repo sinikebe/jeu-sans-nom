@@ -1,19 +1,5 @@
 {
   "channels": {
-    "292-champions-effets-sons-murs": {
-      "branch": "292-champions-effets-sons-murs",
-      "cycle": 512,
-      "previous": [],
-      "target": {
-        "build": 517,
-        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
-        "contract": 3,
-        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-292-champions-effets-sons-murs-517/serveur.tar.gz",
-        "released_at": "2027-01-02T09:10:30+00:00",
-        "sha256": "8893de7c40808cf0042f1b4dc171a6a381240c2059206bebd85baea1208c6aba",
-        "size": 103105
-      }
-    },
     "294-personnages-et-carte-3d": {
       "branch": "294-personnages-et-carte-3d",
       "cycle": 516,
@@ -68,6 +54,11 @@
     }
   },
   "pending": {
+    "292-champions-effets-sons-murs": {
+      "branch": "292-champions-effets-sons-murs",
+      "cycle": 512,
+      "last": 517
+    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
