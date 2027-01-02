@@ -54,11 +54,6 @@
     }
   },
   "pending": {
-    "292-champions-effets-sons-murs": {
-      "branch": "292-champions-effets-sons-murs",
-      "cycle": 512,
-      "last": 517
-    },
     "f-efaaf4081158091dde676c52": {
       "branch": "claude/project-thread-wl05d1",
       "cycle": 226,
@@ -195,6 +190,9 @@
     "290-transfert-local": [
       503
     ],
+    "292-champions-effets-sons-murs": [
+      512
+    ],
     "48-retrait-instances": [
       103
     ],
@@ -325,6 +323,7 @@
     "265-serveur-cloudflare-workers": 461,
     "271-adresse-serveur-builds-test": 465,
     "290-transfert-local": 504,
+    "292-champions-effets-sons-murs": 517,
     "48-retrait-instances": 114,
     "49-reprise-gestionnaire": 149,
     "64-exclure-dossiers-agents": 132,
