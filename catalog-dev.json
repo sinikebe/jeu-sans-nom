@@ -37,7 +37,24 @@
         "version_name": "0.4.35",
         "web_sha256": "1791e6ece74cdf262617aeb24608022da0149d1cad9898d04f183915576fa63c"
       }
+    ],
+    "296-koa-armes-en-ligne": [
+      {
+        "binary_fingerprint": "7403ad1f16a4e6e93647f4bca979f43c7679758a7434538e31130243a659275c",
+        "binary_version": 1020,
+        "branch": "296-koa-armes-en-ligne",
+        "channel": "296-koa-armes-en-ligne",
+        "content_version": 522,
+        "manifest_url": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-296-koa-armes-en-ligne-522/manifest.json",
+        "released_at": "2027-01-02T11:23:16+00:00",
+        "tag": "jsn-296-koa-armes-en-ligne-522",
+        "version_name": "0.4.37-b1",
+        "web_sha256": "99ab05089182312af0e1ff16e27a288e4b93d654f0f0275101d74b8c6a40216a"
+      }
     ]
   },
-  "schema": 1
+  "schema": 1,
+  "titles": {
+    "296-koa-armes-en-ligne": "Koa armes en ligne"
+  }
 }

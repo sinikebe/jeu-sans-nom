@@ -1,5 +1,19 @@
 {
   "channels": {
+    "296-koa-armes-en-ligne": {
+      "branch": "296-koa-armes-en-ligne",
+      "cycle": 522,
+      "previous": [],
+      "target": {
+        "build": 522,
+        "code_sha256": "f4894567360acc22f2d7964d3878d07675ed1bfd186acc0eee53141b248156a8",
+        "contract": 3,
+        "package": "https://github.com/sinikebe/jeu-sans-nom/releases/download/jsn-296-koa-armes-en-ligne-522/serveur.tar.gz",
+        "released_at": "2027-01-02T11:23:16+00:00",
+        "sha256": "8ad24827f7f7bc73c2428e458124b8e820c614c40f64c6a26ecba9ce4b39374b",
+        "size": 103101
+      }
+    },
     "dev": {
       "branch": "dev",
       "cycle": 505,
